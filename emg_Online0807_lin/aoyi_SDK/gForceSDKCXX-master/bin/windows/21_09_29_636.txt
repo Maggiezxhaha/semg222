@@ -1,0 +1,2593 @@
+21:09:29.636[Debug]/AdaperManager:Init... 
+21:09:29.637[Debug]/Native Interface:Init... 
+21:09:30.696[Debug]/Native Interface:mEvtThread ID = 5fc!! 
+21:09:30.696[Debug]/DiscoveryService:StartScan... 
+21:09:30.696[Debug]/DiscoveryService:StartScan... with result = 0
+21:09:30.728[Debug]/Native Interface:received event 0x67f 
+21:09:30.728[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:09:30.728[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:09:30.728[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:09:30.728[Debug]/AdaperManager:the data of [1]th bytes is 0x00 
+21:09:30.728[Debug]/AdaperManager:the data of [2]th bytes is 0xfe 
+21:09:30.728[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:09:30.728[Debug]/Native Interface:received event 0x600 
+21:09:30.728[Debug]/Native Interface:HCI_EXT_GAP_DEVICE_INIT_DONE_MSG 
+21:09:30.728[Debug]/Native Interface:received event 0x67f 
+21:09:30.728[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:09:30.728[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:09:30.728[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:09:30.728[Debug]/AdaperManager:the data of [1]th bytes is 0x04 
+21:09:30.728[Debug]/AdaperManager:the data of [2]th bytes is 0xfe 
+21:09:30.728[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:09:30.728[Debug]/Native Interface:received event 0x60d 
+21:09:30.728[Debug]/Native Interface:result = 0 
+21:09:30.728[Debug]/Native Interface:result = 2 
+21:09:30.728[Debug]/DiscoveryService:the length of event is 19 
+21:09:30.728[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+21:09:30.728[Debug]/DiscoveryService:the data of [1]th bytes is 0x03 
+21:09:30.728[Debug]/DiscoveryService:the data of [2]th bytes is 0x01 
+21:09:30.728[Debug]/DiscoveryService:the data of [3]th bytes is 0x40 
+21:09:30.728[Debug]/DiscoveryService:the data of [4]th bytes is 0xbe 
+21:09:30.728[Debug]/DiscoveryService:the data of [5]th bytes is 0x76 
+21:09:30.728[Debug]/DiscoveryService:the data of [6]th bytes is 0x23 
+21:09:30.728[Debug]/DiscoveryService:the data of [7]th bytes is 0x3a 
+21:09:30.728[Debug]/DiscoveryService:the data of [8]th bytes is 0xfe 
+21:09:30.728[Debug]/DiscoveryService:the data of [9]th bytes is 0xb1 
+21:09:30.728[Debug]/DiscoveryService:the data of [10]th bytes is 0x08 
+21:09:30.728[Debug]/DiscoveryService:the data of [11]th bytes is 0x07 
+21:09:30.728[Debug]/DiscoveryService:the data of [12]th bytes is 0xff 
+21:09:30.728[Debug]/DiscoveryService:the data of [13]th bytes is 0x4c 
+21:09:30.728[Debug]/DiscoveryService:the data of [14]th bytes is 0x00 
+21:09:30.728[Debug]/DiscoveryService:the data of [15]th bytes is 0x12 
+21:09:30.728[Debug]/DiscoveryService:the data of [16]th bytes is 0x02 
+21:09:30.728[Debug]/DiscoveryService:the data of [17]th bytes is 0x33 
+21:09:30.728[Debug]/DiscoveryService:the data of [18]th bytes is 0x01 
+21:09:30.728[Debug]/Native Interface:received event 0x60d 
+21:09:30.728[Debug]/Native Interface:result = 0 
+21:09:30.728[Debug]/Native Interface:result = 2 
+21:09:30.728[Debug]/DiscoveryService:the length of event is 42 
+21:09:30.728[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+21:09:30.728[Debug]/DiscoveryService:the data of [1]th bytes is 0x03 
+21:09:30.728[Debug]/DiscoveryService:the data of [2]th bytes is 0x02 
+21:09:30.728[Debug]/DiscoveryService:the data of [3]th bytes is 0xf8 
+21:09:30.728[Debug]/DiscoveryService:the data of [4]th bytes is 0x05 
+21:09:30.728[Debug]/DiscoveryService:the data of [5]th bytes is 0xd2 
+21:09:30.728[Debug]/DiscoveryService:the data of [6]th bytes is 0x2c 
+21:09:30.728[Debug]/DiscoveryService:the data of [7]th bytes is 0x8c 
+21:09:30.728[Debug]/DiscoveryService:the data of [8]th bytes is 0x37 
+21:09:30.728[Debug]/DiscoveryService:the data of [9]th bytes is 0xd0 
+21:09:30.728[Debug]/DiscoveryService:the data of [10]th bytes is 0x1f 
+21:09:30.728[Debug]/DiscoveryService:the data of [11]th bytes is 0x1e 
+21:09:30.728[Debug]/DiscoveryService:the data of [12]th bytes is 0xff 
+21:09:30.728[Debug]/DiscoveryService:the data of [13]th bytes is 0x06 
+21:09:30.728[Debug]/DiscoveryService:the data of [14]th bytes is 0x00 
+21:09:30.728[Debug]/DiscoveryService:the data of [15]th bytes is 0x01 
+21:09:30.728[Debug]/DiscoveryService:the data of [16]th bytes is 0x09 
+21:09:30.728[Debug]/DiscoveryService:the data of [17]th bytes is 0x20 
+21:09:30.728[Debug]/DiscoveryService:the data of [18]th bytes is 0x22 
+21:09:30.728[Debug]/DiscoveryService:the data of [19]th bytes is 0x03 
+21:09:30.728[Debug]/DiscoveryService:the data of [20]th bytes is 0xcb 
+21:09:30.728[Debug]/DiscoveryService:the data of [21]th bytes is 0xdb 
+21:09:30.728[Debug]/DiscoveryService:the data of [22]th bytes is 0xd2 
+21:09:30.728[Debug]/DiscoveryService:the data of [23]th bytes is 0x7c 
+21:09:30.728[Debug]/DiscoveryService:the data of [24]th bytes is 0x22 
+21:09:30.728[Debug]/DiscoveryService:the data of [25]th bytes is 0x18 
+21:09:30.728[Debug]/DiscoveryService:the data of [26]th bytes is 0x14 
+21:09:30.728[Debug]/DiscoveryService:the data of [27]th bytes is 0x2c 
+21:09:30.728[Debug]/DiscoveryService:the data of [28]th bytes is 0x80 
+21:09:30.728[Debug]/DiscoveryService:the data of [29]th bytes is 0x95 
+21:09:30.728[Debug]/DiscoveryService:the data of [30]th bytes is 0x89 
+21:09:30.728[Debug]/DiscoveryService:the data of [31]th bytes is 0x4b 
+21:09:30.728[Debug]/DiscoveryService:the data of [32]th bytes is 0x37 
+21:09:30.728[Debug]/DiscoveryService:the data of [33]th bytes is 0xc6 
+21:09:30.728[Debug]/DiscoveryService:the data of [34]th bytes is 0xbd 
+21:09:30.728[Debug]/DiscoveryService:the data of [35]th bytes is 0xf4 
+21:09:30.728[Debug]/DiscoveryService:the data of [36]th bytes is 0x68 
+21:09:30.728[Debug]/DiscoveryService:the data of [37]th bytes is 0xc1 
+21:09:30.728[Debug]/DiscoveryService:the data of [38]th bytes is 0xc7 
+21:09:30.728[Debug]/DiscoveryService:the data of [39]th bytes is 0xb0 
+21:09:30.728[Debug]/DiscoveryService:the data of [40]th bytes is 0x96 
+21:09:30.728[Debug]/DiscoveryService:the data of [41]th bytes is 0xf8 
+21:09:30.728[Debug]/Native Interface:received event 0x60d 
+21:09:30.728[Debug]/Native Interface:result = 0 
+21:09:30.728[Debug]/Native Interface:result = 2 
+21:09:30.728[Debug]/DiscoveryService:the length of event is 19 
+21:09:30.728[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+21:09:30.728[Debug]/DiscoveryService:the data of [1]th bytes is 0x03 
+21:09:30.728[Debug]/DiscoveryService:the data of [2]th bytes is 0x01 
+21:09:30.728[Debug]/DiscoveryService:the data of [3]th bytes is 0xe2 
+21:09:30.728[Debug]/DiscoveryService:the data of [4]th bytes is 0x18 
+21:09:30.728[Debug]/DiscoveryService:the data of [5]th bytes is 0xa8 
+21:09:30.728[Debug]/DiscoveryService:the data of [6]th bytes is 0x49 
+21:09:30.728[Debug]/DiscoveryService:the data of [7]th bytes is 0x41 
+21:09:30.728[Debug]/DiscoveryService:the data of [8]th bytes is 0xcc 
+21:09:30.728[Debug]/DiscoveryService:the data of [9]th bytes is 0xb2 
+21:09:30.728[Debug]/DiscoveryService:the data of [10]th bytes is 0x08 
+21:09:30.728[Debug]/DiscoveryService:the data of [11]th bytes is 0x07 
+21:09:30.728[Debug]/DiscoveryService:the data of [12]th bytes is 0xff 
+21:09:30.728[Debug]/DiscoveryService:the data of [13]th bytes is 0x4c 
+21:09:30.728[Debug]/DiscoveryService:the data of [14]th bytes is 0x00 
+21:09:30.728[Debug]/DiscoveryService:the data of [15]th bytes is 0x12 
+21:09:30.728[Debug]/DiscoveryService:the data of [16]th bytes is 0x02 
+21:09:30.728[Debug]/DiscoveryService:the data of [17]th bytes is 0x00 
+21:09:30.728[Debug]/DiscoveryService:the data of [18]th bytes is 0x01 
+21:09:30.759[Debug]/Native Interface:received event 0x67f 
+21:09:30.759[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:09:30.759[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:09:30.759[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:09:30.759[Debug]/AdaperManager:the data of [1]th bytes is 0x30 
+21:09:30.759[Debug]/AdaperManager:the data of [2]th bytes is 0xfe 
+21:09:30.759[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:09:30.759[Debug]/Native Interface:received event 0x67f 
+21:09:30.759[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:09:30.759[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:09:30.759[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:09:30.759[Debug]/AdaperManager:the data of [1]th bytes is 0x30 
+21:09:30.759[Debug]/AdaperManager:the data of [2]th bytes is 0xfe 
+21:09:30.759[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:09:30.759[Debug]/Native Interface:received event 0x60d 
+21:09:30.759[Debug]/Native Interface:result = 0 
+21:09:30.759[Debug]/Native Interface:result = 2 
+21:09:30.759[Debug]/DiscoveryService:the length of event is 42 
+21:09:30.759[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+21:09:30.759[Debug]/DiscoveryService:the data of [1]th bytes is 0x03 
+21:09:30.759[Debug]/DiscoveryService:the data of [2]th bytes is 0x02 
+21:09:30.759[Debug]/DiscoveryService:the data of [3]th bytes is 0x0c 
+21:09:30.759[Debug]/DiscoveryService:the data of [4]th bytes is 0xeb 
+21:09:30.759[Debug]/DiscoveryService:the data of [5]th bytes is 0x99 
+21:09:30.759[Debug]/DiscoveryService:the data of [6]th bytes is 0x31 
+21:09:30.759[Debug]/DiscoveryService:the data of [7]th bytes is 0x48 
+21:09:30.759[Debug]/DiscoveryService:the data of [8]th bytes is 0x2f 
+21:09:30.759[Debug]/DiscoveryService:the data of [9]th bytes is 0xc3 
+21:09:30.759[Debug]/DiscoveryService:the data of [10]th bytes is 0x1f 
+21:09:30.759[Debug]/DiscoveryService:the data of [11]th bytes is 0x1e 
+21:09:30.759[Debug]/DiscoveryService:the data of [12]th bytes is 0xff 
+21:09:30.759[Debug]/DiscoveryService:the data of [13]th bytes is 0x06 
+21:09:30.759[Debug]/DiscoveryService:the data of [14]th bytes is 0x00 
+21:09:30.759[Debug]/DiscoveryService:the data of [15]th bytes is 0x01 
+21:09:30.759[Debug]/DiscoveryService:the data of [16]th bytes is 0x0f 
+21:09:30.759[Debug]/DiscoveryService:the data of [17]th bytes is 0x20 
+21:09:30.759[Debug]/DiscoveryService:the data of [18]th bytes is 0x22 
+21:09:30.759[Debug]/DiscoveryService:the data of [19]th bytes is 0xbc 
+21:09:30.759[Debug]/DiscoveryService:the data of [20]th bytes is 0x05 
+21:09:30.759[Debug]/DiscoveryService:the data of [21]th bytes is 0xd2 
+21:09:30.759[Debug]/DiscoveryService:the data of [22]th bytes is 0x57 
+21:09:30.759[Debug]/DiscoveryService:the data of [23]th bytes is 0xd0 
+21:09:30.759[Debug]/DiscoveryService:the data of [24]th bytes is 0xac 
+21:09:30.759[Debug]/DiscoveryService:the data of [25]th bytes is 0x76 
+21:09:30.759[Debug]/DiscoveryService:the data of [26]th bytes is 0x0b 
+21:09:30.759[Debug]/DiscoveryService:the data of [27]th bytes is 0x22 
+21:09:30.759[Debug]/DiscoveryService:the data of [28]th bytes is 0xba 
+21:09:30.759[Debug]/DiscoveryService:the data of [29]th bytes is 0x3e 
+21:09:30.759[Debug]/DiscoveryService:the data of [30]th bytes is 0xc2 
+21:09:30.759[Debug]/DiscoveryService:the data of [31]th bytes is 0xe9 
+21:09:30.759[Debug]/DiscoveryService:the data of [32]th bytes is 0x69 
+21:09:30.759[Debug]/DiscoveryService:the data of [33]th bytes is 0x86 
+21:09:30.759[Debug]/DiscoveryService:the data of [34]th bytes is 0x60 
+21:09:30.759[Debug]/DiscoveryService:the data of [35]th bytes is 0xb5 
+21:09:30.759[Debug]/DiscoveryService:the data of [36]th bytes is 0x71 
+21:09:30.759[Debug]/DiscoveryService:the data of [37]th bytes is 0xeb 
+21:09:30.759[Debug]/DiscoveryService:the data of [38]th bytes is 0x63 
+21:09:30.759[Debug]/DiscoveryService:the data of [39]th bytes is 0x1b 
+21:09:30.759[Debug]/DiscoveryService:the data of [40]th bytes is 0xa5 
+21:09:30.759[Debug]/DiscoveryService:the data of [41]th bytes is 0x5f 
+21:09:30.759[Debug]/Native Interface:received event 0x60d 
+21:09:30.759[Debug]/Native Interface:result = 0 
+21:09:30.759[Debug]/Native Interface:result = 2 
+21:09:30.759[Debug]/DiscoveryService:the length of event is 42 
+21:09:30.759[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+21:09:30.759[Debug]/DiscoveryService:the data of [1]th bytes is 0x03 
+21:09:30.759[Debug]/DiscoveryService:the data of [2]th bytes is 0x02 
+21:09:30.759[Debug]/DiscoveryService:the data of [3]th bytes is 0x68 
+21:09:30.759[Debug]/DiscoveryService:the data of [4]th bytes is 0x6d 
+21:09:30.759[Debug]/DiscoveryService:the data of [5]th bytes is 0xed 
+21:09:30.759[Debug]/DiscoveryService:the data of [6]th bytes is 0xa8 
+21:09:30.759[Debug]/DiscoveryService:the data of [7]th bytes is 0xfc 
+21:09:30.759[Debug]/DiscoveryService:the data of [8]th bytes is 0x1c 
+21:09:30.759[Debug]/DiscoveryService:the data of [9]th bytes is 0xc0 
+21:09:30.759[Debug]/DiscoveryService:the data of [10]th bytes is 0x1f 
+21:09:30.759[Debug]/DiscoveryService:the data of [11]th bytes is 0x1e 
+21:09:30.759[Debug]/DiscoveryService:the data of [12]th bytes is 0xff 
+21:09:30.759[Debug]/DiscoveryService:the data of [13]th bytes is 0x06 
+21:09:30.759[Debug]/DiscoveryService:the data of [14]th bytes is 0x00 
+21:09:30.759[Debug]/DiscoveryService:the data of [15]th bytes is 0x01 
+21:09:30.759[Debug]/DiscoveryService:the data of [16]th bytes is 0x09 
+21:09:30.759[Debug]/DiscoveryService:the data of [17]th bytes is 0x20 
+21:09:30.759[Debug]/DiscoveryService:the data of [18]th bytes is 0x22 
+21:09:30.759[Debug]/DiscoveryService:the data of [19]th bytes is 0x25 
+21:09:30.759[Debug]/DiscoveryService:the data of [20]th bytes is 0xf6 
+21:09:30.759[Debug]/DiscoveryService:the data of [21]th bytes is 0x36 
+21:09:30.759[Debug]/DiscoveryService:the data of [22]th bytes is 0x15 
+21:09:30.759[Debug]/DiscoveryService:the data of [23]th bytes is 0xea 
+21:09:30.759[Debug]/DiscoveryService:the data of [24]th bytes is 0xad 
+21:09:30.759[Debug]/DiscoveryService:the data of [25]th bytes is 0x0c 
+21:09:30.759[Debug]/DiscoveryService:the data of [26]th bytes is 0x22 
+21:09:30.759[Debug]/DiscoveryService:the data of [27]th bytes is 0x1d 
+21:09:30.759[Debug]/DiscoveryService:the data of [28]th bytes is 0x75 
+21:09:30.759[Debug]/DiscoveryService:the data of [29]th bytes is 0x5f 
+21:09:30.759[Debug]/DiscoveryService:the data of [30]th bytes is 0x40 
+21:09:30.759[Debug]/DiscoveryService:the data of [31]th bytes is 0xf3 
+21:09:30.759[Debug]/DiscoveryService:the data of [32]th bytes is 0x44 
+21:09:30.759[Debug]/DiscoveryService:the data of [33]th bytes is 0x4c 
+21:09:30.759[Debug]/DiscoveryService:the data of [34]th bytes is 0xaa 
+21:09:30.759[Debug]/DiscoveryService:the data of [35]th bytes is 0xb9 
+21:09:30.759[Debug]/DiscoveryService:the data of [36]th bytes is 0xa4 
+21:09:30.759[Debug]/DiscoveryService:the data of [37]th bytes is 0x75 
+21:09:30.759[Debug]/DiscoveryService:the data of [38]th bytes is 0x6a 
+21:09:30.759[Debug]/DiscoveryService:the data of [39]th bytes is 0x4a 
+21:09:30.759[Debug]/DiscoveryService:the data of [40]th bytes is 0x1b 
+21:09:30.759[Debug]/DiscoveryService:the data of [41]th bytes is 0x4d 
+21:09:40.955[Debug]/Native Interface:received event 0x601 
+21:09:40.955[Debug]/Native Interface:result = 4 
+21:09:40.955[Debug]/Native Interface:result = 4 
+21:09:40.955[Debug]/DiscoveryService:Scan finished... 
+21:09:40.955[Debug]/AdaperManager:OnScanFinished... 
+21:09:40.955[Debug]/DiscoveryService:StartScan... 
+21:09:40.955[Debug]/DiscoveryService:StartScan... with result = 0
+21:09:40.970[Debug]/Native Interface:received event 0x67f 
+21:09:40.970[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:09:40.970[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:09:40.970[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:09:40.970[Debug]/AdaperManager:the data of [1]th bytes is 0x04 
+21:09:40.970[Debug]/AdaperManager:the data of [2]th bytes is 0xfe 
+21:09:40.970[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:09:40.970[Debug]/Native Interface:received event 0x60d 
+21:09:40.970[Debug]/Native Interface:result = 0 
+21:09:40.970[Debug]/Native Interface:result = 2 
+21:09:40.970[Debug]/DiscoveryService:the length of event is 42 
+21:09:40.970[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+21:09:40.970[Debug]/DiscoveryService:the data of [1]th bytes is 0x03 
+21:09:40.970[Debug]/DiscoveryService:the data of [2]th bytes is 0x02 
+21:09:40.970[Debug]/DiscoveryService:the data of [3]th bytes is 0x57 
+21:09:40.970[Debug]/DiscoveryService:the data of [4]th bytes is 0x7b 
+21:09:40.970[Debug]/DiscoveryService:the data of [5]th bytes is 0xcc 
+21:09:40.970[Debug]/DiscoveryService:the data of [6]th bytes is 0x10 
+21:09:40.970[Debug]/DiscoveryService:the data of [7]th bytes is 0x24 
+21:09:40.970[Debug]/DiscoveryService:the data of [8]th bytes is 0x2e 
+21:09:40.970[Debug]/DiscoveryService:the data of [9]th bytes is 0xbb 
+21:09:40.970[Debug]/DiscoveryService:the data of [10]th bytes is 0x1f 
+21:09:40.970[Debug]/DiscoveryService:the data of [11]th bytes is 0x1e 
+21:09:40.970[Debug]/DiscoveryService:the data of [12]th bytes is 0xff 
+21:09:40.970[Debug]/DiscoveryService:the data of [13]th bytes is 0x06 
+21:09:40.970[Debug]/DiscoveryService:the data of [14]th bytes is 0x00 
+21:09:40.970[Debug]/DiscoveryService:the data of [15]th bytes is 0x01 
+21:09:40.970[Debug]/DiscoveryService:the data of [16]th bytes is 0x09 
+21:09:40.970[Debug]/DiscoveryService:the data of [17]th bytes is 0x20 
+21:09:40.970[Debug]/DiscoveryService:the data of [18]th bytes is 0x22 
+21:09:40.970[Debug]/DiscoveryService:the data of [19]th bytes is 0xc6 
+21:09:40.970[Debug]/DiscoveryService:the data of [20]th bytes is 0x45 
+21:09:40.970[Debug]/DiscoveryService:the data of [21]th bytes is 0xe1 
+21:09:40.970[Debug]/DiscoveryService:the data of [22]th bytes is 0x08 
+21:09:40.970[Debug]/DiscoveryService:the data of [23]th bytes is 0x28 
+21:09:40.970[Debug]/DiscoveryService:the data of [24]th bytes is 0x19 
+21:09:40.970[Debug]/DiscoveryService:the data of [25]th bytes is 0xb6 
+21:09:40.970[Debug]/DiscoveryService:the data of [26]th bytes is 0x29 
+21:09:40.970[Debug]/DiscoveryService:the data of [27]th bytes is 0xa0 
+21:09:40.970[Debug]/DiscoveryService:the data of [28]th bytes is 0xef 
+21:09:40.970[Debug]/DiscoveryService:the data of [29]th bytes is 0xf3 
+21:09:40.970[Debug]/DiscoveryService:the data of [30]th bytes is 0x8a 
+21:09:40.970[Debug]/DiscoveryService:the data of [31]th bytes is 0x3c 
+21:09:40.970[Debug]/DiscoveryService:the data of [32]th bytes is 0x2f 
+21:09:40.970[Debug]/DiscoveryService:the data of [33]th bytes is 0x79 
+21:09:40.970[Debug]/DiscoveryService:the data of [34]th bytes is 0x0e 
+21:09:40.970[Debug]/DiscoveryService:the data of [35]th bytes is 0x96 
+21:09:40.970[Debug]/DiscoveryService:the data of [36]th bytes is 0x96 
+21:09:40.970[Debug]/DiscoveryService:the data of [37]th bytes is 0x04 
+21:09:40.970[Debug]/DiscoveryService:the data of [38]th bytes is 0x7e 
+21:09:40.970[Debug]/DiscoveryService:the data of [39]th bytes is 0x76 
+21:09:40.970[Debug]/DiscoveryService:the data of [40]th bytes is 0x5d 
+21:09:40.970[Debug]/DiscoveryService:the data of [41]th bytes is 0x8c 
+21:09:41.001[Debug]/Native Interface:received event 0x60d 
+21:09:41.001[Debug]/Native Interface:result = 0 
+21:09:41.001[Debug]/Native Interface:result = 2 
+21:09:41.001[Debug]/DiscoveryService:the length of event is 42 
+21:09:41.001[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+21:09:41.001[Debug]/DiscoveryService:the data of [1]th bytes is 0x03 
+21:09:41.001[Debug]/DiscoveryService:the data of [2]th bytes is 0x03 
+21:09:41.001[Debug]/DiscoveryService:the data of [3]th bytes is 0x16 
+21:09:41.001[Debug]/DiscoveryService:the data of [4]th bytes is 0x70 
+21:09:41.001[Debug]/DiscoveryService:the data of [5]th bytes is 0x4f 
+21:09:41.001[Debug]/DiscoveryService:the data of [6]th bytes is 0x20 
+21:09:41.001[Debug]/DiscoveryService:the data of [7]th bytes is 0xe7 
+21:09:41.001[Debug]/DiscoveryService:the data of [8]th bytes is 0x69 
+21:09:41.001[Debug]/DiscoveryService:the data of [9]th bytes is 0xb5 
+21:09:41.001[Debug]/DiscoveryService:the data of [10]th bytes is 0x1f 
+21:09:41.001[Debug]/DiscoveryService:the data of [11]th bytes is 0x1e 
+21:09:41.001[Debug]/DiscoveryService:the data of [12]th bytes is 0xff 
+21:09:41.001[Debug]/DiscoveryService:the data of [13]th bytes is 0x06 
+21:09:41.001[Debug]/DiscoveryService:the data of [14]th bytes is 0x00 
+21:09:41.001[Debug]/DiscoveryService:the data of [15]th bytes is 0x01 
+21:09:41.001[Debug]/DiscoveryService:the data of [16]th bytes is 0x0f 
+21:09:41.001[Debug]/DiscoveryService:the data of [17]th bytes is 0x20 
+21:09:41.001[Debug]/DiscoveryService:the data of [18]th bytes is 0x02 
+21:09:41.001[Debug]/DiscoveryService:the data of [19]th bytes is 0x30 
+21:09:41.001[Debug]/DiscoveryService:the data of [20]th bytes is 0x33 
+21:09:41.001[Debug]/DiscoveryService:the data of [21]th bytes is 0x16 
+21:09:41.001[Debug]/DiscoveryService:the data of [22]th bytes is 0x79 
+21:09:41.001[Debug]/DiscoveryService:the data of [23]th bytes is 0xc8 
+21:09:41.001[Debug]/DiscoveryService:the data of [24]th bytes is 0xd4 
+21:09:41.001[Debug]/DiscoveryService:the data of [25]th bytes is 0xc4 
+21:09:41.001[Debug]/DiscoveryService:the data of [26]th bytes is 0x18 
+21:09:41.001[Debug]/DiscoveryService:the data of [27]th bytes is 0x69 
+21:09:41.001[Debug]/DiscoveryService:the data of [28]th bytes is 0x02 
+21:09:41.001[Debug]/DiscoveryService:the data of [29]th bytes is 0xe0 
+21:09:41.001[Debug]/DiscoveryService:the data of [30]th bytes is 0x2f 
+21:09:41.001[Debug]/DiscoveryService:the data of [31]th bytes is 0x11 
+21:09:41.001[Debug]/DiscoveryService:the data of [32]th bytes is 0x8e 
+21:09:41.001[Debug]/DiscoveryService:the data of [33]th bytes is 0xe0 
+21:09:41.001[Debug]/DiscoveryService:the data of [34]th bytes is 0x47 
+21:09:41.001[Debug]/DiscoveryService:the data of [35]th bytes is 0xee 
+21:09:41.001[Debug]/DiscoveryService:the data of [36]th bytes is 0xcb 
+21:09:41.001[Debug]/DiscoveryService:the data of [37]th bytes is 0x53 
+21:09:41.001[Debug]/DiscoveryService:the data of [38]th bytes is 0xdb 
+21:09:41.001[Debug]/DiscoveryService:the data of [39]th bytes is 0x42 
+21:09:41.001[Debug]/DiscoveryService:the data of [40]th bytes is 0x31 
+21:09:41.001[Debug]/DiscoveryService:the data of [41]th bytes is 0xd2 
+21:09:41.001[Debug]/Native Interface:received event 0x60d 
+21:09:41.001[Debug]/Native Interface:result = 0 
+21:09:41.001[Debug]/Native Interface:result = 2 
+21:09:41.001[Debug]/DiscoveryService:the length of event is 30 
+21:09:41.001[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+21:09:41.001[Debug]/DiscoveryService:the data of [1]th bytes is 0x00 
+21:09:41.001[Debug]/DiscoveryService:the data of [2]th bytes is 0x03 
+21:09:41.001[Debug]/DiscoveryService:the data of [3]th bytes is 0xa2 
+21:09:41.001[Debug]/DiscoveryService:the data of [4]th bytes is 0x6d 
+21:09:41.001[Debug]/DiscoveryService:the data of [5]th bytes is 0xe1 
+21:09:41.001[Debug]/DiscoveryService:the data of [6]th bytes is 0x65 
+21:09:41.001[Debug]/DiscoveryService:the data of [7]th bytes is 0xdb 
+21:09:41.001[Debug]/DiscoveryService:the data of [8]th bytes is 0x78 
+21:09:41.001[Debug]/DiscoveryService:the data of [9]th bytes is 0xb4 
+21:09:41.001[Debug]/DiscoveryService:the data of [10]th bytes is 0x13 
+21:09:41.001[Debug]/DiscoveryService:the data of [11]th bytes is 0x02 
+21:09:41.001[Debug]/DiscoveryService:the data of [12]th bytes is 0x01 
+21:09:41.001[Debug]/DiscoveryService:the data of [13]th bytes is 0x1a 
+21:09:41.001[Debug]/DiscoveryService:the data of [14]th bytes is 0x02 
+21:09:41.001[Debug]/DiscoveryService:the data of [15]th bytes is 0x0a 
+21:09:41.001[Debug]/DiscoveryService:the data of [16]th bytes is 0x08 
+21:09:41.001[Debug]/DiscoveryService:the data of [17]th bytes is 0x0c 
+21:09:41.001[Debug]/DiscoveryService:the data of [18]th bytes is 0xff 
+21:09:41.001[Debug]/DiscoveryService:the data of [19]th bytes is 0x4c 
+21:09:41.001[Debug]/DiscoveryService:the data of [20]th bytes is 0x00 
+21:09:41.001[Debug]/DiscoveryService:the data of [21]th bytes is 0x10 
+21:09:41.001[Debug]/DiscoveryService:the data of [22]th bytes is 0x07 
+21:09:41.001[Debug]/DiscoveryService:the data of [23]th bytes is 0x27 
+21:09:41.001[Debug]/DiscoveryService:the data of [24]th bytes is 0x1f 
+21:09:41.001[Debug]/DiscoveryService:the data of [25]th bytes is 0x8a 
+21:09:41.001[Debug]/DiscoveryService:the data of [26]th bytes is 0xc3 
+21:09:41.001[Debug]/DiscoveryService:the data of [27]th bytes is 0xa5 
+21:09:41.001[Debug]/DiscoveryService:the data of [28]th bytes is 0x6b 
+21:09:41.001[Debug]/DiscoveryService:the data of [29]th bytes is 0x38 
+21:09:41.001[Debug]/DiscoveryService:the adv event type is Connectable Undirect Advertisement with RSSI 180
+21:09:41.001[Debug]/DiscoveryService:the address  is 0x78:db:65:e1:6d:a2 
+21:09:41.001[Debug]/DiscoveryService:adv_type 1 length = 2
+21:09:41.001[Debug]/DiscoveryService:adv_type 10 length = 2
+21:09:41.001[Debug]/DiscoveryService:adv_type 255 length = 12
+21:09:41.001[Debug]/DiscoveryService:wait for scan response... 
+21:09:41.001[Debug]/Native Interface:received event 0x60d 
+21:09:41.001[Debug]/Native Interface:result = 0 
+21:09:41.001[Debug]/Native Interface:result = 2 
+21:09:41.001[Debug]/DiscoveryService:the length of event is 28 
+21:09:41.001[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+21:09:41.001[Debug]/DiscoveryService:the data of [1]th bytes is 0x03 
+21:09:41.001[Debug]/DiscoveryService:the data of [2]th bytes is 0x02 
+21:09:41.001[Debug]/DiscoveryService:the data of [3]th bytes is 0x5d 
+21:09:41.001[Debug]/DiscoveryService:the data of [4]th bytes is 0xdb 
+21:09:41.001[Debug]/DiscoveryService:the data of [5]th bytes is 0x69 
+21:09:41.001[Debug]/DiscoveryService:the data of [6]th bytes is 0xa4 
+21:09:41.001[Debug]/DiscoveryService:the data of [7]th bytes is 0x98 
+21:09:41.001[Debug]/DiscoveryService:the data of [8]th bytes is 0x09 
+21:09:41.001[Debug]/DiscoveryService:the data of [9]th bytes is 0xb5 
+21:09:41.001[Debug]/DiscoveryService:the data of [10]th bytes is 0x11 
+21:09:41.001[Debug]/DiscoveryService:the data of [11]th bytes is 0x02 
+21:09:41.001[Debug]/DiscoveryService:the data of [12]th bytes is 0x01 
+21:09:41.001[Debug]/DiscoveryService:the data of [13]th bytes is 0x1a 
+21:09:41.001[Debug]/DiscoveryService:the data of [14]th bytes is 0x0d 
+21:09:41.001[Debug]/DiscoveryService:the data of [15]th bytes is 0xff 
+21:09:41.001[Debug]/DiscoveryService:the data of [16]th bytes is 0x4c 
+21:09:41.001[Debug]/DiscoveryService:the data of [17]th bytes is 0x00 
+21:09:41.001[Debug]/DiscoveryService:the data of [18]th bytes is 0x16 
+21:09:41.001[Debug]/DiscoveryService:the data of [19]th bytes is 0x08 
+21:09:41.001[Debug]/DiscoveryService:the data of [20]th bytes is 0xc1 
+21:09:41.001[Debug]/DiscoveryService:the data of [21]th bytes is 0x00 
+21:09:41.001[Debug]/DiscoveryService:the data of [22]th bytes is 0x87 
+21:09:41.001[Debug]/DiscoveryService:the data of [23]th bytes is 0xf8 
+21:09:41.001[Debug]/DiscoveryService:the data of [24]th bytes is 0xb5 
+21:09:41.001[Debug]/DiscoveryService:the data of [25]th bytes is 0x3c 
+21:09:41.001[Debug]/DiscoveryService:the data of [26]th bytes is 0xbf 
+21:09:41.001[Debug]/DiscoveryService:the data of [27]th bytes is 0xe1 
+21:09:41.001[Debug]/Native Interface:received event 0x60d 
+21:09:41.001[Debug]/Native Interface:result = 0 
+21:09:41.001[Debug]/Native Interface:result = 2 
+21:09:41.001[Debug]/DiscoveryService:the length of event is 25 
+21:09:41.001[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+21:09:41.001[Debug]/DiscoveryService:the data of [1]th bytes is 0x00 
+21:09:41.001[Debug]/DiscoveryService:the data of [2]th bytes is 0x03 
+21:09:41.001[Debug]/DiscoveryService:the data of [3]th bytes is 0x27 
+21:09:41.001[Debug]/DiscoveryService:the data of [4]th bytes is 0xbe 
+21:09:41.001[Debug]/DiscoveryService:the data of [5]th bytes is 0xe8 
+21:09:41.001[Debug]/DiscoveryService:the data of [6]th bytes is 0x2f 
+21:09:41.001[Debug]/DiscoveryService:the data of [7]th bytes is 0x1c 
+21:09:41.001[Debug]/DiscoveryService:the data of [8]th bytes is 0x6d 
+21:09:41.001[Debug]/DiscoveryService:the data of [9]th bytes is 0xb6 
+21:09:41.001[Debug]/DiscoveryService:the data of [10]th bytes is 0x0e 
+21:09:41.001[Debug]/DiscoveryService:the data of [11]th bytes is 0x02 
+21:09:41.001[Debug]/DiscoveryService:the data of [12]th bytes is 0x01 
+21:09:41.001[Debug]/DiscoveryService:the data of [13]th bytes is 0x1a 
+21:09:41.001[Debug]/DiscoveryService:the data of [14]th bytes is 0x0a 
+21:09:41.001[Debug]/DiscoveryService:the data of [15]th bytes is 0xff 
+21:09:41.001[Debug]/DiscoveryService:the data of [16]th bytes is 0x4c 
+21:09:41.001[Debug]/DiscoveryService:the data of [17]th bytes is 0x00 
+21:09:41.001[Debug]/DiscoveryService:the data of [18]th bytes is 0x10 
+21:09:41.001[Debug]/DiscoveryService:the data of [19]th bytes is 0x05 
+21:09:41.001[Debug]/DiscoveryService:the data of [20]th bytes is 0x47 
+21:09:41.001[Debug]/DiscoveryService:the data of [21]th bytes is 0x1c 
+21:09:41.001[Debug]/DiscoveryService:the data of [22]th bytes is 0x6f 
+21:09:41.001[Debug]/DiscoveryService:the data of [23]th bytes is 0xfb 
+21:09:41.001[Debug]/DiscoveryService:the data of [24]th bytes is 0xe5 
+21:09:41.001[Debug]/DiscoveryService:the adv event type is Connectable Undirect Advertisement with RSSI 182
+21:09:41.001[Debug]/DiscoveryService:the address  is 0x6d:1c:2f:e8:be:27 
+21:09:41.001[Debug]/DiscoveryService:adv_type 1 length = 2
+21:09:41.001[Debug]/DiscoveryService:adv_type 255 length = 10
+21:09:41.001[Debug]/DiscoveryService:wait for scan response... 
+21:09:51.211[Debug]/Native Interface:received event 0x601 
+21:09:51.211[Debug]/Native Interface:result = 4 
+21:09:51.211[Debug]/Native Interface:result = 4 
+21:09:51.211[Debug]/DiscoveryService:Scan finished... 
+21:09:51.211[Debug]/AdaperManager:OnScanFinished... 
+21:09:51.211[Debug]/DiscoveryService:StartScan... 
+21:09:51.211[Debug]/DiscoveryService:StartScan... with result = 0
+21:09:51.227[Debug]/Native Interface:received event 0x67f 
+21:09:51.227[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:09:51.227[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:09:51.227[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:09:51.227[Debug]/AdaperManager:the data of [1]th bytes is 0x04 
+21:09:51.227[Debug]/AdaperManager:the data of [2]th bytes is 0xfe 
+21:09:51.227[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:09:51.266[Debug]/Native Interface:received event 0x60d 
+21:09:51.266[Debug]/Native Interface:result = 0 
+21:09:51.266[Debug]/Native Interface:result = 2 
+21:09:51.266[Debug]/DiscoveryService:the length of event is 42 
+21:09:51.266[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+21:09:51.266[Debug]/DiscoveryService:the data of [1]th bytes is 0x03 
+21:09:51.266[Debug]/DiscoveryService:the data of [2]th bytes is 0x02 
+21:09:51.266[Debug]/DiscoveryService:the data of [3]th bytes is 0x0c 
+21:09:51.266[Debug]/DiscoveryService:the data of [4]th bytes is 0xeb 
+21:09:51.266[Debug]/DiscoveryService:the data of [5]th bytes is 0x99 
+21:09:51.266[Debug]/DiscoveryService:the data of [6]th bytes is 0x31 
+21:09:51.266[Debug]/DiscoveryService:the data of [7]th bytes is 0x48 
+21:09:51.266[Debug]/DiscoveryService:the data of [8]th bytes is 0x2f 
+21:09:51.266[Debug]/DiscoveryService:the data of [9]th bytes is 0xcd 
+21:09:51.266[Debug]/DiscoveryService:the data of [10]th bytes is 0x1f 
+21:09:51.266[Debug]/DiscoveryService:the data of [11]th bytes is 0x1e 
+21:09:51.266[Debug]/DiscoveryService:the data of [12]th bytes is 0xff 
+21:09:51.266[Debug]/DiscoveryService:the data of [13]th bytes is 0x06 
+21:09:51.266[Debug]/DiscoveryService:the data of [14]th bytes is 0x00 
+21:09:51.266[Debug]/DiscoveryService:the data of [15]th bytes is 0x01 
+21:09:51.266[Debug]/DiscoveryService:the data of [16]th bytes is 0x0f 
+21:09:51.266[Debug]/DiscoveryService:the data of [17]th bytes is 0x20 
+21:09:51.266[Debug]/DiscoveryService:the data of [18]th bytes is 0x22 
+21:09:51.266[Debug]/DiscoveryService:the data of [19]th bytes is 0xbc 
+21:09:51.266[Debug]/DiscoveryService:the data of [20]th bytes is 0x05 
+21:09:51.266[Debug]/DiscoveryService:the data of [21]th bytes is 0xd2 
+21:09:51.266[Debug]/DiscoveryService:the data of [22]th bytes is 0x57 
+21:09:51.266[Debug]/DiscoveryService:the data of [23]th bytes is 0xd0 
+21:09:51.266[Debug]/DiscoveryService:the data of [24]th bytes is 0xac 
+21:09:51.266[Debug]/DiscoveryService:the data of [25]th bytes is 0x76 
+21:09:51.266[Debug]/DiscoveryService:the data of [26]th bytes is 0x0b 
+21:09:51.266[Debug]/DiscoveryService:the data of [27]th bytes is 0x22 
+21:09:51.266[Debug]/DiscoveryService:the data of [28]th bytes is 0xba 
+21:09:51.266[Debug]/DiscoveryService:the data of [29]th bytes is 0x3e 
+21:09:51.266[Debug]/DiscoveryService:the data of [30]th bytes is 0xc2 
+21:09:51.266[Debug]/DiscoveryService:the data of [31]th bytes is 0xe9 
+21:09:51.266[Debug]/DiscoveryService:the data of [32]th bytes is 0x69 
+21:09:51.266[Debug]/DiscoveryService:the data of [33]th bytes is 0x86 
+21:09:51.266[Debug]/DiscoveryService:the data of [34]th bytes is 0x60 
+21:09:51.266[Debug]/DiscoveryService:the data of [35]th bytes is 0xb5 
+21:09:51.266[Debug]/DiscoveryService:the data of [36]th bytes is 0x71 
+21:09:51.266[Debug]/DiscoveryService:the data of [37]th bytes is 0xeb 
+21:09:51.266[Debug]/DiscoveryService:the data of [38]th bytes is 0x63 
+21:09:51.266[Debug]/DiscoveryService:the data of [39]th bytes is 0x1b 
+21:09:51.266[Debug]/DiscoveryService:the data of [40]th bytes is 0xa5 
+21:09:51.266[Debug]/DiscoveryService:the data of [41]th bytes is 0x5f 
+21:09:51.266[Debug]/Native Interface:received event 0x60d 
+21:09:51.266[Debug]/Native Interface:result = 0 
+21:09:51.266[Debug]/Native Interface:result = 2 
+21:09:51.266[Debug]/DiscoveryService:the length of event is 42 
+21:09:51.266[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+21:09:51.266[Debug]/DiscoveryService:the data of [1]th bytes is 0x03 
+21:09:51.266[Debug]/DiscoveryService:the data of [2]th bytes is 0x02 
+21:09:51.266[Debug]/DiscoveryService:the data of [3]th bytes is 0x52 
+21:09:51.266[Debug]/DiscoveryService:the data of [4]th bytes is 0x91 
+21:09:51.266[Debug]/DiscoveryService:the data of [5]th bytes is 0xfc 
+21:09:51.266[Debug]/DiscoveryService:the data of [6]th bytes is 0xb4 
+21:09:51.266[Debug]/DiscoveryService:the data of [7]th bytes is 0xb2 
+21:09:51.266[Debug]/DiscoveryService:the data of [8]th bytes is 0x2b 
+21:09:51.266[Debug]/DiscoveryService:the data of [9]th bytes is 0xaa 
+21:09:51.266[Debug]/DiscoveryService:the data of [10]th bytes is 0x1f 
+21:09:51.266[Debug]/DiscoveryService:the data of [11]th bytes is 0x1e 
+21:09:51.266[Debug]/DiscoveryService:the data of [12]th bytes is 0xff 
+21:09:51.266[Debug]/DiscoveryService:the data of [13]th bytes is 0x06 
+21:09:51.266[Debug]/DiscoveryService:the data of [14]th bytes is 0x00 
+21:09:51.266[Debug]/DiscoveryService:the data of [15]th bytes is 0x01 
+21:09:51.266[Debug]/DiscoveryService:the data of [16]th bytes is 0x0f 
+21:09:51.266[Debug]/DiscoveryService:the data of [17]th bytes is 0x20 
+21:09:51.266[Debug]/DiscoveryService:the data of [18]th bytes is 0x02 
+21:09:51.266[Debug]/DiscoveryService:the data of [19]th bytes is 0xaa 
+21:09:51.266[Debug]/DiscoveryService:the data of [20]th bytes is 0x45 
+21:09:51.266[Debug]/DiscoveryService:the data of [21]th bytes is 0x1b 
+21:09:51.266[Debug]/DiscoveryService:the data of [22]th bytes is 0xfd 
+21:09:51.266[Debug]/DiscoveryService:the data of [23]th bytes is 0xd7 
+21:09:51.266[Debug]/DiscoveryService:the data of [24]th bytes is 0x1d 
+21:09:51.266[Debug]/DiscoveryService:the data of [25]th bytes is 0x2b 
+21:09:51.266[Debug]/DiscoveryService:the data of [26]th bytes is 0x5a 
+21:09:51.266[Debug]/DiscoveryService:the data of [27]th bytes is 0x18 
+21:09:51.266[Debug]/DiscoveryService:the data of [28]th bytes is 0x0c 
+21:09:51.266[Debug]/DiscoveryService:the data of [29]th bytes is 0xab 
+21:09:51.266[Debug]/DiscoveryService:the data of [30]th bytes is 0xb0 
+21:09:51.266[Debug]/DiscoveryService:the data of [31]th bytes is 0xa4 
+21:09:51.266[Debug]/DiscoveryService:the data of [32]th bytes is 0x80 
+21:09:51.266[Debug]/DiscoveryService:the data of [33]th bytes is 0x42 
+21:09:51.266[Debug]/DiscoveryService:the data of [34]th bytes is 0x18 
+21:09:51.266[Debug]/DiscoveryService:the data of [35]th bytes is 0xb4 
+21:09:51.266[Debug]/DiscoveryService:the data of [36]th bytes is 0x7d 
+21:09:51.266[Debug]/DiscoveryService:the data of [37]th bytes is 0x80 
+21:09:51.266[Debug]/DiscoveryService:the data of [38]th bytes is 0x8a 
+21:09:51.266[Debug]/DiscoveryService:the data of [39]th bytes is 0x1e 
+21:09:51.266[Debug]/DiscoveryService:the data of [40]th bytes is 0x20 
+21:09:51.266[Debug]/DiscoveryService:the data of [41]th bytes is 0xb9 
+21:09:51.266[Debug]/Native Interface:received event 0x60d 
+21:09:51.266[Debug]/Native Interface:result = 0 
+21:09:51.266[Debug]/Native Interface:result = 2 
+21:09:51.266[Debug]/DiscoveryService:the length of event is 42 
+21:09:51.266[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+21:09:51.266[Debug]/DiscoveryService:the data of [1]th bytes is 0x03 
+21:09:51.266[Debug]/DiscoveryService:the data of [2]th bytes is 0x02 
+21:09:51.266[Debug]/DiscoveryService:the data of [3]th bytes is 0x57 
+21:09:51.266[Debug]/DiscoveryService:the data of [4]th bytes is 0x7b 
+21:09:51.266[Debug]/DiscoveryService:the data of [5]th bytes is 0xcc 
+21:09:51.266[Debug]/DiscoveryService:the data of [6]th bytes is 0x10 
+21:09:51.266[Debug]/DiscoveryService:the data of [7]th bytes is 0x24 
+21:09:51.266[Debug]/DiscoveryService:the data of [8]th bytes is 0x2e 
+21:09:51.266[Debug]/DiscoveryService:the data of [9]th bytes is 0xb3 
+21:09:51.266[Debug]/DiscoveryService:the data of [10]th bytes is 0x1f 
+21:09:51.266[Debug]/DiscoveryService:the data of [11]th bytes is 0x1e 
+21:09:51.266[Debug]/DiscoveryService:the data of [12]th bytes is 0xff 
+21:09:51.266[Debug]/DiscoveryService:the data of [13]th bytes is 0x06 
+21:09:51.266[Debug]/DiscoveryService:the data of [14]th bytes is 0x00 
+21:09:51.266[Debug]/DiscoveryService:the data of [15]th bytes is 0x01 
+21:09:51.266[Debug]/DiscoveryService:the data of [16]th bytes is 0x09 
+21:09:51.266[Debug]/DiscoveryService:the data of [17]th bytes is 0x20 
+21:09:51.266[Debug]/DiscoveryService:the data of [18]th bytes is 0x22 
+21:09:51.266[Debug]/DiscoveryService:the data of [19]th bytes is 0xc6 
+21:09:51.266[Debug]/DiscoveryService:the data of [20]th bytes is 0x45 
+21:09:51.266[Debug]/DiscoveryService:the data of [21]th bytes is 0xe1 
+21:09:51.266[Debug]/DiscoveryService:the data of [22]th bytes is 0x08 
+21:09:51.266[Debug]/DiscoveryService:the data of [23]th bytes is 0x28 
+21:09:51.266[Debug]/DiscoveryService:the data of [24]th bytes is 0x19 
+21:09:51.266[Debug]/DiscoveryService:the data of [25]th bytes is 0xb6 
+21:09:51.266[Debug]/DiscoveryService:the data of [26]th bytes is 0x29 
+21:09:51.266[Debug]/DiscoveryService:the data of [27]th bytes is 0xa0 
+21:09:51.266[Debug]/DiscoveryService:the data of [28]th bytes is 0xef 
+21:09:51.266[Debug]/DiscoveryService:the data of [29]th bytes is 0xf3 
+21:09:51.266[Debug]/DiscoveryService:the data of [30]th bytes is 0x8a 
+21:09:51.266[Debug]/DiscoveryService:the data of [31]th bytes is 0x3c 
+21:09:51.266[Debug]/DiscoveryService:the data of [32]th bytes is 0x2f 
+21:09:51.266[Debug]/DiscoveryService:the data of [33]th bytes is 0x79 
+21:09:51.266[Debug]/DiscoveryService:the data of [34]th bytes is 0x0e 
+21:09:51.266[Debug]/DiscoveryService:the data of [35]th bytes is 0x96 
+21:09:51.266[Debug]/DiscoveryService:the data of [36]th bytes is 0x96 
+21:09:51.266[Debug]/DiscoveryService:the data of [37]th bytes is 0x04 
+21:09:51.266[Debug]/DiscoveryService:the data of [38]th bytes is 0x7e 
+21:09:51.266[Debug]/DiscoveryService:the data of [39]th bytes is 0x76 
+21:09:51.266[Debug]/DiscoveryService:the data of [40]th bytes is 0x5d 
+21:09:51.266[Debug]/DiscoveryService:the data of [41]th bytes is 0x8c 
+21:09:51.266[Debug]/Native Interface:received event 0x60d 
+21:09:51.266[Debug]/Native Interface:result = 0 
+21:09:51.266[Debug]/Native Interface:result = 2 
+21:09:51.266[Debug]/DiscoveryService:the length of event is 42 
+21:09:51.266[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+21:09:51.266[Debug]/DiscoveryService:the data of [1]th bytes is 0x03 
+21:09:51.266[Debug]/DiscoveryService:the data of [2]th bytes is 0x03 
+21:09:51.266[Debug]/DiscoveryService:the data of [3]th bytes is 0x3b 
+21:09:51.266[Debug]/DiscoveryService:the data of [4]th bytes is 0x99 
+21:09:51.266[Debug]/DiscoveryService:the data of [5]th bytes is 0x21 
+21:09:51.266[Debug]/DiscoveryService:the data of [6]th bytes is 0x3d 
+21:09:51.266[Debug]/DiscoveryService:the data of [7]th bytes is 0x09 
+21:09:51.266[Debug]/DiscoveryService:the data of [8]th bytes is 0x58 
+21:09:51.266[Debug]/DiscoveryService:the data of [9]th bytes is 0xae 
+21:09:51.266[Debug]/DiscoveryService:the data of [10]th bytes is 0x1f 
+21:09:51.266[Debug]/DiscoveryService:the data of [11]th bytes is 0x1e 
+21:09:51.266[Debug]/DiscoveryService:the data of [12]th bytes is 0xff 
+21:09:51.266[Debug]/DiscoveryService:the data of [13]th bytes is 0x06 
+21:09:51.266[Debug]/DiscoveryService:the data of [14]th bytes is 0x00 
+21:09:51.266[Debug]/DiscoveryService:the data of [15]th bytes is 0x01 
+21:09:51.266[Debug]/DiscoveryService:the data of [16]th bytes is 0x09 
+21:09:51.266[Debug]/DiscoveryService:the data of [17]th bytes is 0x20 
+21:09:51.266[Debug]/DiscoveryService:the data of [18]th bytes is 0x02 
+21:09:51.266[Debug]/DiscoveryService:the data of [19]th bytes is 0x23 
+21:09:51.266[Debug]/DiscoveryService:the data of [20]th bytes is 0x17 
+21:09:51.266[Debug]/DiscoveryService:the data of [21]th bytes is 0x7a 
+21:09:51.266[Debug]/DiscoveryService:the data of [22]th bytes is 0x2f 
+21:09:51.266[Debug]/DiscoveryService:the data of [23]th bytes is 0xc0 
+21:09:51.266[Debug]/DiscoveryService:the data of [24]th bytes is 0x4f 
+21:09:51.266[Debug]/DiscoveryService:the data of [25]th bytes is 0x75 
+21:09:51.266[Debug]/DiscoveryService:the data of [26]th bytes is 0x26 
+21:09:51.266[Debug]/DiscoveryService:the data of [27]th bytes is 0xf4 
+21:09:51.266[Debug]/DiscoveryService:the data of [28]th bytes is 0x70 
+21:09:51.266[Debug]/DiscoveryService:the data of [29]th bytes is 0xb3 
+21:09:51.266[Debug]/DiscoveryService:the data of [30]th bytes is 0xae 
+21:09:51.266[Debug]/DiscoveryService:the data of [31]th bytes is 0x7b 
+21:09:51.266[Debug]/DiscoveryService:the data of [32]th bytes is 0xc4 
+21:09:51.266[Debug]/DiscoveryService:the data of [33]th bytes is 0xce 
+21:09:51.266[Debug]/DiscoveryService:the data of [34]th bytes is 0x63 
+21:09:51.266[Debug]/DiscoveryService:the data of [35]th bytes is 0xa9 
+21:09:51.266[Debug]/DiscoveryService:the data of [36]th bytes is 0x66 
+21:09:51.266[Debug]/DiscoveryService:the data of [37]th bytes is 0x36 
+21:09:51.266[Debug]/DiscoveryService:the data of [38]th bytes is 0x96 
+21:09:51.266[Debug]/DiscoveryService:the data of [39]th bytes is 0x5a 
+21:09:51.266[Debug]/DiscoveryService:the data of [40]th bytes is 0x88 
+21:09:51.266[Debug]/DiscoveryService:the data of [41]th bytes is 0x5b 
+21:09:51.266[Debug]/Native Interface:received event 0x60d 
+21:09:51.266[Debug]/Native Interface:result = 0 
+21:09:51.266[Debug]/Native Interface:result = 2 
+21:09:51.266[Debug]/DiscoveryService:the length of event is 42 
+21:09:51.266[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+21:09:51.266[Debug]/DiscoveryService:the data of [1]th bytes is 0x03 
+21:09:51.266[Debug]/DiscoveryService:the data of [2]th bytes is 0x03 
+21:09:51.266[Debug]/DiscoveryService:the data of [3]th bytes is 0x16 
+21:09:51.266[Debug]/DiscoveryService:the data of [4]th bytes is 0x70 
+21:09:51.266[Debug]/DiscoveryService:the data of [5]th bytes is 0x4f 
+21:09:51.266[Debug]/DiscoveryService:the data of [6]th bytes is 0x20 
+21:09:51.266[Debug]/DiscoveryService:the data of [7]th bytes is 0xe7 
+21:09:51.266[Debug]/DiscoveryService:the data of [8]th bytes is 0x69 
+21:09:51.266[Debug]/DiscoveryService:the data of [9]th bytes is 0xbb 
+21:09:51.266[Debug]/DiscoveryService:the data of [10]th bytes is 0x1f 
+21:09:51.266[Debug]/DiscoveryService:the data of [11]th bytes is 0x1e 
+21:09:51.266[Debug]/DiscoveryService:the data of [12]th bytes is 0xff 
+21:09:51.266[Debug]/DiscoveryService:the data of [13]th bytes is 0x06 
+21:09:51.266[Debug]/DiscoveryService:the data of [14]th bytes is 0x00 
+21:09:51.266[Debug]/DiscoveryService:the data of [15]th bytes is 0x01 
+21:09:51.266[Debug]/DiscoveryService:the data of [16]th bytes is 0x0f 
+21:09:51.266[Debug]/DiscoveryService:the data of [17]th bytes is 0x20 
+21:09:51.266[Debug]/DiscoveryService:the data of [18]th bytes is 0x02 
+21:09:51.266[Debug]/DiscoveryService:the data of [19]th bytes is 0x30 
+21:09:51.266[Debug]/DiscoveryService:the data of [20]th bytes is 0x33 
+21:09:51.266[Debug]/DiscoveryService:the data of [21]th bytes is 0x16 
+21:09:51.266[Debug]/DiscoveryService:the data of [22]th bytes is 0x79 
+21:09:51.266[Debug]/DiscoveryService:the data of [23]th bytes is 0xc8 
+21:09:51.266[Debug]/DiscoveryService:the data of [24]th bytes is 0xd4 
+21:09:51.266[Debug]/DiscoveryService:the data of [25]th bytes is 0xc4 
+21:09:51.266[Debug]/DiscoveryService:the data of [26]th bytes is 0x18 
+21:09:51.266[Debug]/DiscoveryService:the data of [27]th bytes is 0x69 
+21:09:51.266[Debug]/DiscoveryService:the data of [28]th bytes is 0x02 
+21:09:51.266[Debug]/DiscoveryService:the data of [29]th bytes is 0xe0 
+21:09:51.266[Debug]/DiscoveryService:the data of [30]th bytes is 0x2f 
+21:09:51.266[Debug]/DiscoveryService:the data of [31]th bytes is 0x11 
+21:09:51.266[Debug]/DiscoveryService:the data of [32]th bytes is 0x8e 
+21:09:51.266[Debug]/DiscoveryService:the data of [33]th bytes is 0xe0 
+21:09:51.266[Debug]/DiscoveryService:the data of [34]th bytes is 0x47 
+21:09:51.266[Debug]/DiscoveryService:the data of [35]th bytes is 0xee 
+21:09:51.266[Debug]/DiscoveryService:the data of [36]th bytes is 0xcb 
+21:09:51.266[Debug]/DiscoveryService:the data of [37]th bytes is 0x53 
+21:09:51.266[Debug]/DiscoveryService:the data of [38]th bytes is 0xdb 
+21:09:51.266[Debug]/DiscoveryService:the data of [39]th bytes is 0x42 
+21:09:51.266[Debug]/DiscoveryService:the data of [40]th bytes is 0x31 
+21:09:51.266[Debug]/DiscoveryService:the data of [41]th bytes is 0xd2 
+21:10:01.471[Debug]/Native Interface:received event 0x601 
+21:10:01.471[Debug]/Native Interface:result = 4 
+21:10:01.471[Debug]/Native Interface:result = 4 
+21:10:01.471[Debug]/DiscoveryService:Scan finished... 
+21:10:01.471[Debug]/AdaperManager:OnScanFinished... 
+21:10:01.471[Debug]/DiscoveryService:StartScan... 
+21:10:01.471[Debug]/DiscoveryService:StartScan... with result = 0
+21:10:01.486[Debug]/Native Interface:received event 0x67f 
+21:10:01.486[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:01.486[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:01.486[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:01.486[Debug]/AdaperManager:the data of [1]th bytes is 0x04 
+21:10:01.486[Debug]/AdaperManager:the data of [2]th bytes is 0xfe 
+21:10:01.486[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:01.533[Debug]/Native Interface:received event 0x60d 
+21:10:01.533[Debug]/Native Interface:result = 0 
+21:10:01.533[Debug]/Native Interface:result = 2 
+21:10:01.533[Debug]/DiscoveryService:the length of event is 34 
+21:10:01.533[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+21:10:01.533[Debug]/DiscoveryService:the data of [1]th bytes is 0x00 
+21:10:01.533[Debug]/DiscoveryService:the data of [2]th bytes is 0x03 
+21:10:01.533[Debug]/DiscoveryService:the data of [3]th bytes is 0xa2 
+21:10:01.533[Debug]/DiscoveryService:the data of [4]th bytes is 0x6d 
+21:10:01.533[Debug]/DiscoveryService:the data of [5]th bytes is 0xe1 
+21:10:01.533[Debug]/DiscoveryService:the data of [6]th bytes is 0x65 
+21:10:01.533[Debug]/DiscoveryService:the data of [7]th bytes is 0xdb 
+21:10:01.533[Debug]/DiscoveryService:the data of [8]th bytes is 0x78 
+21:10:01.533[Debug]/DiscoveryService:the data of [9]th bytes is 0xac 
+21:10:01.533[Debug]/DiscoveryService:the data of [10]th bytes is 0x17 
+21:10:01.533[Debug]/DiscoveryService:the data of [11]th bytes is 0x02 
+21:10:01.533[Debug]/DiscoveryService:the data of [12]th bytes is 0x01 
+21:10:01.533[Debug]/DiscoveryService:the data of [13]th bytes is 0x1a 
+21:10:01.533[Debug]/DiscoveryService:the data of [14]th bytes is 0x02 
+21:10:01.533[Debug]/DiscoveryService:the data of [15]th bytes is 0x0a 
+21:10:01.533[Debug]/DiscoveryService:the data of [16]th bytes is 0x08 
+21:10:01.533[Debug]/DiscoveryService:the data of [17]th bytes is 0x10 
+21:10:01.533[Debug]/DiscoveryService:the data of [18]th bytes is 0xff 
+21:10:01.533[Debug]/DiscoveryService:the data of [19]th bytes is 0x4c 
+21:10:01.533[Debug]/DiscoveryService:the data of [20]th bytes is 0x00 
+21:10:01.533[Debug]/DiscoveryService:the data of [21]th bytes is 0x0f 
+21:10:01.533[Debug]/DiscoveryService:the data of [22]th bytes is 0x02 
+21:10:01.533[Debug]/DiscoveryService:the data of [23]th bytes is 0x00 
+21:10:01.533[Debug]/DiscoveryService:the data of [24]th bytes is 0x00 
+21:10:01.533[Debug]/DiscoveryService:the data of [25]th bytes is 0x10 
+21:10:01.533[Debug]/DiscoveryService:the data of [26]th bytes is 0x07 
+21:10:01.533[Debug]/DiscoveryService:the data of [27]th bytes is 0x27 
+21:10:01.533[Debug]/DiscoveryService:the data of [28]th bytes is 0x1f 
+21:10:01.533[Debug]/DiscoveryService:the data of [29]th bytes is 0x8a 
+21:10:01.533[Debug]/DiscoveryService:the data of [30]th bytes is 0xc3 
+21:10:01.533[Debug]/DiscoveryService:the data of [31]th bytes is 0xa5 
+21:10:01.533[Debug]/DiscoveryService:the data of [32]th bytes is 0x6b 
+21:10:01.533[Debug]/DiscoveryService:the data of [33]th bytes is 0x38 
+21:10:01.533[Debug]/DiscoveryService:the adv event type is Connectable Undirect Advertisement with RSSI 172
+21:10:01.533[Debug]/DiscoveryService:the address  is 0x78:db:65:e1:6d:a2 
+21:10:01.533[Debug]/DiscoveryService:adv_type 1 length = 2
+21:10:01.533[Debug]/DiscoveryService:adv_type 10 length = 2
+21:10:01.533[Debug]/DiscoveryService:adv_type 255 length = 16
+21:10:01.533[Debug]/DiscoveryService:wait for scan response... 
+21:10:01.595[Debug]/Native Interface:received event 0x60d 
+21:10:01.595[Debug]/Native Interface:result = 0 
+21:10:01.595[Debug]/Native Interface:result = 2 
+21:10:01.595[Debug]/DiscoveryService:the length of event is 42 
+21:10:01.595[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+21:10:01.595[Debug]/DiscoveryService:the data of [1]th bytes is 0x03 
+21:10:01.595[Debug]/DiscoveryService:the data of [2]th bytes is 0x03 
+21:10:01.595[Debug]/DiscoveryService:the data of [3]th bytes is 0x9a 
+21:10:01.595[Debug]/DiscoveryService:the data of [4]th bytes is 0xc9 
+21:10:01.595[Debug]/DiscoveryService:the data of [5]th bytes is 0x83 
+21:10:01.595[Debug]/DiscoveryService:the data of [6]th bytes is 0x30 
+21:10:01.595[Debug]/DiscoveryService:the data of [7]th bytes is 0x41 
+21:10:01.595[Debug]/DiscoveryService:the data of [8]th bytes is 0x57 
+21:10:01.595[Debug]/DiscoveryService:the data of [9]th bytes is 0xb4 
+21:10:01.595[Debug]/DiscoveryService:the data of [10]th bytes is 0x1f 
+21:10:01.595[Debug]/DiscoveryService:the data of [11]th bytes is 0x1e 
+21:10:01.595[Debug]/DiscoveryService:the data of [12]th bytes is 0xff 
+21:10:01.595[Debug]/DiscoveryService:the data of [13]th bytes is 0x06 
+21:10:01.595[Debug]/DiscoveryService:the data of [14]th bytes is 0x00 
+21:10:01.595[Debug]/DiscoveryService:the data of [15]th bytes is 0x01 
+21:10:01.595[Debug]/DiscoveryService:the data of [16]th bytes is 0x09 
+21:10:01.595[Debug]/DiscoveryService:the data of [17]th bytes is 0x20 
+21:10:01.595[Debug]/DiscoveryService:the data of [18]th bytes is 0x02 
+21:10:01.595[Debug]/DiscoveryService:the data of [19]th bytes is 0x8d 
+21:10:01.595[Debug]/DiscoveryService:the data of [20]th bytes is 0x95 
+21:10:01.595[Debug]/DiscoveryService:the data of [21]th bytes is 0xad 
+21:10:01.595[Debug]/DiscoveryService:the data of [22]th bytes is 0x32 
+21:10:01.595[Debug]/DiscoveryService:the data of [23]th bytes is 0x04 
+21:10:01.595[Debug]/DiscoveryService:the data of [24]th bytes is 0xd0 
+21:10:01.595[Debug]/DiscoveryService:the data of [25]th bytes is 0xbc 
+21:10:01.595[Debug]/DiscoveryService:the data of [26]th bytes is 0x15 
+21:10:01.595[Debug]/DiscoveryService:the data of [27]th bytes is 0xdd 
+21:10:01.595[Debug]/DiscoveryService:the data of [28]th bytes is 0xb8 
+21:10:01.595[Debug]/DiscoveryService:the data of [29]th bytes is 0x9c 
+21:10:01.595[Debug]/DiscoveryService:the data of [30]th bytes is 0x9a 
+21:10:01.595[Debug]/DiscoveryService:the data of [31]th bytes is 0xad 
+21:10:01.595[Debug]/DiscoveryService:the data of [32]th bytes is 0x26 
+21:10:01.595[Debug]/DiscoveryService:the data of [33]th bytes is 0x4f 
+21:10:01.595[Debug]/DiscoveryService:the data of [34]th bytes is 0x6f 
+21:10:01.595[Debug]/DiscoveryService:the data of [35]th bytes is 0x67 
+21:10:01.595[Debug]/DiscoveryService:the data of [36]th bytes is 0xb5 
+21:10:01.595[Debug]/DiscoveryService:the data of [37]th bytes is 0x3a 
+21:10:01.595[Debug]/DiscoveryService:the data of [38]th bytes is 0xa5 
+21:10:01.595[Debug]/DiscoveryService:the data of [39]th bytes is 0xe3 
+21:10:01.595[Debug]/DiscoveryService:the data of [40]th bytes is 0x08 
+21:10:01.595[Debug]/DiscoveryService:the data of [41]th bytes is 0xab 
+21:10:01.595[Debug]/Native Interface:received event 0x60d 
+21:10:01.595[Debug]/Native Interface:result = 0 
+21:10:01.595[Debug]/Native Interface:result = 2 
+21:10:01.595[Debug]/DiscoveryService:the length of event is 24 
+21:10:01.595[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+21:10:01.595[Debug]/DiscoveryService:the data of [1]th bytes is 0x00 
+21:10:01.595[Debug]/DiscoveryService:the data of [2]th bytes is 0x00 
+21:10:01.595[Debug]/DiscoveryService:the data of [3]th bytes is 0xd1 
+21:10:01.595[Debug]/DiscoveryService:the data of [4]th bytes is 0x97 
+21:10:01.595[Debug]/DiscoveryService:the data of [5]th bytes is 0x51 
+21:10:01.595[Debug]/DiscoveryService:the data of [6]th bytes is 0xf8 
+21:10:01.595[Debug]/DiscoveryService:the data of [7]th bytes is 0xe6 
+21:10:01.595[Debug]/DiscoveryService:the data of [8]th bytes is 0xa0 
+21:10:01.595[Debug]/DiscoveryService:the data of [9]th bytes is 0xd6 
+21:10:01.595[Debug]/DiscoveryService:the data of [10]th bytes is 0x0d 
+21:10:01.595[Debug]/DiscoveryService:the data of [11]th bytes is 0x02 
+21:10:01.595[Debug]/DiscoveryService:the data of [12]th bytes is 0x01 
+21:10:01.595[Debug]/DiscoveryService:the data of [13]th bytes is 0x06 
+21:10:01.595[Debug]/DiscoveryService:the data of [14]th bytes is 0x03 
+21:10:01.595[Debug]/DiscoveryService:the data of [15]th bytes is 0x19 
+21:10:01.595[Debug]/DiscoveryService:the data of [16]th bytes is 0x00 
+21:10:01.595[Debug]/DiscoveryService:the data of [17]th bytes is 0x00 
+21:10:01.595[Debug]/DiscoveryService:the data of [18]th bytes is 0x05 
+21:10:01.595[Debug]/DiscoveryService:the data of [19]th bytes is 0x02 
+21:10:01.595[Debug]/DiscoveryService:the data of [20]th bytes is 0x12 
+21:10:01.595[Debug]/DiscoveryService:the data of [21]th bytes is 0x18 
+21:10:01.595[Debug]/DiscoveryService:the data of [22]th bytes is 0x0f 
+21:10:01.595[Debug]/DiscoveryService:the data of [23]th bytes is 0x18 
+21:10:01.595[Debug]/DiscoveryService:the adv event type is Connectable Undirect Advertisement with RSSI 214
+21:10:01.595[Debug]/DiscoveryService:the address  is 0xa0:e6:f8:51:97:d1 
+21:10:01.595[Debug]/DiscoveryService:adv_type 1 length = 2
+21:10:01.595[Debug]/DiscoveryService:adv_type 25 length = 3
+21:10:01.595[Debug]/DiscoveryService:adv_type 2 length = 5
+21:10:01.595[Debug]/DiscoveryService:wait for scan response... 
+21:10:01.595[Debug]/Native Interface:received event 0x60d 
+21:10:01.595[Debug]/Native Interface:result = 0 
+21:10:01.595[Debug]/Native Interface:result = 2 
+21:10:01.595[Debug]/DiscoveryService:the length of event is 28 
+21:10:01.595[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+21:10:01.595[Debug]/DiscoveryService:the data of [1]th bytes is 0x04 
+21:10:01.595[Debug]/DiscoveryService:the data of [2]th bytes is 0x00 
+21:10:01.595[Debug]/DiscoveryService:the data of [3]th bytes is 0xd1 
+21:10:01.595[Debug]/DiscoveryService:the data of [4]th bytes is 0x97 
+21:10:01.595[Debug]/DiscoveryService:the data of [5]th bytes is 0x51 
+21:10:01.595[Debug]/DiscoveryService:the data of [6]th bytes is 0xf8 
+21:10:01.595[Debug]/DiscoveryService:the data of [7]th bytes is 0xe6 
+21:10:01.595[Debug]/DiscoveryService:the data of [8]th bytes is 0xa0 
+21:10:01.595[Debug]/DiscoveryService:the data of [9]th bytes is 0xd6 
+21:10:01.595[Debug]/DiscoveryService:the data of [10]th bytes is 0x11 
+21:10:01.595[Debug]/DiscoveryService:the data of [11]th bytes is 0x10 
+21:10:01.595[Debug]/DiscoveryService:the data of [12]th bytes is 0x09 
+21:10:01.595[Debug]/DiscoveryService:the data of [13]th bytes is 0x67 
+21:10:01.595[Debug]/DiscoveryService:the data of [14]th bytes is 0x46 
+21:10:01.595[Debug]/DiscoveryService:the data of [15]th bytes is 0x6f 
+21:10:01.595[Debug]/DiscoveryService:the data of [16]th bytes is 0x72 
+21:10:01.595[Debug]/DiscoveryService:the data of [17]th bytes is 0x63 
+21:10:01.595[Debug]/DiscoveryService:the data of [18]th bytes is 0x65 
+21:10:01.595[Debug]/DiscoveryService:the data of [19]th bytes is 0x56 
+21:10:01.595[Debug]/DiscoveryService:the data of [20]th bytes is 0x45 
+21:10:01.595[Debug]/DiscoveryService:the data of [21]th bytes is 0x4e 
+21:10:01.595[Debug]/DiscoveryService:the data of [22]th bytes is 0x28 
+21:10:01.595[Debug]/DiscoveryService:the data of [23]th bytes is 0x39 
+21:10:01.595[Debug]/DiscoveryService:the data of [24]th bytes is 0x37 
+21:10:01.595[Debug]/DiscoveryService:the data of [25]th bytes is 0x44 
+21:10:01.595[Debug]/DiscoveryService:the data of [26]th bytes is 0x31 
+21:10:01.595[Debug]/DiscoveryService:the data of [27]th bytes is 0x29 
+21:10:01.595[Debug]/DiscoveryService:the adv event type is Scan Responsen with RSSI 214
+21:10:01.595[Debug]/DiscoveryService:the address  is 0xa0:e6:f8:51:97:d1 
+21:10:01.595[Debug]/DiscoveryService:adv_type 9 length = 16
+21:10:01.595[Debug]/DiscoveryService:CheckAdvData result is 0
+21:10:01.595[Debug]/DiscoveryService:all things are already, report to upper level... 
+21:10:01.595[Debug]/DiscoveryService:adv_type 9 length = 16
+21:10:01.595[Debug]/DiscoveryService:device name is:gForceVEN(97D1) 
+21:10:01.595[Debug]/AdaperManager:OnNewDeviceFound... 
+21:10:01.595[Debug]/Native Interface:received event 0x60d 
+21:10:01.595[Debug]/Native Interface:result = 0 
+21:10:01.595[Debug]/Native Interface:result = 2 
+21:10:01.595[Debug]/DiscoveryService:the length of event is 26 
+21:10:01.595[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+21:10:01.595[Debug]/DiscoveryService:the data of [1]th bytes is 0x03 
+21:10:01.595[Debug]/DiscoveryService:the data of [2]th bytes is 0x02 
+21:10:01.595[Debug]/DiscoveryService:the data of [3]th bytes is 0x58 
+21:10:01.595[Debug]/DiscoveryService:the data of [4]th bytes is 0x88 
+21:10:01.595[Debug]/DiscoveryService:the data of [5]th bytes is 0x23 
+21:10:01.595[Debug]/DiscoveryService:the data of [6]th bytes is 0x06 
+21:10:01.595[Debug]/DiscoveryService:the data of [7]th bytes is 0x82 
+21:10:01.595[Debug]/DiscoveryService:the data of [8]th bytes is 0x36 
+21:10:01.595[Debug]/DiscoveryService:the data of [9]th bytes is 0xa7 
+21:10:01.595[Debug]/DiscoveryService:the data of [10]th bytes is 0x0f 
+21:10:01.595[Debug]/DiscoveryService:the data of [11]th bytes is 0x02 
+21:10:01.595[Debug]/DiscoveryService:the data of [12]th bytes is 0x01 
+21:10:01.595[Debug]/DiscoveryService:the data of [13]th bytes is 0x1a 
+21:10:01.595[Debug]/DiscoveryService:the data of [14]th bytes is 0x0b 
+21:10:01.595[Debug]/DiscoveryService:the data of [15]th bytes is 0xff 
+21:10:01.595[Debug]/DiscoveryService:the data of [16]th bytes is 0x4c 
+21:10:01.595[Debug]/DiscoveryService:the data of [17]th bytes is 0x00 
+21:10:01.595[Debug]/DiscoveryService:the data of [18]th bytes is 0x09 
+21:10:01.595[Debug]/DiscoveryService:the data of [19]th bytes is 0x06 
+21:10:01.595[Debug]/DiscoveryService:the data of [20]th bytes is 0x03 
+21:10:01.595[Debug]/DiscoveryService:the data of [21]th bytes is 0x9e 
+21:10:01.595[Debug]/DiscoveryService:the data of [22]th bytes is 0xc0 
+21:10:01.595[Debug]/DiscoveryService:the data of [23]th bytes is 0xa8 
+21:10:01.595[Debug]/DiscoveryService:the data of [24]th bytes is 0x32 
+21:10:01.595[Debug]/DiscoveryService:the data of [25]th bytes is 0xe3 
+21:10:01.595[Debug]/Native Interface:received event 0x60d 
+21:10:01.595[Debug]/Native Interface:result = 0 
+21:10:01.595[Debug]/Native Interface:result = 2 
+21:10:01.595[Debug]/DiscoveryService:the length of event is 29 
+21:10:01.595[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+21:10:01.595[Debug]/DiscoveryService:the data of [1]th bytes is 0x00 
+21:10:01.595[Debug]/DiscoveryService:the data of [2]th bytes is 0x03 
+21:10:01.595[Debug]/DiscoveryService:the data of [3]th bytes is 0xaa 
+21:10:01.595[Debug]/DiscoveryService:the data of [4]th bytes is 0xc5 
+21:10:01.595[Debug]/DiscoveryService:the data of [5]th bytes is 0x54 
+21:10:01.595[Debug]/DiscoveryService:the data of [6]th bytes is 0x02 
+21:10:01.595[Debug]/DiscoveryService:the data of [7]th bytes is 0xff 
+21:10:01.595[Debug]/DiscoveryService:the data of [8]th bytes is 0x46 
+21:10:01.595[Debug]/DiscoveryService:the data of [9]th bytes is 0xc6 
+21:10:01.595[Debug]/DiscoveryService:the data of [10]th bytes is 0x12 
+21:10:01.595[Debug]/DiscoveryService:the data of [11]th bytes is 0x02 
+21:10:01.595[Debug]/DiscoveryService:the data of [12]th bytes is 0x01 
+21:10:01.595[Debug]/DiscoveryService:the data of [13]th bytes is 0x1a 
+21:10:01.595[Debug]/DiscoveryService:the data of [14]th bytes is 0x02 
+21:10:01.595[Debug]/DiscoveryService:the data of [15]th bytes is 0x0a 
+21:10:01.595[Debug]/DiscoveryService:the data of [16]th bytes is 0x0c 
+21:10:01.595[Debug]/DiscoveryService:the data of [17]th bytes is 0x0b 
+21:10:01.595[Debug]/DiscoveryService:the data of [18]th bytes is 0xff 
+21:10:01.595[Debug]/DiscoveryService:the data of [19]th bytes is 0x4c 
+21:10:01.595[Debug]/DiscoveryService:the data of [20]th bytes is 0x00 
+21:10:01.595[Debug]/DiscoveryService:the data of [21]th bytes is 0x10 
+21:10:01.595[Debug]/DiscoveryService:the data of [22]th bytes is 0x06 
+21:10:01.595[Debug]/DiscoveryService:the data of [23]th bytes is 0x07 
+21:10:01.595[Debug]/DiscoveryService:the data of [24]th bytes is 0x19 
+21:10:01.595[Debug]/DiscoveryService:the data of [25]th bytes is 0x58 
+21:10:01.595[Debug]/DiscoveryService:the data of [26]th bytes is 0x44 
+21:10:01.595[Debug]/DiscoveryService:the data of [27]th bytes is 0xf4 
+21:10:01.595[Debug]/DiscoveryService:the data of [28]th bytes is 0x78 
+21:10:01.595[Debug]/DiscoveryService:the adv event type is Connectable Undirect Advertisement with RSSI 198
+21:10:01.595[Debug]/DiscoveryService:the address  is 0x46:ff:02:54:c5:aa 
+21:10:01.595[Debug]/DiscoveryService:adv_type 1 length = 2
+21:10:01.595[Debug]/DiscoveryService:adv_type 10 length = 2
+21:10:01.595[Debug]/DiscoveryService:adv_type 255 length = 11
+21:10:01.595[Debug]/DiscoveryService:wait for scan response... 
+21:10:01.595[Debug]/DiscoveryService:StopScan... 
+21:10:01.595[Debug]/AdaperManager:start to Connect... 
+21:10:01.595[Debug]/DataBase:LoadFile fail, file not exist!!! 
+21:10:01.611[Debug]/Native Interface:received event 0x67f 
+21:10:01.611[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:01.611[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:01.611[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:01.611[Debug]/AdaperManager:the data of [1]th bytes is 0x05 
+21:10:01.611[Debug]/AdaperManager:the data of [2]th bytes is 0xfe 
+21:10:01.611[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:01.611[Debug]/Native Interface:received event 0x601 
+21:10:01.611[Debug]/Native Interface:result = 4 
+21:10:01.611[Debug]/Native Interface:result = 4 
+21:10:01.611[Debug]/DiscoveryService:Scan finished... 
+21:10:01.611[Debug]/Native Interface:received event 0x67f 
+21:10:01.611[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:01.611[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:01.611[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:01.611[Debug]/AdaperManager:the data of [1]th bytes is 0x09 
+21:10:01.611[Debug]/AdaperManager:the data of [2]th bytes is 0xfe 
+21:10:01.611[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:01.689[Debug]/Native Interface:received event 0x605 
+21:10:01.689[Debug]/Native Interface:HCI_EXT_GAP_LINK_ESTABLISHED_MSG 
+21:10:01.689[Debug]/AdaperManager:OnConnectEvent LOGDEBUG with length = 18 
+21:10:01.689[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:01.689[Debug]/AdaperManager:the data of [1]th bytes is 0x00 
+21:10:01.689[Debug]/AdaperManager:the data of [2]th bytes is 0xd1 
+21:10:01.689[Debug]/AdaperManager:the data of [3]th bytes is 0x97 
+21:10:01.689[Debug]/AdaperManager:the data of [4]th bytes is 0x51 
+21:10:01.689[Debug]/AdaperManager:the data of [5]th bytes is 0xf8 
+21:10:01.689[Debug]/AdaperManager:the data of [6]th bytes is 0xe6 
+21:10:01.689[Debug]/AdaperManager:the data of [7]th bytes is 0xa0 
+21:10:01.689[Debug]/AdaperManager:the data of [8]th bytes is 0x00 
+21:10:01.689[Debug]/AdaperManager:the data of [9]th bytes is 0x00 
+21:10:01.689[Debug]/AdaperManager:the data of [10]th bytes is 0x08 
+21:10:01.689[Debug]/AdaperManager:the data of [11]th bytes is 0x20 
+21:10:01.689[Debug]/AdaperManager:the data of [12]th bytes is 0x00 
+21:10:01.689[Debug]/AdaperManager:the data of [13]th bytes is 0x00 
+21:10:01.689[Debug]/AdaperManager:the data of [14]th bytes is 0x00 
+21:10:01.689[Debug]/AdaperManager:the data of [15]th bytes is 0xd0 
+21:10:01.689[Debug]/AdaperManager:the data of [16]th bytes is 0x07 
+21:10:01.689[Debug]/AdaperManager:the data of [17]th bytes is 0x00 
+21:10:01.689[Debug]/AdaperManager:mConnectingDevice.size() = 1 
+21:10:01.689[Debug]/AdaperManager:mConnectedDevice.size() = 0 
+21:10:01.689[Debug]/Remote Device:Init thread to process message... 
+21:10:01.799[Debug]/Remote Device:RemoteDevice Thread id = 1e34 
+21:10:01.799[Debug]/Remote Device:----->ProcessMessage event = 0x900 sizeof(MESSAGE) = 204 
+21:10:01.799[Debug]/Native Interface:received event 0x60c 
+21:10:01.799[Debug]/Native Interface:HCI_EXT_GAP_SLAVE_REQUESTED_SECURITY_MSG 
+21:10:01.799[Debug]/AdaperManager:OnEvent with length = 10 
+21:10:01.815[Debug]/Remote Device:Message.size() = 0x1 
+21:10:01.815[Debug]/Remote Device:received message 0x0900 
+21:10:01.815[Debug]/Remote Device:GF_DEVICE_STATE_IDLE state received message 
+21:10:01.815[Debug]/Remote Device:IdleStateProcessMessage process Message = 2304 
+21:10:01.815[Debug]/Remote Device:GF_DEVICE_EVENT_DEVICE_CONNECTED with length = 18
+21:10:01.815[Debug]/Remote Device:the data of [0]th bytes is 0x00 
+21:10:01.815[Debug]/Remote Device:the data of [1]th bytes is 0x00 
+21:10:01.815[Debug]/Remote Device:the data of [2]th bytes is 0xd1 
+21:10:01.815[Debug]/Remote Device:the data of [3]th bytes is 0x97 
+21:10:01.815[Debug]/Remote Device:the data of [4]th bytes is 0x51 
+21:10:01.815[Debug]/Remote Device:the data of [5]th bytes is 0xf8 
+21:10:01.815[Debug]/Remote Device:the data of [6]th bytes is 0xe6 
+21:10:01.815[Debug]/Remote Device:the data of [7]th bytes is 0xa0 
+21:10:01.815[Debug]/Remote Device:the data of [8]th bytes is 0x00 
+21:10:01.815[Debug]/Remote Device:the data of [9]th bytes is 0x00 
+21:10:01.815[Debug]/Remote Device:the data of [10]th bytes is 0x08 
+21:10:01.815[Debug]/Remote Device:the data of [11]th bytes is 0x20 
+21:10:01.815[Debug]/Remote Device:the data of [12]th bytes is 0x00 
+21:10:01.815[Debug]/Remote Device:the data of [13]th bytes is 0x00 
+21:10:01.815[Debug]/Remote Device:the data of [14]th bytes is 0x00 
+21:10:01.815[Debug]/Remote Device:the data of [15]th bytes is 0xd0 
+21:10:01.815[Debug]/Remote Device:the data of [16]th bytes is 0x07 
+21:10:01.815[Debug]/Remote Device:the data of [17]th bytes is 0x00 
+21:10:01.815[Debug]/Remote Device:mHandle = 0x00 
+21:10:01.815[Debug]/Remote Device:mConnRole = 0x08 
+21:10:01.815[Debug]/Remote Device:mConnInternal = 0x20 
+21:10:01.815[Debug]/Remote Device:mSlaveLatency = 0x00 
+21:10:01.815[Debug]/Remote Device:mConnTimeout = 0x7d0 
+21:10:01.815[Debug]/Remote Device:mClockAccuracy = 0x00 
+21:10:01.815[Debug]/DataBase:LoadFile fail, file not exist!!! 
+21:10:01.815[Debug]/Remote Device:Start to Authenticat device... 
+21:10:01.815[Debug]/Native Interface:received event 0x67f 
+21:10:01.815[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:01.815[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:01.815[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:01.815[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:01.815[Debug]/AdaperManager:the data of [1]th bytes is 0x0b 
+21:10:01.815[Debug]/AdaperManager:the data of [2]th bytes is 0xfe 
+21:10:01.815[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:01.877[Debug]/Remote Device:Message.size() = 0x1 
+21:10:01.877[Debug]/Remote Device:received message 0x0914 
+21:10:01.877[Debug]/Remote Device:GF_DEVICE_STATE_W4SECU state received message 
+21:10:01.877[Debug]/Remote Device:W4SecuStateProcessMessage process Message = 2324 
+21:10:02.737[Debug]/Native Interface:received event 0x60a 
+21:10:02.737[Debug]/Native Interface:HCI_EXT_GAP_AUTH_COMPLETE_MSG 
+21:10:02.737[Debug]/AdaperManager:OnEvent with length = 104 
+21:10:02.737[Debug]/AdaperManager:call ProcessMessage 
+21:10:02.737[Debug]/Remote Device:----->ProcessMessage event = 0x902 sizeof(MESSAGE) = 204 
+21:10:02.753[Debug]/Remote Device:Message.size() = 0x1 
+21:10:02.753[Debug]/Remote Device:received message 0x0902 
+21:10:02.753[Debug]/Remote Device:GF_DEVICE_STATE_W4SECU state received message 
+21:10:02.753[Debug]/Remote Device:W4SecuStateProcessMessage process Message = 2306 
+21:10:02.753[Debug]/Remote Device:GF_DEVICE_EVENT_AUTH_COMPLETE with length = 104
+21:10:02.753[Debug]/Remote Device:the data of [0]th bytes is 0x00 
+21:10:02.753[Debug]/Remote Device:the data of [1]th bytes is 0x00 
+21:10:02.753[Debug]/Remote Device:the data of [2]th bytes is 0x00 
+21:10:02.753[Debug]/Remote Device:the data of [3]th bytes is 0x01 
+21:10:02.753[Debug]/Remote Device:the data of [4]th bytes is 0x01 
+21:10:02.753[Debug]/Remote Device:the data of [5]th bytes is 0x10 
+21:10:02.753[Debug]/Remote Device:the data of [6]th bytes is 0x71 
+21:10:02.753[Debug]/Remote Device:the data of [7]th bytes is 0x6b 
+21:10:02.753[Debug]/Remote Device:the data of [8]th bytes is 0xc5 
+21:10:02.753[Debug]/Remote Device:the data of [9]th bytes is 0xe5 
+21:10:02.753[Debug]/Remote Device:the data of [10]th bytes is 0x74 
+21:10:02.753[Debug]/Remote Device:the data of [11]th bytes is 0xb2 
+21:10:02.753[Debug]/Remote Device:the data of [12]th bytes is 0xdf 
+21:10:02.753[Debug]/Remote Device:the data of [13]th bytes is 0x9c 
+21:10:02.753[Debug]/Remote Device:the data of [14]th bytes is 0x3e 
+21:10:02.753[Debug]/Remote Device:the data of [15]th bytes is 0xd0 
+21:10:02.753[Debug]/Remote Device:the data of [16]th bytes is 0x8c 
+21:10:02.753[Debug]/Remote Device:the data of [17]th bytes is 0xf5 
+21:10:02.753[Debug]/Remote Device:the data of [18]th bytes is 0x10 
+21:10:02.753[Debug]/Remote Device:the data of [19]th bytes is 0x78 
+21:10:02.753[Debug]/Remote Device:the data of [20]th bytes is 0x63 
+21:10:02.753[Debug]/Remote Device:the data of [21]th bytes is 0xb7 
+21:10:02.753[Debug]/Remote Device:the data of [22]th bytes is 0xda 
+21:10:02.753[Debug]/Remote Device:the data of [23]th bytes is 0x76 
+21:10:02.753[Debug]/Remote Device:the data of [24]th bytes is 0x55 
+21:10:02.753[Debug]/Remote Device:the data of [25]th bytes is 0x1f 
+21:10:02.753[Debug]/Remote Device:the data of [26]th bytes is 0x43 
+21:10:02.753[Debug]/Remote Device:the data of [27]th bytes is 0x16 
+21:10:02.753[Debug]/Remote Device:the data of [28]th bytes is 0x61 
+21:10:02.753[Debug]/Remote Device:the data of [29]th bytes is 0xd6 
+21:10:02.753[Debug]/Remote Device:the data of [30]th bytes is 0x3a 
+21:10:02.753[Debug]/Remote Device:the data of [31]th bytes is 0x87 
+21:10:02.753[Debug]/Remote Device:the data of [32]th bytes is 0x01 
+21:10:02.753[Debug]/Remote Device:the data of [33]th bytes is 0x10 
+21:10:02.753[Debug]/Remote Device:the data of [34]th bytes is 0x4f 
+21:10:02.753[Debug]/Remote Device:the data of [35]th bytes is 0x95 
+21:10:02.753[Debug]/Remote Device:the data of [36]th bytes is 0x72 
+21:10:02.753[Debug]/Remote Device:the data of [37]th bytes is 0xf3 
+21:10:02.753[Debug]/Remote Device:the data of [38]th bytes is 0xbe 
+21:10:02.753[Debug]/Remote Device:the data of [39]th bytes is 0x5f 
+21:10:02.753[Debug]/Remote Device:the data of [40]th bytes is 0x38 
+21:10:02.753[Debug]/Remote Device:the data of [41]th bytes is 0x46 
+21:10:02.753[Debug]/Remote Device:the data of [42]th bytes is 0xee 
+21:10:02.753[Debug]/Remote Device:the data of [43]th bytes is 0x78 
+21:10:02.753[Debug]/Remote Device:the data of [44]th bytes is 0x3c 
+21:10:02.753[Debug]/Remote Device:the data of [45]th bytes is 0xdd 
+21:10:02.753[Debug]/Remote Device:the data of [46]th bytes is 0xc1 
+21:10:02.753[Debug]/Remote Device:the data of [47]th bytes is 0xc8 
+21:10:02.753[Debug]/Remote Device:the data of [48]th bytes is 0x8f 
+21:10:02.753[Debug]/Remote Device:the data of [49]th bytes is 0x1c 
+21:10:02.753[Debug]/Remote Device:the data of [50]th bytes is 0x83 
+21:10:02.753[Debug]/Remote Device:the data of [51]th bytes is 0x32 
+21:10:02.753[Debug]/Remote Device:the data of [52]th bytes is 0xdd 
+21:10:02.753[Debug]/Remote Device:the data of [53]th bytes is 0x62 
+21:10:02.753[Debug]/Remote Device:the data of [54]th bytes is 0x8a 
+21:10:02.753[Debug]/Remote Device:the data of [55]th bytes is 0xdb 
+21:10:02.753[Debug]/Remote Device:the data of [56]th bytes is 0x72 
+21:10:02.753[Debug]/Remote Device:the data of [57]th bytes is 0xdf 
+21:10:02.753[Debug]/Remote Device:the data of [58]th bytes is 0x05 
+21:10:02.753[Debug]/Remote Device:the data of [59]th bytes is 0x9f 
+21:10:02.753[Debug]/Remote Device:the data of [60]th bytes is 0x01 
+21:10:02.753[Debug]/Remote Device:the data of [61]th bytes is 0x1d 
+21:10:02.753[Debug]/Remote Device:the data of [62]th bytes is 0xac 
+21:10:02.753[Debug]/Remote Device:the data of [63]th bytes is 0x77 
+21:10:02.753[Debug]/Remote Device:the data of [64]th bytes is 0xcb 
+21:10:02.753[Debug]/Remote Device:the data of [65]th bytes is 0x77 
+21:10:02.753[Debug]/Remote Device:the data of [66]th bytes is 0x55 
+21:10:02.753[Debug]/Remote Device:the data of [67]th bytes is 0x4e 
+21:10:02.753[Debug]/Remote Device:the data of [68]th bytes is 0x6e 
+21:10:02.753[Debug]/Remote Device:the data of [69]th bytes is 0x87 
+21:10:02.753[Debug]/Remote Device:the data of [70]th bytes is 0x83 
+21:10:02.753[Debug]/Remote Device:the data of [71]th bytes is 0xd0 
+21:10:02.753[Debug]/Remote Device:the data of [72]th bytes is 0xe7 
+21:10:02.753[Debug]/Remote Device:the data of [73]th bytes is 0x06 
+21:10:02.753[Debug]/Remote Device:the data of [74]th bytes is 0xe5 
+21:10:02.753[Debug]/Remote Device:the data of [75]th bytes is 0xa0 
+21:10:02.753[Debug]/Remote Device:the data of [76]th bytes is 0x10 
+21:10:02.753[Debug]/Remote Device:the data of [77]th bytes is 0xd1 
+21:10:02.753[Debug]/Remote Device:the data of [78]th bytes is 0x97 
+21:10:02.753[Debug]/Remote Device:the data of [79]th bytes is 0x51 
+21:10:02.753[Debug]/Remote Device:the data of [80]th bytes is 0xf8 
+21:10:02.753[Debug]/Remote Device:the data of [81]th bytes is 0xe6 
+21:10:02.753[Debug]/Remote Device:the data of [82]th bytes is 0xa0 
+21:10:02.753[Debug]/Remote Device:the data of [83]th bytes is 0x01 
+21:10:02.753[Debug]/Remote Device:the data of [84]th bytes is 0x11 
+21:10:02.753[Debug]/Remote Device:the data of [85]th bytes is 0x4b 
+21:10:02.753[Debug]/Remote Device:the data of [86]th bytes is 0x9f 
+21:10:02.753[Debug]/Remote Device:the data of [87]th bytes is 0x43 
+21:10:02.753[Debug]/Remote Device:the data of [88]th bytes is 0x09 
+21:10:02.753[Debug]/Remote Device:the data of [89]th bytes is 0x05 
+21:10:02.753[Debug]/Remote Device:the data of [90]th bytes is 0x29 
+21:10:02.753[Debug]/Remote Device:the data of [91]th bytes is 0x8b 
+21:10:02.753[Debug]/Remote Device:the data of [92]th bytes is 0xe8 
+21:10:02.753[Debug]/Remote Device:the data of [93]th bytes is 0xf9 
+21:10:02.753[Debug]/Remote Device:the data of [94]th bytes is 0xc2 
+21:10:02.753[Debug]/Remote Device:the data of [95]th bytes is 0x54 
+21:10:02.753[Debug]/Remote Device:the data of [96]th bytes is 0x85 
+21:10:02.753[Debug]/Remote Device:the data of [97]th bytes is 0x65 
+21:10:02.753[Debug]/Remote Device:the data of [98]th bytes is 0x95 
+21:10:02.753[Debug]/Remote Device:the data of [99]th bytes is 0xbf 
+21:10:02.753[Debug]/Remote Device:the data of [100]th bytes is 0xff 
+21:10:02.753[Debug]/Remote Device:the data of [101]th bytes is 0xff 
+21:10:02.753[Debug]/Remote Device:the data of [102]th bytes is 0xff 
+21:10:02.753[Debug]/Remote Device:the data of [103]th bytes is 0xff 
+21:10:02.753[Debug]/Remote Device:Link Key available 111 !!! 
+21:10:02.753[Debug]/Remote Device:GF_DEVICE_EVENT_AUTH_COMPLETE with keysize = 16!! 
+ 21:10:02.753[Debug]/Remote Device:the mLTK of [0]th bytes is 0x4f 
+21:10:02.753[Debug]/Remote Device:the mLTK of [1]th bytes is 0x95 
+21:10:02.753[Debug]/Remote Device:the mLTK of [2]th bytes is 0x72 
+21:10:02.753[Debug]/Remote Device:the mLTK of [3]th bytes is 0xf3 
+21:10:02.753[Debug]/Remote Device:the mLTK of [4]th bytes is 0xbe 
+21:10:02.753[Debug]/Remote Device:the mLTK of [5]th bytes is 0x5f 
+21:10:02.753[Debug]/Remote Device:the mLTK of [6]th bytes is 0x38 
+21:10:02.753[Debug]/Remote Device:the mLTK of [7]th bytes is 0x46 
+21:10:02.753[Debug]/Remote Device:the mLTK of [8]th bytes is 0xee 
+21:10:02.753[Debug]/Remote Device:the mLTK of [9]th bytes is 0x78 
+21:10:02.753[Debug]/Remote Device:the mLTK of [10]th bytes is 0x3c 
+21:10:02.753[Debug]/Remote Device:the mLTK of [11]th bytes is 0xdd 
+21:10:02.753[Debug]/Remote Device:the mLTK of [12]th bytes is 0xc1 
+21:10:02.753[Debug]/Remote Device:the mLTK of [13]th bytes is 0xc8 
+21:10:02.753[Debug]/Remote Device:the mLTK of [14]th bytes is 0x8f 
+21:10:02.753[Debug]/Remote Device:the mLTK of [15]th bytes is 0x1c 
+21:10:02.753[Debug]/Remote Device:GF_DEVICE_EVENT_AUTH_COMPLETE with mDIV = 0x3283!! 
+ 21:10:02.753[Debug]/Remote Device:the mRAND of [0]th bytes is 0xdd 
+21:10:02.753[Debug]/Remote Device:the mRAND of [1]th bytes is 0x62 
+21:10:02.753[Debug]/Remote Device:the mRAND of [2]th bytes is 0x8a 
+21:10:02.753[Debug]/Remote Device:the mRAND of [3]th bytes is 0xdb 
+21:10:02.753[Debug]/Remote Device:the mRAND of [4]th bytes is 0x72 
+21:10:02.753[Debug]/Remote Device:the mRAND of [5]th bytes is 0xdf 
+21:10:02.753[Debug]/Remote Device:the mRAND of [6]th bytes is 0x05 
+21:10:02.753[Debug]/Remote Device:the mRAND of [7]th bytes is 0x9f 
+21:10:02.753[Debug]/Remote Device:---------->mInterface->Bond start....
+21:10:02.753[Debug]/Remote Device:---------->mInterface->Bond end....
+21:10:02.768[Debug]/Native Interface:received event 0x67f 
+21:10:02.768[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:02.768[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:02.768[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:02.768[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:02.768[Debug]/AdaperManager:the data of [1]th bytes is 0x0f 
+21:10:02.768[Debug]/AdaperManager:the data of [2]th bytes is 0xfe 
+21:10:02.768[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:02.815[Debug]/Remote Device:Message.size() = 0x1 
+21:10:02.815[Debug]/Remote Device:received message 0x0914 
+21:10:02.815[Debug]/Remote Device:GF_DEVICE_STATE_W4SECU state received message 
+21:10:02.815[Debug]/Remote Device:W4SecuStateProcessMessage process Message = 2324 
+21:10:03.128[Debug]/Native Interface:received event 0x60e 
+21:10:03.128[Debug]/AdaperManager:OnEvent with length = 3 
+21:10:03.128[Debug]/AdaperManager:call ProcessMessage 
+21:10:03.128[Debug]/Remote Device:----->ProcessMessage event = 0x903 sizeof(MESSAGE) = 204 
+21:10:03.190[Debug]/Remote Device:Message.size() = 0x1 
+21:10:03.190[Debug]/Remote Device:received message 0x0903 
+21:10:03.190[Debug]/Remote Device:GF_DEVICE_STATE_W4SECU state received message 
+21:10:03.190[Debug]/Remote Device:W4SecuStateProcessMessage process Message = 2307 
+21:10:03.190[Debug]/Remote Device:BondComplete with length = 3
+21:10:03.190[Debug]/Remote Device:BondComplete successful!!!
+21:10:03.190[Debug]/Remote Device:Gatt start to exchange MTU size! 
+21:10:03.190[Debug]/Native Interface:received event 0x67f 
+21:10:03.190[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:03.190[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:03.190[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:03.190[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:03.190[Debug]/AdaperManager:the data of [1]th bytes is 0x82 
+21:10:03.190[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:03.190[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:03.237[Debug]/Native Interface:received event 0x503 
+21:10:03.237[Debug]/Native Interface:ATT_EXCHANGE_MTU_MSG 
+21:10:03.237[Debug]/AdaperManager:OnEvent with length = 6 
+21:10:03.237[Debug]/AdaperManager:call ProcessMessage 
+21:10:03.237[Debug]/Remote Device:----->ProcessMessage event = 0x911 sizeof(MESSAGE) = 204 
+21:10:03.253[Debug]/Remote Device:Message.size() = 0x2 
+21:10:03.253[Debug]/Remote Device:received message 0x0914 
+21:10:03.253[Debug]/Remote Device:GF_DEVICE_STATE_GATT_PRI_SVC state received message 
+21:10:03.253[Debug]/Remote Device:W4GattPriSvcStateProcessMessage process Message = 2324 
+21:10:03.253[Debug]/Remote Device:Message.size() = 0x1 
+21:10:03.253[Debug]/Remote Device:received message 0x0911 
+21:10:03.253[Debug]/Remote Device:GF_DEVICE_STATE_GATT_PRI_SVC state received message 
+21:10:03.253[Debug]/Remote Device:W4GattPriSvcStateProcessMessage process Message = 2321 
+21:10:03.253[Debug]/Remote Device:Server_MTU_Size = 0x92 
+21:10:03.253[Debug]/Remote Device:start to Load GATT Service ... 
+21:10:03.253[Debug]/Remote Device:start to discaovery all primary service.
+21:10:03.253[Debug]/Native Interface:received event 0x67f 
+21:10:03.253[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:03.253[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:03.253[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:03.253[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:03.253[Debug]/AdaperManager:the data of [1]th bytes is 0x90 
+21:10:03.253[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:03.253[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:03.316[Debug]/Remote Device:Message.size() = 0x1 
+21:10:03.316[Debug]/Remote Device:received message 0x0914 
+21:10:03.316[Debug]/Remote Device:GF_DEVICE_STATE_GATT_PRI_SVC state received message 
+21:10:03.316[Debug]/Remote Device:W4GattPriSvcStateProcessMessage process Message = 2324 
+21:10:03.316[Debug]/Native Interface:received event 0x511 
+21:10:03.316[Debug]/Native Interface:ATT_READ_BY_GRP_TYPE_MSG 
+21:10:03.316[Debug]/AdaperManager:OnEvent with length = 23 
+21:10:03.316[Debug]/AdaperManager:call ProcessMessage 
+21:10:03.316[Debug]/Remote Device:----->ProcessMessage event = 0x905 sizeof(MESSAGE) = 204 
+21:10:03.379[Debug]/Remote Device:Message.size() = 0x1 
+21:10:03.379[Debug]/Remote Device:received message 0x0905 
+21:10:03.379[Debug]/Remote Device:GF_DEVICE_STATE_GATT_PRI_SVC state received message 
+21:10:03.379[Debug]/Remote Device:W4GattPriSvcStateProcessMessage process Message = 2309 
+21:10:03.379[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_GRP_TYPE_MSG with length = 23
+21:10:03.379[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_GRP_TYPE_MSG with pair_len = 6
+21:10:03.379[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_GRP_TYPE_MSG with status = 0
+21:10:03.394[Debug]/Native Interface:received event 0x511 
+21:10:03.394[Debug]/Native Interface:ATT_READ_BY_GRP_TYPE_MSG 
+21:10:03.394[Debug]/AdaperManager:OnEvent with length = 17 
+21:10:03.394[Debug]/AdaperManager:call ProcessMessage 
+21:10:03.394[Debug]/Remote Device:----->ProcessMessage event = 0x905 sizeof(MESSAGE) = 204 
+21:10:03.441[Debug]/Remote Device:Message.size() = 0x1 
+21:10:03.441[Debug]/Remote Device:received message 0x0905 
+21:10:03.441[Debug]/Remote Device:GF_DEVICE_STATE_GATT_PRI_SVC state received message 
+21:10:03.441[Debug]/Remote Device:W4GattPriSvcStateProcessMessage process Message = 2309 
+21:10:03.441[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_GRP_TYPE_MSG with length = 17
+21:10:03.441[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_GRP_TYPE_MSG with pair_len = 6
+21:10:03.441[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_GRP_TYPE_MSG with status = 0
+21:10:03.488[Debug]/Native Interface:received event 0x511 
+21:10:03.488[Debug]/Native Interface:ATT_READ_BY_GRP_TYPE_MSG 
+21:10:03.488[Debug]/AdaperManager:OnEvent with length = 25 
+21:10:03.488[Debug]/AdaperManager:call ProcessMessage 
+21:10:03.488[Debug]/Remote Device:----->ProcessMessage event = 0x905 sizeof(MESSAGE) = 204 
+21:10:03.504[Debug]/Remote Device:Message.size() = 0x1 
+21:10:03.504[Debug]/Remote Device:received message 0x0905 
+21:10:03.504[Debug]/Remote Device:GF_DEVICE_STATE_GATT_PRI_SVC state received message 
+21:10:03.504[Debug]/Remote Device:W4GattPriSvcStateProcessMessage process Message = 2309 
+21:10:03.504[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_GRP_TYPE_MSG with length = 25
+21:10:03.504[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_GRP_TYPE_MSG with pair_len = 20
+21:10:03.504[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_GRP_TYPE_MSG with status = 0
+21:10:03.566[Debug]/Native Interface:received event 0x511 
+21:10:03.566[Debug]/Native Interface:ATT_READ_BY_GRP_TYPE_MSG 
+21:10:03.566[Debug]/AdaperManager:OnEvent with length = 11 
+21:10:03.566[Debug]/AdaperManager:call ProcessMessage 
+21:10:03.566[Debug]/Remote Device:----->ProcessMessage event = 0x905 sizeof(MESSAGE) = 204 
+21:10:03.566[Debug]/Native Interface:received event 0x511 
+21:10:03.566[Debug]/Native Interface:ATT_READ_BY_GRP_TYPE_MSG 
+21:10:03.566[Debug]/AdaperManager:OnEvent with length = 4 
+21:10:03.566[Debug]/AdaperManager:call ProcessMessage 
+21:10:03.566[Debug]/Remote Device:----->ProcessMessage event = 0x905 sizeof(MESSAGE) = 204 
+21:10:03.629[Debug]/Remote Device:Message.size() = 0x2 
+21:10:03.629[Debug]/Remote Device:received message 0x0905 
+21:10:03.629[Debug]/Remote Device:GF_DEVICE_STATE_GATT_PRI_SVC state received message 
+21:10:03.629[Debug]/Remote Device:W4GattPriSvcStateProcessMessage process Message = 2309 
+21:10:03.629[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_GRP_TYPE_MSG with length = 11
+21:10:03.629[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_GRP_TYPE_MSG with pair_len = 6
+21:10:03.629[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_GRP_TYPE_MSG with status = 0
+21:10:03.629[Debug]/Remote Device:Message.size() = 0x1 
+21:10:03.629[Debug]/Remote Device:received message 0x0905 
+21:10:03.629[Debug]/Remote Device:GF_DEVICE_STATE_GATT_PRI_SVC state received message 
+21:10:03.629[Debug]/Remote Device:W4GattPriSvcStateProcessMessage process Message = 2309 
+21:10:03.629[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_GRP_TYPE_MSG with length = 4
+21:10:03.629[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_GRP_TYPE_MSG with pair_len = 32
+21:10:03.629[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_GRP_TYPE_MSG with status = 26
+21:10:03.629[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_GRP_TYPE_MSG completeed with service number is 7! 
+21:10:03.629[Debug]/Remote Device:start to discovery included service of 0th primary service!!!
+21:10:03.629[Debug]/Native Interface:received event 0x67f 
+21:10:03.629[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:03.629[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:03.629[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:03.629[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:03.629[Debug]/AdaperManager:the data of [1]th bytes is 0xb0 
+21:10:03.629[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:03.629[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:03.691[Debug]/Remote Device:Message.size() = 0x1 
+21:10:03.691[Debug]/Remote Device:received message 0x0914 
+21:10:03.691[Debug]/Remote Device:GF_DEVICE_STATE_GATT_INC_SVC state received message 
+21:10:03.691[Debug]/Remote Device:W4GattIncSvcStateProcessMessage process Message = 2324 
+21:10:03.691[Debug]/Native Interface:received event 0x501 
+21:10:03.691[Debug]/Native Interface:ATT_ERROR_MSG 
+21:10:03.691[Debug]/AdaperManager:OnEvent with length = 8 
+21:10:03.691[Debug]/AdaperManager:call ProcessMessage 
+21:10:03.691[Debug]/Remote Device:----->ProcessMessage event = 0x909 sizeof(MESSAGE) = 204 
+21:10:03.754[Debug]/Remote Device:Message.size() = 0x1 
+21:10:03.754[Debug]/Remote Device:received message 0x0909 
+21:10:03.754[Debug]/Remote Device:GF_DEVICE_STATE_GATT_INC_SVC state received message 
+21:10:03.754[Debug]/Remote Device:W4GattIncSvcStateProcessMessage process Message = 2313 
+21:10:03.754[Debug]/Remote Device:start to find the characteristic of  0th service. 
+21:10:03.754[Debug]/Native Interface:received event 0x67f 
+21:10:03.754[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:03.754[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:03.754[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:03.754[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:03.754[Debug]/AdaperManager:the data of [1]th bytes is 0xb2 
+21:10:03.754[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:03.754[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:03.801[Debug]/Native Interface:received event 0x509 
+21:10:03.801[Debug]/Native Interface:ATT_READ_BY_TYPE_MSG 
+21:10:03.801[Debug]/AdaperManager:OnEvent with length = 26 
+21:10:03.801[Debug]/AdaperManager:call ProcessMessage 
+21:10:03.801[Debug]/Remote Device:----->ProcessMessage event = 0x906 sizeof(MESSAGE) = 204 
+21:10:03.817[Debug]/Remote Device:Message.size() = 0x2 
+21:10:03.817[Debug]/Remote Device:received message 0x0914 
+21:10:03.817[Debug]/Remote Device:GF_DEVICE_STATE_GATT_DIS_CHARC state received message 
+21:10:03.817[Debug]/Remote Device:W4GattDisCharcStateProcessMessage process Message = 2324 
+21:10:03.817[Debug]/Remote Device:Message.size() = 0x1 
+21:10:03.817[Debug]/Remote Device:received message 0x0906 
+21:10:03.817[Debug]/Remote Device:GF_DEVICE_STATE_GATT_DIS_CHARC state received message 
+21:10:03.817[Debug]/Remote Device:W4GattDisCharcStateProcessMessage process Message = 2310 
+21:10:03.817[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_TYPE_MSG with status = 0
+21:10:03.817[Debug]/Remote Device:mService.mCurrentPriService = 0 characteristic number = 3. 
+21:10:03.879[Debug]/Native Interface:received event 0x509 
+21:10:03.879[Debug]/Native Interface:ATT_READ_BY_TYPE_MSG 
+21:10:03.879[Debug]/AdaperManager:OnEvent with length = 4 
+21:10:03.879[Debug]/AdaperManager:call ProcessMessage 
+21:10:03.879[Debug]/Remote Device:----->ProcessMessage event = 0x906 sizeof(MESSAGE) = 204 
+21:10:03.942[Debug]/Remote Device:Message.size() = 0x1 
+21:10:03.942[Debug]/Remote Device:received message 0x0906 
+21:10:03.942[Debug]/Remote Device:GF_DEVICE_STATE_GATT_DIS_CHARC state received message 
+21:10:03.942[Debug]/Remote Device:W4GattDisCharcStateProcessMessage process Message = 2310 
+21:10:03.942[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_TYPE_MSG with status = 26
+21:10:03.942[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_TYPE_MSG completeed with characteristic number is 3! 
+21:10:03.942[Debug]/Remote Device:start to read value------>! 
+21:10:03.942[Debug]/Native Interface:received event 0x67f 
+21:10:03.942[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:03.942[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:03.942[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:03.942[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:03.942[Debug]/AdaperManager:the data of [1]th bytes is 0x8a 
+21:10:03.942[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:03.942[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:04.004[Debug]/Remote Device:Message.size() = 0x1 
+21:10:04.004[Debug]/Remote Device:received message 0x0914 
+21:10:04.004[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:04.004[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2324 
+21:10:04.004[Debug]/Native Interface:received event 0x50b 
+21:10:04.004[Debug]/Native Interface:ATT_READ_MSG 
+21:10:04.004[Debug]/AdaperManager:OnEvent with length = 19 
+21:10:04.004[Debug]/AdaperManager:call ProcessMessage 
+21:10:04.004[Debug]/Remote Device:----->ProcessMessage event = 0x907 sizeof(MESSAGE) = 204 
+21:10:04.067[Debug]/Remote Device:Message.size() = 0x1 
+21:10:04.067[Debug]/Remote Device:received message 0x0907 
+21:10:04.067[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:04.067[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2311 
+21:10:04.067[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG 
+21:10:04.067[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:04.067[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG with length = 15 !!!
+21:10:04.067[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:04.067[Debug]/Remote Device:start to DiscoveryDescriptor!!!
+21:10:04.067[Debug]/Remote Device:start_handle = 4, end_handle = 3 !!!
+21:10:04.067[Error]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG no characteristic descriptor exist, move to next characteristic!!!
+21:10:04.067[Debug]/Native Interface:received event 0x67f 
+21:10:04.067[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:04.067[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:04.067[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:04.067[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:04.067[Debug]/AdaperManager:the data of [1]th bytes is 0x8a 
+21:10:04.067[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:04.067[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:04.114[Debug]/Native Interface:received event 0x50b 
+21:10:04.114[Debug]/Native Interface:ATT_READ_MSG 
+21:10:04.114[Debug]/AdaperManager:OnEvent with length = 6 
+21:10:04.114[Debug]/AdaperManager:call ProcessMessage 
+21:10:04.114[Debug]/Remote Device:----->ProcessMessage event = 0x907 sizeof(MESSAGE) = 204 
+21:10:04.130[Debug]/Remote Device:Message.size() = 0x2 
+21:10:04.130[Debug]/Remote Device:received message 0x0914 
+21:10:04.130[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:04.130[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2324 
+21:10:04.130[Debug]/Remote Device:Message.size() = 0x1 
+21:10:04.130[Debug]/Remote Device:received message 0x0907 
+21:10:04.130[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:04.130[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2311 
+21:10:04.130[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG 
+21:10:04.130[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:04.130[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG with length = 2 !!!
+21:10:04.130[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:04.130[Debug]/Remote Device:start to DiscoveryDescriptor!!!
+21:10:04.130[Debug]/Remote Device:start_handle = 6, end_handle = 5 !!!
+21:10:04.130[Error]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG no characteristic descriptor exist, move to next characteristic!!!
+21:10:04.130[Debug]/Native Interface:received event 0x67f 
+21:10:04.130[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:04.130[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:04.130[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:04.130[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:04.130[Debug]/AdaperManager:the data of [1]th bytes is 0x8a 
+21:10:04.130[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:04.130[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:04.192[Debug]/Remote Device:Message.size() = 0x1 
+21:10:04.192[Debug]/Remote Device:received message 0x0914 
+21:10:04.192[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:04.192[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2324 
+21:10:04.208[Debug]/Native Interface:received event 0x50b 
+21:10:04.208[Debug]/Native Interface:ATT_READ_MSG 
+21:10:04.208[Debug]/AdaperManager:OnEvent with length = 12 
+21:10:04.208[Debug]/AdaperManager:call ProcessMessage 
+21:10:04.208[Debug]/Remote Device:----->ProcessMessage event = 0x907 sizeof(MESSAGE) = 204 
+21:10:04.255[Debug]/Remote Device:Message.size() = 0x1 
+21:10:04.255[Debug]/Remote Device:received message 0x0907 
+21:10:04.255[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:04.255[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2311 
+21:10:04.255[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG 
+21:10:04.255[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:04.255[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG with length = 8 !!!
+21:10:04.255[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:04.255[Debug]/Remote Device:start to DiscoveryDescriptor!!!
+21:10:04.255[Debug]/Remote Device:start_handle = 8, end_handle = 7 !!!
+21:10:04.255[Error]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG no characteristic descriptor exist, move to next characteristic!!!
+21:10:04.255[Debug]/Remote Device:start to discovery 2th primary service!!!
+21:10:04.271[Debug]/Native Interface:received event 0x67f 
+21:10:04.271[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:04.271[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:04.271[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:04.271[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:04.271[Debug]/AdaperManager:the data of [1]th bytes is 0xb0 
+21:10:04.271[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:04.271[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:04.317[Debug]/Remote Device:Message.size() = 0x1 
+21:10:04.317[Debug]/Remote Device:received message 0x0914 
+21:10:04.317[Debug]/Remote Device:GF_DEVICE_STATE_GATT_INC_SVC state received message 
+21:10:04.317[Debug]/Remote Device:W4GattIncSvcStateProcessMessage process Message = 2324 
+21:10:04.333[Debug]/Native Interface:received event 0x501 
+21:10:04.333[Debug]/Native Interface:ATT_ERROR_MSG 
+21:10:04.333[Debug]/AdaperManager:OnEvent with length = 8 
+21:10:04.333[Debug]/AdaperManager:call ProcessMessage 
+21:10:04.333[Debug]/Remote Device:----->ProcessMessage event = 0x909 sizeof(MESSAGE) = 204 
+21:10:04.380[Debug]/Remote Device:Message.size() = 0x1 
+21:10:04.380[Debug]/Remote Device:received message 0x0909 
+21:10:04.380[Debug]/Remote Device:GF_DEVICE_STATE_GATT_INC_SVC state received message 
+21:10:04.380[Debug]/Remote Device:W4GattIncSvcStateProcessMessage process Message = 2313 
+21:10:04.380[Debug]/Remote Device:start to find the characteristic of  2th service. 
+21:10:04.380[Debug]/Native Interface:received event 0x67f 
+21:10:04.380[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:04.380[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:04.380[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:04.380[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:04.380[Debug]/AdaperManager:the data of [1]th bytes is 0xb2 
+21:10:04.380[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:04.380[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:04.443[Debug]/Remote Device:Message.size() = 0x1 
+21:10:04.443[Debug]/Remote Device:received message 0x0914 
+21:10:04.443[Debug]/Remote Device:GF_DEVICE_STATE_GATT_DIS_CHARC state received message 
+21:10:04.443[Debug]/Remote Device:W4GattDisCharcStateProcessMessage process Message = 2324 
+21:10:04.443[Debug]/Native Interface:received event 0x509 
+21:10:04.443[Debug]/Native Interface:ATT_READ_BY_TYPE_MSG 
+21:10:04.443[Debug]/AdaperManager:OnEvent with length = 26 
+21:10:04.443[Debug]/AdaperManager:call ProcessMessage 
+21:10:04.443[Debug]/Remote Device:----->ProcessMessage event = 0x906 sizeof(MESSAGE) = 204 
+21:10:04.505[Debug]/Remote Device:Message.size() = 0x1 
+21:10:04.505[Debug]/Remote Device:received message 0x0906 
+21:10:04.505[Debug]/Remote Device:GF_DEVICE_STATE_GATT_DIS_CHARC state received message 
+21:10:04.505[Debug]/Remote Device:W4GattDisCharcStateProcessMessage process Message = 2310 
+21:10:04.505[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_TYPE_MSG with status = 0
+21:10:04.505[Debug]/Remote Device:mService.mCurrentPriService = 2 characteristic number = 3. 
+21:10:04.521[Debug]/Native Interface:received event 0x509 
+21:10:04.521[Debug]/Native Interface:ATT_READ_BY_TYPE_MSG 
+21:10:04.521[Debug]/AdaperManager:OnEvent with length = 26 
+21:10:04.521[Debug]/AdaperManager:call ProcessMessage 
+21:10:04.521[Debug]/Remote Device:----->ProcessMessage event = 0x906 sizeof(MESSAGE) = 204 
+21:10:04.568[Debug]/Remote Device:Message.size() = 0x1 
+21:10:04.568[Debug]/Remote Device:received message 0x0906 
+21:10:04.568[Debug]/Remote Device:GF_DEVICE_STATE_GATT_DIS_CHARC state received message 
+21:10:04.568[Debug]/Remote Device:W4GattDisCharcStateProcessMessage process Message = 2310 
+21:10:04.568[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_TYPE_MSG with status = 0
+21:10:04.568[Debug]/Remote Device:mService.mCurrentPriService = 2 characteristic number = 3. 
+21:10:04.599[Debug]/Native Interface:received event 0x509 
+21:10:04.599[Debug]/Native Interface:ATT_READ_BY_TYPE_MSG 
+21:10:04.599[Debug]/AdaperManager:OnEvent with length = 26 
+21:10:04.599[Debug]/AdaperManager:call ProcessMessage 
+21:10:04.599[Debug]/Remote Device:----->ProcessMessage event = 0x906 sizeof(MESSAGE) = 204 
+21:10:04.630[Debug]/Remote Device:Message.size() = 0x1 
+21:10:04.630[Debug]/Remote Device:received message 0x0906 
+21:10:04.630[Debug]/Remote Device:GF_DEVICE_STATE_GATT_DIS_CHARC state received message 
+21:10:04.630[Debug]/Remote Device:W4GattDisCharcStateProcessMessage process Message = 2310 
+21:10:04.630[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_TYPE_MSG with status = 0
+21:10:04.630[Debug]/Remote Device:mService.mCurrentPriService = 2 characteristic number = 3. 
+21:10:04.677[Debug]/Native Interface:received event 0x509 
+21:10:04.677[Debug]/Native Interface:ATT_READ_BY_TYPE_MSG 
+21:10:04.677[Debug]/AdaperManager:OnEvent with length = 4 
+21:10:04.677[Debug]/AdaperManager:call ProcessMessage 
+21:10:04.677[Debug]/Remote Device:----->ProcessMessage event = 0x906 sizeof(MESSAGE) = 204 
+21:10:04.693[Debug]/Remote Device:Message.size() = 0x1 
+21:10:04.693[Debug]/Remote Device:received message 0x0906 
+21:10:04.693[Debug]/Remote Device:GF_DEVICE_STATE_GATT_DIS_CHARC state received message 
+21:10:04.693[Debug]/Remote Device:W4GattDisCharcStateProcessMessage process Message = 2310 
+21:10:04.693[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_TYPE_MSG with status = 26
+21:10:04.693[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_TYPE_MSG completeed with characteristic number is 9! 
+21:10:04.693[Debug]/Remote Device:start to read value------>! 
+21:10:04.693[Debug]/Native Interface:received event 0x67f 
+21:10:04.693[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:04.693[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:04.693[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:04.693[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:04.693[Debug]/AdaperManager:the data of [1]th bytes is 0x8a 
+21:10:04.693[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:04.693[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:04.755[Debug]/Remote Device:Message.size() = 0x1 
+21:10:04.755[Debug]/Remote Device:received message 0x0914 
+21:10:04.755[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:04.755[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2324 
+21:10:04.755[Debug]/Native Interface:received event 0x50b 
+21:10:04.755[Debug]/Native Interface:ATT_READ_MSG 
+21:10:04.755[Debug]/AdaperManager:OnEvent with length = 12 
+21:10:04.755[Debug]/AdaperManager:call ProcessMessage 
+21:10:04.755[Debug]/Remote Device:----->ProcessMessage event = 0x907 sizeof(MESSAGE) = 204 
+21:10:04.818[Debug]/Remote Device:Message.size() = 0x1 
+21:10:04.818[Debug]/Remote Device:received message 0x0907 
+21:10:04.818[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:04.818[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2311 
+21:10:04.818[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG 
+21:10:04.818[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:04.818[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG with length = 8 !!!
+21:10:04.818[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:04.818[Debug]/Remote Device:start to DiscoveryDescriptor!!!
+21:10:04.818[Debug]/Remote Device:start_handle = 12, end_handle = 11 !!!
+21:10:04.818[Error]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG no characteristic descriptor exist, move to next characteristic!!!
+21:10:04.818[Debug]/Native Interface:received event 0x67f 
+21:10:04.818[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:04.818[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:04.818[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:04.818[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:04.818[Debug]/AdaperManager:the data of [1]th bytes is 0x8a 
+21:10:04.818[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:04.818[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:04.881[Debug]/Remote Device:Message.size() = 0x1 
+21:10:04.881[Debug]/Remote Device:received message 0x0914 
+21:10:04.881[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:04.881[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2324 
+21:10:04.881[Debug]/Native Interface:received event 0x50b 
+21:10:04.881[Debug]/Native Interface:ATT_READ_MSG 
+21:10:04.881[Debug]/AdaperManager:OnEvent with length = 12 
+21:10:04.881[Debug]/AdaperManager:call ProcessMessage 
+21:10:04.881[Debug]/Remote Device:----->ProcessMessage event = 0x907 sizeof(MESSAGE) = 204 
+21:10:04.943[Debug]/Remote Device:Message.size() = 0x1 
+21:10:04.943[Debug]/Remote Device:received message 0x0907 
+21:10:04.943[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:04.943[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2311 
+21:10:04.943[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG 
+21:10:04.943[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:04.943[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG with length = 8 !!!
+21:10:04.943[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:04.943[Debug]/Remote Device:start to DiscoveryDescriptor!!!
+21:10:04.943[Debug]/Remote Device:start_handle = 14, end_handle = 13 !!!
+21:10:04.943[Error]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG no characteristic descriptor exist, move to next characteristic!!!
+21:10:04.959[Debug]/Native Interface:received event 0x67f 
+21:10:04.959[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:04.959[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:04.959[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:04.959[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:04.959[Debug]/AdaperManager:the data of [1]th bytes is 0x8a 
+21:10:04.959[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:04.959[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:05.006[Debug]/Remote Device:Message.size() = 0x1 
+21:10:05.006[Debug]/Remote Device:received message 0x0914 
+21:10:05.006[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:05.006[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2324 
+21:10:05.006[Debug]/Native Interface:received event 0x50b 
+21:10:05.006[Debug]/Native Interface:ATT_READ_MSG 
+21:10:05.006[Debug]/AdaperManager:OnEvent with length = 13 
+21:10:05.006[Debug]/AdaperManager:call ProcessMessage 
+21:10:05.006[Debug]/Remote Device:----->ProcessMessage event = 0x907 sizeof(MESSAGE) = 204 
+21:10:05.069[Debug]/Remote Device:Message.size() = 0x1 
+21:10:05.069[Debug]/Remote Device:received message 0x0907 
+21:10:05.069[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:05.069[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2311 
+21:10:05.069[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG 
+21:10:05.069[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:05.069[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG with length = 9 !!!
+21:10:05.069[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:05.069[Debug]/Remote Device:start to DiscoveryDescriptor!!!
+21:10:05.069[Debug]/Remote Device:start_handle = 16, end_handle = 15 !!!
+21:10:05.069[Error]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG no characteristic descriptor exist, move to next characteristic!!!
+21:10:05.084[Debug]/Native Interface:received event 0x67f 
+21:10:05.084[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:05.084[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:05.084[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:05.084[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:05.084[Debug]/AdaperManager:the data of [1]th bytes is 0x8a 
+21:10:05.084[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:05.084[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:05.131[Debug]/Remote Device:Message.size() = 0x1 
+21:10:05.131[Debug]/Remote Device:received message 0x0914 
+21:10:05.131[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:05.131[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2324 
+21:10:05.131[Debug]/Native Interface:received event 0x50b 
+21:10:05.131[Debug]/Native Interface:ATT_READ_MSG 
+21:10:05.131[Debug]/AdaperManager:OnEvent with length = 11 
+21:10:05.131[Debug]/AdaperManager:call ProcessMessage 
+21:10:05.131[Debug]/Remote Device:----->ProcessMessage event = 0x907 sizeof(MESSAGE) = 204 
+21:10:05.194[Debug]/Remote Device:Message.size() = 0x1 
+21:10:05.194[Debug]/Remote Device:received message 0x0907 
+21:10:05.194[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:05.194[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2311 
+21:10:05.194[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG 
+21:10:05.194[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:05.194[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG with length = 7 !!!
+21:10:05.194[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:05.194[Debug]/Remote Device:start to DiscoveryDescriptor!!!
+21:10:05.194[Debug]/Remote Device:start_handle = 18, end_handle = 17 !!!
+21:10:05.194[Error]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG no characteristic descriptor exist, move to next characteristic!!!
+21:10:05.194[Debug]/Native Interface:received event 0x67f 
+21:10:05.194[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:05.194[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:05.194[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:05.194[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:05.194[Debug]/AdaperManager:the data of [1]th bytes is 0x8a 
+21:10:05.194[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:05.194[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:05.241[Debug]/Native Interface:received event 0x50b 
+21:10:05.241[Debug]/Native Interface:ATT_READ_MSG 
+21:10:05.241[Debug]/AdaperManager:OnEvent with length = 6 
+21:10:05.241[Debug]/AdaperManager:call ProcessMessage 
+21:10:05.241[Debug]/Remote Device:----->ProcessMessage event = 0x907 sizeof(MESSAGE) = 204 
+21:10:05.256[Debug]/Remote Device:Message.size() = 0x2 
+21:10:05.256[Debug]/Remote Device:received message 0x0914 
+21:10:05.256[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:05.256[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2324 
+21:10:05.256[Debug]/Remote Device:Message.size() = 0x1 
+21:10:05.256[Debug]/Remote Device:received message 0x0907 
+21:10:05.256[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:05.256[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2311 
+21:10:05.256[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG 
+21:10:05.256[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:05.256[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG with length = 2 !!!
+21:10:05.256[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:05.256[Debug]/Remote Device:start to DiscoveryDescriptor!!!
+21:10:05.256[Debug]/Remote Device:start_handle = 20, end_handle = 19 !!!
+21:10:05.256[Error]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG no characteristic descriptor exist, move to next characteristic!!!
+21:10:05.256[Debug]/Native Interface:received event 0x67f 
+21:10:05.256[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:05.256[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:05.256[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:05.256[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:05.256[Debug]/AdaperManager:the data of [1]th bytes is 0x8a 
+21:10:05.256[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:05.256[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:05.319[Debug]/Remote Device:Message.size() = 0x1 
+21:10:05.319[Debug]/Remote Device:received message 0x0914 
+21:10:05.319[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:05.319[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2324 
+21:10:05.319[Debug]/Native Interface:received event 0x50b 
+21:10:05.319[Debug]/Native Interface:ATT_READ_MSG 
+21:10:05.319[Debug]/AdaperManager:OnEvent with length = 10 
+21:10:05.319[Debug]/AdaperManager:call ProcessMessage 
+21:10:05.319[Debug]/Remote Device:----->ProcessMessage event = 0x907 sizeof(MESSAGE) = 204 
+21:10:05.381[Debug]/Remote Device:Message.size() = 0x1 
+21:10:05.381[Debug]/Remote Device:received message 0x0907 
+21:10:05.381[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:05.381[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2311 
+21:10:05.381[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG 
+21:10:05.381[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:05.381[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG with length = 6 !!!
+21:10:05.381[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:05.381[Debug]/Remote Device:start to DiscoveryDescriptor!!!
+21:10:05.381[Debug]/Remote Device:start_handle = 22, end_handle = 21 !!!
+21:10:05.381[Error]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG no characteristic descriptor exist, move to next characteristic!!!
+21:10:05.381[Debug]/Native Interface:received event 0x67f 
+21:10:05.381[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:05.381[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:05.381[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:05.381[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:05.381[Debug]/AdaperManager:the data of [1]th bytes is 0x8a 
+21:10:05.381[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:05.381[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:05.444[Debug]/Remote Device:Message.size() = 0x1 
+21:10:05.444[Debug]/Remote Device:received message 0x0914 
+21:10:05.444[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:05.444[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2324 
+21:10:05.444[Debug]/Native Interface:received event 0x50b 
+21:10:05.444[Debug]/Native Interface:ATT_READ_MSG 
+21:10:05.444[Debug]/AdaperManager:OnEvent with length = 12 
+21:10:05.444[Debug]/AdaperManager:call ProcessMessage 
+21:10:05.444[Debug]/Remote Device:----->ProcessMessage event = 0x907 sizeof(MESSAGE) = 204 
+21:10:05.506[Debug]/Remote Device:Message.size() = 0x1 
+21:10:05.506[Debug]/Remote Device:received message 0x0907 
+21:10:05.506[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:05.506[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2311 
+21:10:05.506[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG 
+21:10:05.506[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:05.506[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG with length = 8 !!!
+21:10:05.506[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:05.506[Debug]/Remote Device:start to DiscoveryDescriptor!!!
+21:10:05.506[Debug]/Remote Device:start_handle = 24, end_handle = 23 !!!
+21:10:05.506[Error]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG no characteristic descriptor exist, move to next characteristic!!!
+21:10:05.506[Debug]/Native Interface:received event 0x67f 
+21:10:05.506[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:05.506[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:05.506[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:05.506[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:05.506[Debug]/AdaperManager:the data of [1]th bytes is 0x8a 
+21:10:05.506[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:05.506[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:05.553[Debug]/Native Interface:received event 0x50b 
+21:10:05.553[Debug]/Native Interface:ATT_READ_MSG 
+21:10:05.553[Debug]/AdaperManager:OnEvent with length = 18 
+21:10:05.553[Debug]/AdaperManager:call ProcessMessage 
+21:10:05.553[Debug]/Remote Device:----->ProcessMessage event = 0x907 sizeof(MESSAGE) = 204 
+21:10:05.569[Debug]/Remote Device:Message.size() = 0x2 
+21:10:05.569[Debug]/Remote Device:received message 0x0914 
+21:10:05.569[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:05.569[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2324 
+21:10:05.569[Debug]/Remote Device:Message.size() = 0x1 
+21:10:05.569[Debug]/Remote Device:received message 0x0907 
+21:10:05.569[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:05.569[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2311 
+21:10:05.569[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG 
+21:10:05.569[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:05.569[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG with length = 14 !!!
+21:10:05.569[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:05.569[Debug]/Remote Device:start to DiscoveryDescriptor!!!
+21:10:05.569[Debug]/Remote Device:start_handle = 26, end_handle = 25 !!!
+21:10:05.569[Error]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG no characteristic descriptor exist, move to next characteristic!!!
+21:10:05.569[Debug]/Native Interface:received event 0x67f 
+21:10:05.569[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:05.569[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:05.569[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:05.569[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:05.569[Debug]/AdaperManager:the data of [1]th bytes is 0x8a 
+21:10:05.569[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:05.569[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:05.632[Debug]/Remote Device:Message.size() = 0x1 
+21:10:05.632[Debug]/Remote Device:received message 0x0914 
+21:10:05.632[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:05.632[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2324 
+21:10:05.632[Debug]/Native Interface:received event 0x50b 
+21:10:05.632[Debug]/Native Interface:ATT_READ_MSG 
+21:10:05.632[Debug]/AdaperManager:OnEvent with length = 11 
+21:10:05.632[Debug]/AdaperManager:call ProcessMessage 
+21:10:05.632[Debug]/Remote Device:----->ProcessMessage event = 0x907 sizeof(MESSAGE) = 204 
+21:10:05.694[Debug]/Remote Device:Message.size() = 0x1 
+21:10:05.694[Debug]/Remote Device:received message 0x0907 
+21:10:05.694[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:05.694[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2311 
+21:10:05.694[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG 
+21:10:05.694[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:05.694[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG with length = 7 !!!
+21:10:05.694[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:05.694[Debug]/Remote Device:start to DiscoveryDescriptor!!!
+21:10:05.694[Debug]/Remote Device:start_handle = 28, end_handle = 27 !!!
+21:10:05.694[Error]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG no characteristic descriptor exist, move to next characteristic!!!
+21:10:05.694[Debug]/Remote Device:start to discovery 3th primary service!!!
+21:10:05.710[Debug]/Native Interface:received event 0x67f 
+21:10:05.710[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:05.710[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:05.710[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:05.710[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:05.710[Debug]/AdaperManager:the data of [1]th bytes is 0xb0 
+21:10:05.710[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:05.710[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:05.757[Debug]/Remote Device:Message.size() = 0x1 
+21:10:05.757[Debug]/Remote Device:received message 0x0914 
+21:10:05.757[Debug]/Remote Device:GF_DEVICE_STATE_GATT_INC_SVC state received message 
+21:10:05.757[Debug]/Remote Device:W4GattIncSvcStateProcessMessage process Message = 2324 
+21:10:05.772[Debug]/Native Interface:received event 0x501 
+21:10:05.772[Debug]/Native Interface:ATT_ERROR_MSG 
+21:10:05.772[Debug]/AdaperManager:OnEvent with length = 8 
+21:10:05.772[Debug]/AdaperManager:call ProcessMessage 
+21:10:05.772[Debug]/Remote Device:----->ProcessMessage event = 0x909 sizeof(MESSAGE) = 204 
+21:10:05.819[Debug]/Remote Device:Message.size() = 0x1 
+21:10:05.819[Debug]/Remote Device:received message 0x0909 
+21:10:05.819[Debug]/Remote Device:GF_DEVICE_STATE_GATT_INC_SVC state received message 
+21:10:05.819[Debug]/Remote Device:W4GattIncSvcStateProcessMessage process Message = 2313 
+21:10:05.819[Debug]/Remote Device:start to find the characteristic of  3th service. 
+21:10:05.819[Debug]/Native Interface:received event 0x67f 
+21:10:05.819[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:05.819[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:05.819[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:05.819[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:05.819[Debug]/AdaperManager:the data of [1]th bytes is 0xb2 
+21:10:05.819[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:05.819[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:05.882[Debug]/Remote Device:Message.size() = 0x1 
+21:10:05.882[Debug]/Remote Device:received message 0x0914 
+21:10:05.882[Debug]/Remote Device:GF_DEVICE_STATE_GATT_DIS_CHARC state received message 
+21:10:05.882[Debug]/Remote Device:W4GattDisCharcStateProcessMessage process Message = 2324 
+21:10:05.882[Debug]/Native Interface:received event 0x509 
+21:10:05.882[Debug]/Native Interface:ATT_READ_BY_TYPE_MSG 
+21:10:05.882[Debug]/AdaperManager:OnEvent with length = 12 
+21:10:05.882[Debug]/AdaperManager:call ProcessMessage 
+21:10:05.882[Debug]/Remote Device:----->ProcessMessage event = 0x906 sizeof(MESSAGE) = 204 
+21:10:05.944[Debug]/Remote Device:Message.size() = 0x1 
+21:10:05.944[Debug]/Remote Device:received message 0x0906 
+21:10:05.944[Debug]/Remote Device:GF_DEVICE_STATE_GATT_DIS_CHARC state received message 
+21:10:05.944[Debug]/Remote Device:W4GattDisCharcStateProcessMessage process Message = 2310 
+21:10:05.944[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_TYPE_MSG with status = 0
+21:10:05.944[Debug]/Remote Device:mService.mCurrentPriService = 3 characteristic number = 1. 
+21:10:05.960[Debug]/Native Interface:received event 0x509 
+21:10:05.960[Debug]/Native Interface:ATT_READ_BY_TYPE_MSG 
+21:10:05.960[Debug]/AdaperManager:OnEvent with length = 4 
+21:10:05.960[Debug]/AdaperManager:call ProcessMessage 
+21:10:05.960[Debug]/Remote Device:----->ProcessMessage event = 0x906 sizeof(MESSAGE) = 204 
+21:10:06.007[Debug]/Remote Device:Message.size() = 0x1 
+21:10:06.007[Debug]/Remote Device:received message 0x0906 
+21:10:06.007[Debug]/Remote Device:GF_DEVICE_STATE_GATT_DIS_CHARC state received message 
+21:10:06.007[Debug]/Remote Device:W4GattDisCharcStateProcessMessage process Message = 2310 
+21:10:06.007[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_TYPE_MSG with status = 26
+21:10:06.007[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_TYPE_MSG completeed with characteristic number is 1! 
+21:10:06.007[Debug]/Remote Device:start to read value------>! 
+21:10:06.007[Debug]/Native Interface:received event 0x67f 
+21:10:06.007[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:06.007[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:06.007[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:06.007[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:06.007[Debug]/AdaperManager:the data of [1]th bytes is 0x8a 
+21:10:06.007[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:06.007[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:06.069[Debug]/Remote Device:Message.size() = 0x1 
+21:10:06.069[Debug]/Remote Device:received message 0x0914 
+21:10:06.069[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:06.069[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2324 
+21:10:06.085[Debug]/Native Interface:received event 0x50b 
+21:10:06.085[Debug]/Native Interface:ATT_READ_MSG 
+21:10:06.085[Debug]/AdaperManager:OnEvent with length = 5 
+21:10:06.085[Debug]/AdaperManager:call ProcessMessage 
+21:10:06.085[Debug]/Remote Device:----->ProcessMessage event = 0x907 sizeof(MESSAGE) = 204 
+21:10:06.132[Debug]/Remote Device:Message.size() = 0x1 
+21:10:06.132[Debug]/Remote Device:received message 0x0907 
+21:10:06.132[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:06.132[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2311 
+21:10:06.132[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG 
+21:10:06.132[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:06.132[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG with length = 1 !!!
+21:10:06.132[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:06.132[Debug]/Remote Device:start to DiscoveryDescriptor!!!
+21:10:06.132[Debug]/Remote Device:start_handle = 31, end_handle = 33 !!!
+21:10:06.132[Debug]/Remote Device:start to find charcteristic descriptor!!!
+21:10:06.132[Debug]/Native Interface:received event 0x67f 
+21:10:06.132[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:06.132[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:06.132[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:06.132[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:06.132[Debug]/AdaperManager:the data of [1]th bytes is 0x84 
+21:10:06.132[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:06.132[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:06.194[Debug]/Remote Device:Message.size() = 0x1 
+21:10:06.194[Debug]/Remote Device:received message 0x0914 
+21:10:06.194[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:06.194[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2324 
+21:10:06.194[Debug]/Native Interface:received event 0x505 
+21:10:06.194[Debug]/Native Interface:ATT_FIND_INFO_MSG 
+21:10:06.194[Debug]/AdaperManager:OnEvent with length = 17 
+21:10:06.194[Debug]/AdaperManager:call ProcessMessage 
+21:10:06.194[Debug]/Remote Device:----->ProcessMessage event = 0x910 sizeof(MESSAGE) = 204 
+21:10:06.194[Debug]/Native Interface:received event 0x505 
+21:10:06.194[Debug]/Native Interface:ATT_FIND_INFO_MSG 
+21:10:06.194[Debug]/AdaperManager:OnEvent with length = 4 
+21:10:06.194[Debug]/AdaperManager:call ProcessMessage 
+21:10:06.194[Debug]/Remote Device:----->ProcessMessage event = 0x910 sizeof(MESSAGE) = 204 
+21:10:06.257[Debug]/Remote Device:Message.size() = 0x2 
+21:10:06.257[Debug]/Remote Device:received message 0x0910 
+21:10:06.257[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:06.257[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2320 
+21:10:06.257[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_INFO_MSG with length 17
+21:10:06.257[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_INFO_MSG success!!!
+21:10:06.257[Debug]/Remote Device:UUID of descriptor = 0x2902!!!
+21:10:06.257[Debug]/Remote Device:UUID of descriptor = 0x2908!!!
+21:10:06.257[Debug]/Remote Device:UUID of descriptor = 0x2904!!!
+21:10:06.257[Debug]/Remote Device:descriptor number is 3 !!!
+21:10:06.257[Debug]/Remote Device:Message.size() = 0x1 
+21:10:06.265[Debug]/Remote Device:received message 0x0910 
+21:10:06.265[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:06.265[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2320 
+21:10:06.265[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_INFO_MSG with length 4
+21:10:06.265[Debug]/Remote Device:descriptor discovery finished!!
+21:10:06.265[Error]/Remote Device:start to Next characteristic!!!
+21:10:06.265[Debug]/Remote Device:start to discovery 4th primary service!!!
+21:10:06.265[Debug]/Native Interface:received event 0x67f 
+21:10:06.265[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:06.265[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:06.265[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:06.265[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:06.265[Debug]/AdaperManager:the data of [1]th bytes is 0xb0 
+21:10:06.265[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:06.265[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:06.320[Debug]/Remote Device:Message.size() = 0x1 
+21:10:06.320[Debug]/Remote Device:received message 0x0914 
+21:10:06.320[Debug]/Remote Device:GF_DEVICE_STATE_GATT_INC_SVC state received message 
+21:10:06.320[Debug]/Remote Device:W4GattIncSvcStateProcessMessage process Message = 2324 
+21:10:06.320[Debug]/Native Interface:received event 0x501 
+21:10:06.320[Debug]/Native Interface:ATT_ERROR_MSG 
+21:10:06.320[Debug]/AdaperManager:OnEvent with length = 8 
+21:10:06.320[Debug]/AdaperManager:call ProcessMessage 
+21:10:06.320[Debug]/Remote Device:----->ProcessMessage event = 0x909 sizeof(MESSAGE) = 204 
+21:10:06.382[Debug]/Remote Device:Message.size() = 0x1 
+21:10:06.382[Debug]/Remote Device:received message 0x0909 
+21:10:06.382[Debug]/Remote Device:GF_DEVICE_STATE_GATT_INC_SVC state received message 
+21:10:06.382[Debug]/Remote Device:W4GattIncSvcStateProcessMessage process Message = 2313 
+21:10:06.382[Debug]/Remote Device:start to find the characteristic of  4th service. 
+21:10:06.398[Debug]/Native Interface:received event 0x67f 
+21:10:06.398[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:06.398[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:06.398[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:06.398[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:06.398[Debug]/AdaperManager:the data of [1]th bytes is 0xb2 
+21:10:06.398[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:06.398[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:06.445[Debug]/Remote Device:Message.size() = 0x1 
+21:10:06.445[Debug]/Remote Device:received message 0x0914 
+21:10:06.445[Debug]/Remote Device:GF_DEVICE_STATE_GATT_DIS_CHARC state received message 
+21:10:06.445[Debug]/Remote Device:W4GattDisCharcStateProcessMessage process Message = 2324 
+21:10:06.445[Debug]/Native Interface:received event 0x509 
+21:10:06.445[Debug]/Native Interface:ATT_READ_BY_TYPE_MSG 
+21:10:06.445[Debug]/AdaperManager:OnEvent with length = 19 
+21:10:06.445[Debug]/AdaperManager:call ProcessMessage 
+21:10:06.445[Debug]/Remote Device:----->ProcessMessage event = 0x906 sizeof(MESSAGE) = 204 
+21:10:06.508[Debug]/Remote Device:Message.size() = 0x1 
+21:10:06.508[Debug]/Remote Device:received message 0x0906 
+21:10:06.508[Debug]/Remote Device:GF_DEVICE_STATE_GATT_DIS_CHARC state received message 
+21:10:06.508[Debug]/Remote Device:W4GattDisCharcStateProcessMessage process Message = 2310 
+21:10:06.508[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_TYPE_MSG with status = 0
+21:10:06.508[Debug]/Remote Device:mService.mCurrentPriService = 4 characteristic number = 2. 
+21:10:06.523[Debug]/Native Interface:received event 0x509 
+21:10:06.523[Debug]/Native Interface:ATT_READ_BY_TYPE_MSG 
+21:10:06.523[Debug]/AdaperManager:OnEvent with length = 4 
+21:10:06.523[Debug]/AdaperManager:call ProcessMessage 
+21:10:06.523[Debug]/Remote Device:----->ProcessMessage event = 0x906 sizeof(MESSAGE) = 204 
+21:10:06.570[Debug]/Remote Device:Message.size() = 0x1 
+21:10:06.570[Debug]/Remote Device:received message 0x0906 
+21:10:06.570[Debug]/Remote Device:GF_DEVICE_STATE_GATT_DIS_CHARC state received message 
+21:10:06.570[Debug]/Remote Device:W4GattDisCharcStateProcessMessage process Message = 2310 
+21:10:06.570[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_TYPE_MSG with status = 26
+21:10:06.570[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_TYPE_MSG completeed with characteristic number is 2! 
+21:10:06.570[Debug]/Remote Device:start to read value------>! 
+21:10:06.570[Debug]/Remote Device:start to DiscoveryDescriptor!!!
+21:10:06.570[Debug]/Remote Device:start_handle = 37, end_handle = 36 !!!
+21:10:06.570[Error]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG no characteristic descriptor exist, move to next characteristic!!!
+21:10:06.570[Debug]/Remote Device:start to DiscoveryDescriptor!!!
+21:10:06.570[Debug]/Remote Device:start_handle = 39, end_handle = 39 !!!
+21:10:06.570[Debug]/Remote Device:start to find charcteristic descriptor!!!
+21:10:06.570[Debug]/Native Interface:received event 0x67f 
+21:10:06.570[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:06.570[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:06.570[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:06.570[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:06.570[Debug]/AdaperManager:the data of [1]th bytes is 0x84 
+21:10:06.570[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:06.570[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:06.633[Debug]/Remote Device:Message.size() = 0x1 
+21:10:06.633[Debug]/Remote Device:received message 0x0914 
+21:10:06.633[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:06.633[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2324 
+21:10:06.648[Debug]/Native Interface:received event 0x505 
+21:10:06.648[Debug]/Native Interface:ATT_FIND_INFO_MSG 
+21:10:06.648[Debug]/AdaperManager:OnEvent with length = 9 
+21:10:06.648[Debug]/AdaperManager:call ProcessMessage 
+21:10:06.648[Debug]/Remote Device:----->ProcessMessage event = 0x910 sizeof(MESSAGE) = 204 
+21:10:06.648[Debug]/Native Interface:received event 0x505 
+21:10:06.648[Debug]/Native Interface:ATT_FIND_INFO_MSG 
+21:10:06.648[Debug]/AdaperManager:OnEvent with length = 4 
+21:10:06.648[Debug]/AdaperManager:call ProcessMessage 
+21:10:06.648[Debug]/Remote Device:----->ProcessMessage event = 0x910 sizeof(MESSAGE) = 204 
+21:10:06.695[Debug]/Remote Device:Message.size() = 0x2 
+21:10:06.695[Debug]/Remote Device:received message 0x0910 
+21:10:06.695[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:06.695[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2320 
+21:10:06.695[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_INFO_MSG with length 9
+21:10:06.695[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_INFO_MSG success!!!
+21:10:06.695[Debug]/Remote Device:UUID of descriptor = 0x2902!!!
+21:10:06.695[Debug]/Remote Device:descriptor number is 1 !!!
+21:10:06.695[Debug]/Remote Device:Message.size() = 0x1 
+21:10:06.695[Debug]/Remote Device:received message 0x0910 
+21:10:06.695[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:06.695[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2320 
+21:10:06.695[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_INFO_MSG with length 4
+21:10:06.695[Debug]/Remote Device:descriptor discovery finished!!
+21:10:06.695[Error]/Remote Device:start to Next characteristic!!!
+21:10:06.695[Debug]/Remote Device:start to discovery 5th primary service!!!
+21:10:06.695[Debug]/Native Interface:received event 0x67f 
+21:10:06.695[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:06.695[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:06.695[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:06.695[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:06.695[Debug]/AdaperManager:the data of [1]th bytes is 0xb0 
+21:10:06.695[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:06.695[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:06.758[Debug]/Remote Device:Message.size() = 0x1 
+21:10:06.758[Debug]/Remote Device:received message 0x0914 
+21:10:06.758[Debug]/Remote Device:GF_DEVICE_STATE_GATT_INC_SVC state received message 
+21:10:06.758[Debug]/Remote Device:W4GattIncSvcStateProcessMessage process Message = 2324 
+21:10:06.758[Debug]/Native Interface:received event 0x501 
+21:10:06.758[Debug]/Native Interface:ATT_ERROR_MSG 
+21:10:06.758[Debug]/AdaperManager:OnEvent with length = 8 
+21:10:06.758[Debug]/AdaperManager:call ProcessMessage 
+21:10:06.758[Debug]/Remote Device:----->ProcessMessage event = 0x909 sizeof(MESSAGE) = 204 
+21:10:06.820[Debug]/Remote Device:Message.size() = 0x1 
+21:10:06.820[Debug]/Remote Device:received message 0x0909 
+21:10:06.820[Debug]/Remote Device:GF_DEVICE_STATE_GATT_INC_SVC state received message 
+21:10:06.820[Debug]/Remote Device:W4GattIncSvcStateProcessMessage process Message = 2313 
+21:10:06.820[Debug]/Remote Device:start to find the characteristic of  5th service. 
+21:10:06.820[Debug]/Native Interface:received event 0x67f 
+21:10:06.820[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:06.820[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:06.820[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:06.820[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:06.820[Debug]/AdaperManager:the data of [1]th bytes is 0xb2 
+21:10:06.820[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:06.820[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:06.883[Debug]/Remote Device:Message.size() = 0x1 
+21:10:06.883[Debug]/Remote Device:received message 0x0914 
+21:10:06.883[Debug]/Remote Device:GF_DEVICE_STATE_GATT_DIS_CHARC state received message 
+21:10:06.883[Debug]/Remote Device:W4GattDisCharcStateProcessMessage process Message = 2324 
+21:10:06.883[Debug]/Native Interface:received event 0x509 
+21:10:06.883[Debug]/Native Interface:ATT_READ_BY_TYPE_MSG 
+21:10:06.883[Debug]/AdaperManager:OnEvent with length = 26 
+21:10:06.883[Debug]/AdaperManager:call ProcessMessage 
+21:10:06.883[Debug]/Remote Device:----->ProcessMessage event = 0x906 sizeof(MESSAGE) = 204 
+21:10:06.945[Debug]/Remote Device:Message.size() = 0x1 
+21:10:06.945[Debug]/Remote Device:received message 0x0906 
+21:10:06.945[Debug]/Remote Device:GF_DEVICE_STATE_GATT_DIS_CHARC state received message 
+21:10:06.945[Debug]/Remote Device:W4GattDisCharcStateProcessMessage process Message = 2310 
+21:10:06.945[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_TYPE_MSG with status = 0
+21:10:06.945[Debug]/Remote Device:mService.mCurrentPriService = 5 characteristic number = 1. 
+21:10:06.961[Debug]/Native Interface:received event 0x509 
+21:10:06.961[Debug]/Native Interface:ATT_READ_BY_TYPE_MSG 
+21:10:06.961[Debug]/AdaperManager:OnEvent with length = 4 
+21:10:06.961[Debug]/AdaperManager:call ProcessMessage 
+21:10:06.961[Debug]/Remote Device:----->ProcessMessage event = 0x906 sizeof(MESSAGE) = 204 
+21:10:07.008[Debug]/Remote Device:Message.size() = 0x1 
+21:10:07.008[Debug]/Remote Device:received message 0x0906 
+21:10:07.008[Debug]/Remote Device:GF_DEVICE_STATE_GATT_DIS_CHARC state received message 
+21:10:07.008[Debug]/Remote Device:W4GattDisCharcStateProcessMessage process Message = 2310 
+21:10:07.008[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_TYPE_MSG with status = 26
+21:10:07.008[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_TYPE_MSG completeed with characteristic number is 1! 
+21:10:07.008[Debug]/Remote Device:start to read value------>! 
+21:10:07.008[Debug]/Remote Device:start to DiscoveryDescriptor!!!
+21:10:07.008[Debug]/Remote Device:start_handle = 43, end_handle = 43 !!!
+21:10:07.008[Debug]/Remote Device:start to find charcteristic descriptor!!!
+21:10:07.008[Debug]/Native Interface:received event 0x67f 
+21:10:07.008[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:07.008[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:07.008[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:07.008[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:07.008[Debug]/AdaperManager:the data of [1]th bytes is 0x84 
+21:10:07.008[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:07.008[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:07.070[Debug]/Remote Device:Message.size() = 0x1 
+21:10:07.070[Debug]/Remote Device:received message 0x0914 
+21:10:07.070[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:07.070[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2324 
+21:10:07.086[Debug]/Native Interface:received event 0x505 
+21:10:07.086[Debug]/Native Interface:ATT_FIND_INFO_MSG 
+21:10:07.086[Debug]/AdaperManager:OnEvent with length = 9 
+21:10:07.086[Debug]/AdaperManager:call ProcessMessage 
+21:10:07.086[Debug]/Remote Device:----->ProcessMessage event = 0x910 sizeof(MESSAGE) = 204 
+21:10:07.086[Debug]/Native Interface:received event 0x505 
+21:10:07.086[Debug]/Native Interface:ATT_FIND_INFO_MSG 
+21:10:07.086[Debug]/AdaperManager:OnEvent with length = 4 
+21:10:07.086[Debug]/AdaperManager:call ProcessMessage 
+21:10:07.086[Debug]/Remote Device:----->ProcessMessage event = 0x910 sizeof(MESSAGE) = 204 
+21:10:07.133[Debug]/Remote Device:Message.size() = 0x2 
+21:10:07.133[Debug]/Remote Device:received message 0x0910 
+21:10:07.133[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:07.133[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2320 
+21:10:07.133[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_INFO_MSG with length 9
+21:10:07.133[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_INFO_MSG success!!!
+21:10:07.133[Debug]/Remote Device:UUID of descriptor = 0x2901!!!
+21:10:07.133[Debug]/Remote Device:descriptor number is 1 !!!
+21:10:07.133[Debug]/Remote Device:Message.size() = 0x1 
+21:10:07.133[Debug]/Remote Device:received message 0x0910 
+21:10:07.133[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:07.133[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2320 
+21:10:07.133[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_INFO_MSG with length 4
+21:10:07.133[Debug]/Remote Device:descriptor discovery finished!!
+21:10:07.133[Error]/Remote Device:start to Next characteristic!!!
+21:10:07.133[Debug]/Remote Device:start to discovery 6th primary service!!!
+21:10:07.148[Debug]/Native Interface:received event 0x67f 
+21:10:07.148[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:07.148[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:07.148[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:07.148[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:07.148[Debug]/AdaperManager:the data of [1]th bytes is 0xb0 
+21:10:07.148[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:07.148[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:07.195[Debug]/Remote Device:Message.size() = 0x1 
+21:10:07.195[Debug]/Remote Device:received message 0x0914 
+21:10:07.195[Debug]/Remote Device:GF_DEVICE_STATE_GATT_INC_SVC state received message 
+21:10:07.195[Debug]/Remote Device:W4GattIncSvcStateProcessMessage process Message = 2324 
+21:10:07.211[Debug]/Native Interface:received event 0x509 
+21:10:07.211[Debug]/Native Interface:ATT_READ_BY_TYPE_MSG 
+21:10:07.211[Debug]/AdaperManager:OnEvent with length = 13 
+21:10:07.211[Debug]/AdaperManager:call ProcessMessage 
+21:10:07.211[Debug]/Remote Device:----->ProcessMessage event = 0x906 sizeof(MESSAGE) = 204 
+21:10:07.258[Debug]/Remote Device:Message.size() = 0x1 
+21:10:07.258[Debug]/Remote Device:received message 0x0906 
+21:10:07.258[Debug]/Remote Device:GF_DEVICE_STATE_GATT_INC_SVC state received message 
+21:10:07.258[Debug]/Remote Device:W4GattIncSvcStateProcessMessage process Message = 2310 
+21:10:07.258[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_TYPE_MSG with length = 13
+, status = 0x0021:10:07.289[Debug]/Native Interface:received event 0x509 
+21:10:07.289[Debug]/Native Interface:ATT_READ_BY_TYPE_MSG 
+21:10:07.289[Debug]/AdaperManager:OnEvent with length = 4 
+21:10:07.289[Debug]/AdaperManager:call ProcessMessage 
+21:10:07.289[Debug]/Remote Device:----->ProcessMessage event = 0x906 sizeof(MESSAGE) = 204 
+21:10:07.320[Debug]/Remote Device:Message.size() = 0x1 
+21:10:07.320[Debug]/Remote Device:received message 0x0906 
+21:10:07.320[Debug]/Remote Device:GF_DEVICE_STATE_GATT_INC_SVC state received message 
+21:10:07.320[Debug]/Remote Device:W4GattIncSvcStateProcessMessage process Message = 2310 
+21:10:07.320[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_TYPE_MSG with length = 4
+, status = 0x1a21:10:07.320[Debug]/Remote Device:start to find the characteristic of  6th service. 
+21:10:07.320[Debug]/Native Interface:received event 0x67f 
+21:10:07.320[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:07.320[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:07.320[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:07.320[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:07.320[Debug]/AdaperManager:the data of [1]th bytes is 0xb2 
+21:10:07.320[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:07.320[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:07.383[Debug]/Remote Device:Message.size() = 0x1 
+21:10:07.383[Debug]/Remote Device:received message 0x0914 
+21:10:07.383[Debug]/Remote Device:GF_DEVICE_STATE_GATT_DIS_CHARC state received message 
+21:10:07.383[Debug]/Remote Device:W4GattDisCharcStateProcessMessage process Message = 2324 
+21:10:07.414[Debug]/Native Interface:received event 0x509 
+21:10:07.414[Debug]/Native Interface:ATT_READ_BY_TYPE_MSG 
+21:10:07.414[Debug]/AdaperManager:OnEvent with length = 26 
+21:10:07.414[Debug]/AdaperManager:call ProcessMessage 
+21:10:07.414[Debug]/Remote Device:----->ProcessMessage event = 0x906 sizeof(MESSAGE) = 204 
+21:10:07.445[Debug]/Remote Device:Message.size() = 0x1 
+21:10:07.445[Debug]/Remote Device:received message 0x0906 
+21:10:07.445[Debug]/Remote Device:GF_DEVICE_STATE_GATT_DIS_CHARC state received message 
+21:10:07.445[Debug]/Remote Device:W4GattDisCharcStateProcessMessage process Message = 2310 
+21:10:07.445[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_TYPE_MSG with status = 0
+21:10:07.445[Debug]/Remote Device:mService.mCurrentPriService = 6 characteristic number = 3. 
+21:10:07.492[Debug]/Native Interface:received event 0x509 
+21:10:07.492[Debug]/Native Interface:ATT_READ_BY_TYPE_MSG 
+21:10:07.492[Debug]/AdaperManager:OnEvent with length = 26 
+21:10:07.492[Debug]/AdaperManager:call ProcessMessage 
+21:10:07.492[Debug]/Remote Device:----->ProcessMessage event = 0x906 sizeof(MESSAGE) = 204 
+21:10:07.508[Debug]/Remote Device:Message.size() = 0x1 
+21:10:07.508[Debug]/Remote Device:received message 0x0906 
+21:10:07.508[Debug]/Remote Device:GF_DEVICE_STATE_GATT_DIS_CHARC state received message 
+21:10:07.508[Debug]/Remote Device:W4GattDisCharcStateProcessMessage process Message = 2310 
+21:10:07.508[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_TYPE_MSG with status = 0
+21:10:07.508[Debug]/Remote Device:mService.mCurrentPriService = 6 characteristic number = 3. 
+21:10:07.554[Debug]/Native Interface:received event 0x509 
+21:10:07.554[Debug]/Native Interface:ATT_READ_BY_TYPE_MSG 
+21:10:07.554[Debug]/AdaperManager:OnEvent with length = 4 
+21:10:07.554[Debug]/AdaperManager:call ProcessMessage 
+21:10:07.554[Debug]/Remote Device:----->ProcessMessage event = 0x906 sizeof(MESSAGE) = 204 
+21:10:07.570[Debug]/Remote Device:Message.size() = 0x1 
+21:10:07.570[Debug]/Remote Device:received message 0x0906 
+21:10:07.570[Debug]/Remote Device:GF_DEVICE_STATE_GATT_DIS_CHARC state received message 
+21:10:07.570[Debug]/Remote Device:W4GattDisCharcStateProcessMessage process Message = 2310 
+21:10:07.570[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_TYPE_MSG with status = 26
+21:10:07.570[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_TYPE_MSG completeed with characteristic number is 6! 
+21:10:07.570[Debug]/Remote Device:start to read value------>! 
+21:10:07.570[Debug]/Native Interface:received event 0x67f 
+21:10:07.570[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:07.570[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:07.570[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:07.570[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:07.570[Debug]/AdaperManager:the data of [1]th bytes is 0x8a 
+21:10:07.570[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:07.570[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:07.633[Debug]/Remote Device:Message.size() = 0x1 
+21:10:07.633[Debug]/Remote Device:received message 0x0914 
+21:10:07.633[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:07.633[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2324 
+21:10:07.633[Debug]/Native Interface:received event 0x50b 
+21:10:07.633[Debug]/Native Interface:ATT_READ_MSG 
+21:10:07.633[Debug]/AdaperManager:OnEvent with length = 8 
+21:10:07.633[Debug]/AdaperManager:call ProcessMessage 
+21:10:07.633[Debug]/Remote Device:----->ProcessMessage event = 0x907 sizeof(MESSAGE) = 204 
+21:10:07.695[Debug]/Remote Device:Message.size() = 0x1 
+21:10:07.695[Debug]/Remote Device:received message 0x0907 
+21:10:07.695[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:07.695[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2311 
+21:10:07.695[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG 
+21:10:07.695[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:07.695[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG with length = 4 !!!
+21:10:07.695[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:07.695[Debug]/Remote Device:start to DiscoveryDescriptor!!!
+21:10:07.695[Debug]/Remote Device:start_handle = 48, end_handle = 47 !!!
+21:10:07.695[Error]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG no characteristic descriptor exist, move to next characteristic!!!
+21:10:07.695[Debug]/Remote Device:start to DiscoveryDescriptor!!!
+21:10:07.695[Debug]/Remote Device:start_handle = 50, end_handle = 49 !!!
+21:10:07.695[Error]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG no characteristic descriptor exist, move to next characteristic!!!
+21:10:07.695[Debug]/Native Interface:received event 0x67f 
+21:10:07.695[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:07.695[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:07.695[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:07.695[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:07.695[Debug]/AdaperManager:the data of [1]th bytes is 0x8a 
+21:10:07.695[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:07.695[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:07.758[Debug]/Remote Device:Message.size() = 0x1 
+21:10:07.758[Debug]/Remote Device:received message 0x0914 
+21:10:07.758[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:07.758[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2324 
+21:10:07.773[Debug]/Native Interface:received event 0x50b 
+21:10:07.773[Debug]/Native Interface:ATT_READ_MSG 
+21:10:07.773[Debug]/AdaperManager:OnEvent with length = 5 
+21:10:07.773[Debug]/AdaperManager:call ProcessMessage 
+21:10:07.773[Debug]/Remote Device:----->ProcessMessage event = 0x907 sizeof(MESSAGE) = 204 
+21:10:07.820[Debug]/Remote Device:Message.size() = 0x1 
+21:10:07.820[Debug]/Remote Device:received message 0x0907 
+21:10:07.820[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:07.820[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2311 
+21:10:07.820[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG 
+21:10:07.820[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:07.820[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG with length = 1 !!!
+21:10:07.820[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:07.820[Debug]/Remote Device:start to DiscoveryDescriptor!!!
+21:10:07.820[Debug]/Remote Device:start_handle = 52, end_handle = 51 !!!
+21:10:07.820[Error]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG no characteristic descriptor exist, move to next characteristic!!!
+21:10:07.837[Debug]/Native Interface:received event 0x67f 
+21:10:07.837[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:07.837[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:07.837[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:07.837[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:07.837[Debug]/AdaperManager:the data of [1]th bytes is 0x8a 
+21:10:07.837[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:07.837[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:07.883[Debug]/Remote Device:Message.size() = 0x1 
+21:10:07.883[Debug]/Remote Device:received message 0x0914 
+21:10:07.883[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:07.883[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2324 
+21:10:07.899[Debug]/Native Interface:received event 0x50b 
+21:10:07.899[Debug]/Native Interface:ATT_READ_MSG 
+21:10:07.899[Debug]/AdaperManager:OnEvent with length = 26 
+21:10:07.899[Debug]/AdaperManager:call ProcessMessage 
+21:10:07.899[Debug]/Remote Device:----->ProcessMessage event = 0x907 sizeof(MESSAGE) = 204 
+21:10:07.946[Debug]/Remote Device:Message.size() = 0x1 
+21:10:07.946[Debug]/Remote Device:received message 0x0907 
+21:10:07.946[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:07.946[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2311 
+21:10:07.946[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG 
+21:10:07.946[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:07.946[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG with length = 22 !!!
+21:10:07.946[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG too long, use ReadLongValue instand!!!
+21:10:07.946[Debug]/Native Interface:received event 0x67f 
+21:10:07.946[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:07.946[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:07.946[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:07.946[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:07.946[Debug]/AdaperManager:the data of [1]th bytes is 0x8c 
+21:10:07.946[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:07.946[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:08.008[Debug]/Remote Device:Message.size() = 0x1 
+21:10:08.008[Debug]/Remote Device:received message 0x0914 
+21:10:08.008[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:08.008[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2324 
+21:10:08.008[Debug]/Native Interface:received event 0x50d 
+21:10:08.008[Debug]/Native Interface:ATT_READ_BLOB_MSG 
+21:10:08.008[Debug]/AdaperManager:OnEvent with length = 26 
+21:10:08.008[Debug]/AdaperManager:call ProcessMessage 
+21:10:08.008[Debug]/Remote Device:----->ProcessMessage event = 0x908 sizeof(MESSAGE) = 204 
+21:10:08.071[Debug]/Remote Device:Message.size() = 0x1 
+21:10:08.071[Debug]/Remote Device:received message 0x0908 
+21:10:08.071[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:08.071[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2312 
+21:10:08.071[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BLOB_RESP_MSG with status 0
+21:10:08.071[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BLOB_RESP_MSG with length = 22 !!!
+21:10:08.086[Debug]/Native Interface:received event 0x50d 
+21:10:08.086[Debug]/Native Interface:ATT_READ_BLOB_MSG 
+21:10:08.086[Debug]/AdaperManager:OnEvent with length = 26 
+21:10:08.086[Debug]/AdaperManager:call ProcessMessage 
+21:10:08.086[Debug]/Remote Device:----->ProcessMessage event = 0x908 sizeof(MESSAGE) = 204 
+21:10:08.133[Debug]/Remote Device:Message.size() = 0x1 
+21:10:08.133[Debug]/Remote Device:received message 0x0908 
+21:10:08.133[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:08.133[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2312 
+21:10:08.133[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BLOB_RESP_MSG with status 0
+21:10:08.133[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BLOB_RESP_MSG with length = 22 !!!
+21:10:08.165[Debug]/Native Interface:received event 0x50d 
+21:10:08.165[Debug]/Native Interface:ATT_READ_BLOB_MSG 
+21:10:08.165[Debug]/AdaperManager:OnEvent with length = 14 
+21:10:08.165[Debug]/AdaperManager:call ProcessMessage 
+21:10:08.165[Debug]/Remote Device:----->ProcessMessage event = 0x908 sizeof(MESSAGE) = 204 
+21:10:08.165[Debug]/Native Interface:received event 0x50d 
+21:10:08.165[Debug]/Native Interface:ATT_READ_BLOB_MSG 
+21:10:08.165[Debug]/AdaperManager:OnEvent with length = 4 
+21:10:08.165[Debug]/AdaperManager:call ProcessMessage 
+21:10:08.165[Debug]/Remote Device:----->ProcessMessage event = 0x908 sizeof(MESSAGE) = 204 
+21:10:08.196[Debug]/Remote Device:Message.size() = 0x2 
+21:10:08.196[Debug]/Remote Device:received message 0x0908 
+21:10:08.196[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:08.196[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2312 
+21:10:08.196[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BLOB_RESP_MSG with status 0
+21:10:08.196[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BLOB_RESP_MSG with length = 10 !!!
+21:10:08.196[Debug]/Remote Device:Message.size() = 0x1 
+21:10:08.196[Debug]/Remote Device:received message 0x0908 
+21:10:08.196[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:08.196[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2312 
+21:10:08.196[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BLOB_RESP_MSG with status 26
+21:10:08.196[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BLOB_RESP_MSG with Total length = 54 !!!
+21:10:08.196[Debug]/Remote Device:start to DiscoveryDescriptor!!!
+21:10:08.196[Debug]/Remote Device:start_handle = 54, end_handle = 54 !!!
+21:10:08.196[Debug]/Remote Device:start to find charcteristic descriptor!!!
+21:10:08.196[Debug]/Native Interface:received event 0x67f 
+21:10:08.196[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:08.196[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:08.196[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:08.196[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:08.196[Debug]/AdaperManager:the data of [1]th bytes is 0x84 
+21:10:08.196[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:08.196[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:08.243[Debug]/Native Interface:received event 0x505 
+21:10:08.243[Debug]/Native Interface:ATT_FIND_INFO_MSG 
+21:10:08.243[Debug]/AdaperManager:OnEvent with length = 9 
+21:10:08.243[Debug]/AdaperManager:call ProcessMessage 
+21:10:08.243[Debug]/Remote Device:----->ProcessMessage event = 0x910 sizeof(MESSAGE) = 204 
+21:10:08.243[Debug]/Native Interface:received event 0x505 
+21:10:08.243[Debug]/Native Interface:ATT_FIND_INFO_MSG 
+21:10:08.243[Debug]/AdaperManager:OnEvent with length = 4 
+21:10:08.243[Debug]/AdaperManager:call ProcessMessage 
+21:10:08.243[Debug]/Remote Device:----->ProcessMessage event = 0x910 sizeof(MESSAGE) = 204 
+21:10:08.258[Debug]/Remote Device:Message.size() = 0x3 
+21:10:08.258[Debug]/Remote Device:received message 0x0914 
+21:10:08.258[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:08.258[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2324 
+21:10:08.258[Debug]/Remote Device:Message.size() = 0x2 
+21:10:08.258[Debug]/Remote Device:received message 0x0910 
+21:10:08.258[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:08.258[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2320 
+21:10:08.258[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_INFO_MSG with length 9
+21:10:08.258[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_INFO_MSG success!!!
+21:10:08.258[Debug]/Remote Device:UUID of descriptor = 0x2907!!!
+21:10:08.258[Debug]/Remote Device:descriptor number is 1 !!!
+21:10:08.258[Debug]/Remote Device:Message.size() = 0x1 
+21:10:08.258[Debug]/Remote Device:received message 0x0910 
+21:10:08.258[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:08.258[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2320 
+21:10:08.258[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_INFO_MSG with length 4
+21:10:08.258[Debug]/Remote Device:descriptor discovery finished!!
+21:10:08.258[Error]/Remote Device:start to Next characteristic!!!
+21:10:08.264[Debug]/Native Interface:received event 0x67f 
+21:10:08.264[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:08.264[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:08.264[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:08.264[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:08.264[Debug]/AdaperManager:the data of [1]th bytes is 0x8a 
+21:10:08.264[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:08.264[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:08.321[Debug]/Remote Device:Message.size() = 0x1 
+21:10:08.321[Debug]/Remote Device:received message 0x0914 
+21:10:08.321[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:08.321[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2324 
+21:10:08.321[Debug]/Native Interface:received event 0x50b 
+21:10:08.321[Debug]/Native Interface:ATT_READ_MSG 
+21:10:08.321[Debug]/AdaperManager:OnEvent with length = 4 
+21:10:08.321[Debug]/AdaperManager:call ProcessMessage 
+21:10:08.321[Debug]/Remote Device:----->ProcessMessage event = 0x907 sizeof(MESSAGE) = 204 
+21:10:08.384[Debug]/Remote Device:Message.size() = 0x1 
+21:10:08.384[Debug]/Remote Device:received message 0x0907 
+21:10:08.384[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:08.384[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2311 
+21:10:08.384[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG 
+21:10:08.384[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:08.384[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG with length = 0 !!!
+21:10:08.384[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:08.384[Debug]/Remote Device:start to DiscoveryDescriptor!!!
+21:10:08.384[Debug]/Remote Device:start_handle = 57, end_handle = 58 !!!
+21:10:08.384[Debug]/Remote Device:start to find charcteristic descriptor!!!
+21:10:08.384[Debug]/Native Interface:received event 0x67f 
+21:10:08.384[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:08.384[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:08.384[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:08.384[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:08.384[Debug]/AdaperManager:the data of [1]th bytes is 0x84 
+21:10:08.384[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:08.384[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:08.447[Debug]/Remote Device:Message.size() = 0x1 
+21:10:08.447[Debug]/Remote Device:received message 0x0914 
+21:10:08.447[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:08.447[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2324 
+21:10:08.447[Debug]/Native Interface:received event 0x505 
+21:10:08.447[Debug]/Native Interface:ATT_FIND_INFO_MSG 
+21:10:08.447[Debug]/AdaperManager:OnEvent with length = 13 
+21:10:08.447[Debug]/AdaperManager:call ProcessMessage 
+21:10:08.447[Debug]/Remote Device:----->ProcessMessage event = 0x910 sizeof(MESSAGE) = 204 
+21:10:08.447[Debug]/Native Interface:received event 0x505 
+21:10:08.447[Debug]/Native Interface:ATT_FIND_INFO_MSG 
+21:10:08.447[Debug]/AdaperManager:OnEvent with length = 4 
+21:10:08.447[Debug]/AdaperManager:call ProcessMessage 
+21:10:08.447[Debug]/Remote Device:----->ProcessMessage event = 0x910 sizeof(MESSAGE) = 204 
+21:10:08.509[Debug]/Remote Device:Message.size() = 0x2 
+21:10:08.509[Debug]/Remote Device:received message 0x0910 
+21:10:08.509[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:08.509[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2320 
+21:10:08.509[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_INFO_MSG with length 13
+21:10:08.509[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_INFO_MSG success!!!
+21:10:08.509[Debug]/Remote Device:UUID of descriptor = 0x2902!!!
+21:10:08.509[Debug]/Remote Device:UUID of descriptor = 0x2908!!!
+21:10:08.509[Debug]/Remote Device:descriptor number is 2 !!!
+21:10:08.509[Debug]/Remote Device:Message.size() = 0x1 
+21:10:08.509[Debug]/Remote Device:received message 0x0910 
+21:10:08.509[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:08.509[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2320 
+21:10:08.509[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_INFO_MSG with length 4
+21:10:08.509[Debug]/Remote Device:descriptor discovery finished!!
+21:10:08.509[Error]/Remote Device:start to Next characteristic!!!
+21:10:08.525[Debug]/Native Interface:received event 0x67f 
+21:10:08.525[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:08.525[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:08.525[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:08.525[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:08.525[Debug]/AdaperManager:the data of [1]th bytes is 0x8a 
+21:10:08.525[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:08.525[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:08.571[Debug]/Remote Device:Message.size() = 0x1 
+21:10:08.571[Debug]/Remote Device:received message 0x0914 
+21:10:08.571[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:08.571[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2324 
+21:10:08.571[Debug]/Native Interface:received event 0x50b 
+21:10:08.571[Debug]/Native Interface:ATT_READ_MSG 
+21:10:08.571[Debug]/AdaperManager:OnEvent with length = 5 
+21:10:08.571[Debug]/AdaperManager:call ProcessMessage 
+21:10:08.571[Debug]/Remote Device:----->ProcessMessage event = 0x907 sizeof(MESSAGE) = 204 
+21:10:08.634[Debug]/Remote Device:Message.size() = 0x1 
+21:10:08.634[Debug]/Remote Device:received message 0x0907 
+21:10:08.634[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:08.634[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2311 
+21:10:08.634[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG 
+21:10:08.634[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:08.634[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG with length = 1 !!!
+21:10:08.634[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG success!!!
+21:10:08.634[Debug]/Remote Device:start to DiscoveryDescriptor!!!
+21:10:08.634[Debug]/Remote Device:start_handle = 61, end_handle = 65535 !!!
+21:10:08.634[Debug]/Remote Device:start to find charcteristic descriptor!!!
+21:10:08.650[Debug]/Native Interface:received event 0x67f 
+21:10:08.650[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:08.650[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:08.650[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:08.650[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:08.650[Debug]/AdaperManager:the data of [1]th bytes is 0x84 
+21:10:08.650[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:08.650[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:08.681[Debug]/Native Interface:received event 0x505 
+21:10:08.681[Debug]/Native Interface:ATT_FIND_INFO_MSG 
+21:10:08.681[Debug]/AdaperManager:OnEvent with length = 9 
+21:10:08.681[Debug]/AdaperManager:call ProcessMessage 
+21:10:08.681[Debug]/Remote Device:----->ProcessMessage event = 0x910 sizeof(MESSAGE) = 204 
+21:10:08.697[Debug]/Remote Device:Message.size() = 0x2 
+21:10:08.697[Debug]/Remote Device:received message 0x0914 
+21:10:08.697[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:08.697[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2324 
+21:10:08.697[Debug]/Remote Device:Message.size() = 0x1 
+21:10:08.697[Debug]/Remote Device:received message 0x0910 
+21:10:08.697[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:08.697[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2320 
+21:10:08.697[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_INFO_MSG with length 9
+21:10:08.697[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_INFO_MSG success!!!
+21:10:08.697[Debug]/Remote Device:UUID of descriptor = 0x2908!!!
+21:10:08.697[Debug]/Remote Device:descriptor number is 1 !!!
+21:10:08.759[Debug]/Native Interface:received event 0x505 
+21:10:08.759[Debug]/Native Interface:ATT_FIND_INFO_MSG 
+21:10:08.759[Debug]/AdaperManager:OnEvent with length = 4 
+21:10:08.759[Debug]/AdaperManager:call ProcessMessage 
+21:10:08.759[Debug]/Remote Device:----->ProcessMessage event = 0x910 sizeof(MESSAGE) = 204 
+21:10:08.822[Debug]/Remote Device:Message.size() = 0x1 
+21:10:08.822[Debug]/Remote Device:received message 0x0910 
+21:10:08.822[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_VALUE state received message 
+21:10:08.822[Debug]/Remote Device:W4GattReadCharcValueStateProcessMessage process Message = 2320 
+21:10:08.822[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_BY_INFO_MSG with length 4
+21:10:08.822[Debug]/Remote Device:descriptor discovery finished!!
+21:10:08.822[Error]/Remote Device:start to Next characteristic!!!
+21:10:08.822[Debug]/Remote Device:no more primary service exist, service discovery process has been finished!!!
+21:10:08.822[Debug]/Remote Device:start to write CCC value!!!
+21:10:08.822[Debug]/Remote Device:current service = 0, current characteristic = 0 current chracteristic descriptor = 0. 
+21:10:08.822[Debug]/Remote Device:1 characteristic in 5 th primary service(uuid=0x00000000000000b000405104d0ff00f0). 
+21:10:08.822[Debug]/Remote Device:	0 th characteristic(uuid=0x00000000000000b000405104d1ff00f0) finding... with descriptor num=1
+21:10:08.822[Debug]/Remote Device:descriptor found!! handle=0x002b, uuid=0x2901
+21:10:08.822[Debug]/Native Interface:received event 0x67f 
+21:10:08.822[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+21:10:08.822[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+21:10:08.822[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+21:10:08.822[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+21:10:08.822[Debug]/AdaperManager:the data of [1]th bytes is 0x8a 
+21:10:08.822[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+21:10:08.822[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+21:10:08.885[Debug]/Remote Device:Message.size() = 0x1 
+21:10:08.885[Debug]/Remote Device:received message 0x0914 
+21:10:08.885[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_DESCRIPTOR_VALUE state received message 
+21:10:08.885[Debug]/Remote Device:W4GattReadCharcDesValueStateProcessMessage process Message = 2324 
+21:10:08.885[Debug]/Native Interface:received event 0x50b 
+21:10:08.885[Debug]/Native Interface:ATT_READ_MSG 
+21:10:08.885[Debug]/AdaperManager:OnEvent with length = 9 
+21:10:08.885[Debug]/AdaperManager:call ProcessMessage 
+21:10:08.885[Debug]/Remote Device:----->ProcessMessage event = 0x907 sizeof(MESSAGE) = 204 
+21:10:08.947[Debug]/Remote Device:Message.size() = 0x1 
+21:10:08.947[Debug]/Remote Device:received message 0x0907 
+21:10:08.947[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_DESCRIPTOR_VALUE state received message 
+21:10:08.947[Debug]/Remote Device:W4GattReadCharcDesValueStateProcessMessage process Message = 2311 
+21:10:08.947[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG! 
+21:10:08.947[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG! with length = 5 
+21:10:08.947[Debug]/Remote Device:current service = 5, current characteristic = 0 current chracteristic descriptor = 1. 
+21:10:08.947[Debug]/Remote Device:1 characteristic in 5 th primary service(uuid=0x00000000000000b000405104d0ff00f0). 
+21:10:08.947[Debug]/Remote Device:	0 th characteristic(uuid=0x00000000000000b000405104d1ff00f0) finding... with descriptor num=1
+21:10:08.947[Debug]/Remote Device:Service Discovery is done!
+21:10:08.947[Debug]/Remote Device:CheckProtocolType
+21:10:08.947[Debug]/Remote Device:GFORCE_DATA_PROTOCOL_SERVICE_UUID found with character num 1
+21:10:08.947[Debug]/Remote Device:control_command_characteristic is NULL
+21:10:08.947[Debug]/Remote Device:data_notiry_characteristic is NULL
+21:10:08.947[Debug]/Remote Device:mDeviceProtocolType = 255
+21:10:08.947[Debug]/Remote Device:mControlCommandHandle = 65535
+21:10:08.947[Debug]/Remote Device:mNotificationHandle = 65535
+21:10:08.947[Debug]/DataBase:LoadFile fail..
+21:10:08.947[Debug]/DataBase:SaveService index = 0 
+21:10:08.947[Debug]/DataBase:SaveService index = 1 
+21:10:08.947[Debug]/DataBase:SaveService index = 2 
+21:10:08.947[Debug]/DataBase:SaveService index = 3 
+21:10:08.947[Debug]/DataBase:SaveService index = 4 
+21:10:08.947[Debug]/DataBase:SaveService index = 5 
+21:10:08.947[Debug]/DataBase:SaveService index = 6 
+21:10:08.947[Debug]/AdaperManager:GetDeviceProtocolSupported 
+21:10:12.077[Debug]/Native Interface:received event 0x607 
+21:10:12.077[Debug]/Native Interface:HCI_EXT_GAP_LINK_PARAM_UPDATE_MSG 
+21:10:12.077[Debug]/AdaperManager:OnEvent with length = 9 
+21:10:12.077[Debug]/AdaperManager:call ProcessMessage 
+21:10:12.077[Debug]/Remote Device:----->ProcessMessage event = 0x904 sizeof(MESSAGE) = 204 
+21:10:12.139[Debug]/Remote Device:Message.size() = 0x1 
+21:10:12.139[Debug]/Remote Device:received message 0x0904 
+21:10:12.139[Debug]/Remote Device:GF_DEVICE_STATE_CONNECTED state received message 
+21:10:12.139[Debug]/Remote Device:DeviceConnectedStateProcessMessage process Message = 2308 
+21:10:12.139[Debug]/Remote Device:GF_DEVICE_EVENT_LINK_PARA_UPDATE with length = 9
+21:10:12.139[Debug]/Remote Device:ConnectionParameterUpdated with length = 9
+21:10:12.139[Debug]/Remote Device:mConnInternal = 0x14 
+21:10:12.139[Debug]/Remote Device:mSlaveLatency = 0x00 
+21:10:12.139[Debug]/Remote Device:mConnTimeout = 0x1f4 
+21:10:17.798[Debug]/AdaperManager:start to disconnect device... 
+21:10:17.798[Debug]/AdaperManager:before mConnectedDevice.size() = 1 
+21:10:17.798[Debug]/AdaperManager:before mDisconnectingDevice.size() = 0 
+21:10:17.798[Debug]/Remote Device:DeInit... 
+21:10:17.798[Debug]/Remote Device:start to stop thread ... 
+21:10:17.829[Debug]/Remote Device:mThreadEvent received message. 
+21:10:17.829[Debug]/Remote Device:thread stoped... 
+21:10:17.829[Debug]/AdaperManager:after mConnectedDevice.size() = 0 
+21:10:17.829[Debug]/AdaperManager:after mDisconnectingDevice.size() = 1 
+21:10:17.829[Debug]/AdaperManager:Deinit... 
+21:10:17.829[Debug]/AdaperManager:before mConnectedDevice.size() = 0 
+21:10:17.829[Debug]/AdaperManager:before mDisconnectingDevice.size() = 1 
+21:10:17.829[Debug]/AdaperManager:delay = 50 
+21:10:17.939[Debug]/AdaperManager:delay = 49 
+21:10:18.048[Debug]/AdaperManager:delay = 48 
+21:10:18.158[Debug]/AdaperManager:delay = 47 
+21:10:18.267[Debug]/AdaperManager:delay = 46 
+21:10:18.377[Debug]/AdaperManager:delay = 45 
+21:10:18.486[Debug]/AdaperManager:delay = 44 
+21:10:18.596[Debug]/AdaperManager:delay = 43 
+21:10:18.706[Debug]/AdaperManager:delay = 42 
+21:10:18.815[Debug]/AdaperManager:delay = 41 
+21:10:18.925[Debug]/AdaperManager:delay = 40 
+21:10:19.034[Debug]/AdaperManager:delay = 39 
+21:10:19.144[Debug]/AdaperManager:delay = 38 
+21:10:19.253[Debug]/AdaperManager:delay = 37 
+21:10:19.363[Debug]/AdaperManager:delay = 36 
+21:10:19.472[Debug]/AdaperManager:delay = 35 
+21:10:19.582[Debug]/AdaperManager:delay = 34 
+21:10:19.691[Debug]/AdaperManager:delay = 33 
+21:10:19.800[Debug]/AdaperManager:delay = 32 
+21:10:19.910[Debug]/AdaperManager:delay = 31 
+21:10:20.020[Debug]/AdaperManager:delay = 30 
+21:10:20.130[Debug]/AdaperManager:delay = 29 
+21:10:20.240[Debug]/AdaperManager:delay = 28 
+21:10:20.349[Debug]/AdaperManager:delay = 27 
+21:10:20.458[Debug]/AdaperManager:delay = 26 
+21:10:20.568[Debug]/AdaperManager:delay = 25 
+21:10:20.677[Debug]/AdaperManager:delay = 24 
+21:10:20.786[Debug]/AdaperManager:delay = 23 
+21:10:20.896[Debug]/AdaperManager:delay = 22 
+21:10:21.005[Debug]/AdaperManager:delay = 21 
+21:10:21.115[Debug]/AdaperManager:delay = 20 
+21:10:21.224[Debug]/AdaperManager:delay = 19 
+21:10:21.334[Debug]/AdaperManager:delay = 18 
+21:10:21.443[Debug]/AdaperManager:delay = 17 
+21:10:21.556[Debug]/AdaperManager:delay = 16 
+21:10:21.665[Debug]/AdaperManager:delay = 15 
+21:10:21.775[Debug]/AdaperManager:delay = 14 
+21:10:21.885[Debug]/AdaperManager:delay = 13 
+21:10:21.994[Debug]/AdaperManager:delay = 12 
+21:10:22.103[Debug]/AdaperManager:delay = 11 
+21:10:22.213[Debug]/AdaperManager:delay = 10 
+21:10:22.322[Debug]/AdaperManager:delay = 9 
+21:10:22.431[Debug]/AdaperManager:delay = 8 
+21:10:22.541[Debug]/AdaperManager:delay = 7 
+21:10:22.650[Debug]/AdaperManager:delay = 6 
+21:10:22.760[Debug]/AdaperManager:delay = 5 
+21:10:22.869[Debug]/AdaperManager:delay = 4 
+21:10:22.978[Debug]/AdaperManager:delay = 3 
+21:10:23.088[Debug]/AdaperManager:delay = 2 
+21:10:23.197[Debug]/AdaperManager:delay = 1 
+21:10:23.307[Debug]/Native Interface:Deinit!! 

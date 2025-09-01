@@ -1,0 +1,1961 @@
+20:29:00.674[Debug]/AdaperManager:Init... 
+20:29:00.674[Debug]/Native Interface:Init... 
+20:29:01.725[Debug]/Native Interface:mEvtThread ID = 3d18!! 
+20:29:01.725[Debug]/DiscoveryService:StartScan... 
+20:29:01.725[Debug]/DiscoveryService:StartScan... with result = 0
+20:29:01.754[Debug]/Native Interface:received event 0x67f 
+20:29:01.754[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+20:29:01.754[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+20:29:01.754[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+20:29:01.754[Debug]/AdaperManager:the data of [1]th bytes is 0x00 
+20:29:01.754[Debug]/AdaperManager:the data of [2]th bytes is 0xfe 
+20:29:01.754[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+20:29:01.754[Debug]/Native Interface:received event 0x600 
+20:29:01.754[Debug]/Native Interface:HCI_EXT_GAP_DEVICE_INIT_DONE_MSG 
+20:29:01.754[Debug]/Native Interface:received event 0x67f 
+20:29:01.754[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+20:29:01.754[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+20:29:01.754[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+20:29:01.754[Debug]/AdaperManager:the data of [1]th bytes is 0x04 
+20:29:01.754[Debug]/AdaperManager:the data of [2]th bytes is 0xfe 
+20:29:01.754[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+20:29:01.754[Debug]/Native Interface:received event 0x60d 
+20:29:01.754[Debug]/Native Interface:result = 0 
+20:29:01.754[Debug]/Native Interface:result = 2 
+20:29:01.754[Debug]/DiscoveryService:the length of event is 42 
+20:29:01.754[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+20:29:01.754[Debug]/DiscoveryService:the data of [1]th bytes is 0x03 
+20:29:01.754[Debug]/DiscoveryService:the data of [2]th bytes is 0x02 
+20:29:01.754[Debug]/DiscoveryService:the data of [3]th bytes is 0xa7 
+20:29:01.754[Debug]/DiscoveryService:the data of [4]th bytes is 0x3b 
+20:29:01.754[Debug]/DiscoveryService:the data of [5]th bytes is 0x33 
+20:29:01.754[Debug]/DiscoveryService:the data of [6]th bytes is 0x00 
+20:29:01.754[Debug]/DiscoveryService:the data of [7]th bytes is 0x7b 
+20:29:01.754[Debug]/DiscoveryService:the data of [8]th bytes is 0x1c 
+20:29:01.754[Debug]/DiscoveryService:the data of [9]th bytes is 0xdd 
+20:29:01.754[Debug]/DiscoveryService:the data of [10]th bytes is 0x1f 
+20:29:01.754[Debug]/DiscoveryService:the data of [11]th bytes is 0x1e 
+20:29:01.754[Debug]/DiscoveryService:the data of [12]th bytes is 0xff 
+20:29:01.754[Debug]/DiscoveryService:the data of [13]th bytes is 0x06 
+20:29:01.754[Debug]/DiscoveryService:the data of [14]th bytes is 0x00 
+20:29:01.754[Debug]/DiscoveryService:the data of [15]th bytes is 0x01 
+20:29:01.754[Debug]/DiscoveryService:the data of [16]th bytes is 0x09 
+20:29:01.754[Debug]/DiscoveryService:the data of [17]th bytes is 0x20 
+20:29:01.754[Debug]/DiscoveryService:the data of [18]th bytes is 0x02 
+20:29:01.754[Debug]/DiscoveryService:the data of [19]th bytes is 0xee 
+20:29:01.754[Debug]/DiscoveryService:the data of [20]th bytes is 0xbc 
+20:29:01.754[Debug]/DiscoveryService:the data of [21]th bytes is 0x1a 
+20:29:01.754[Debug]/DiscoveryService:the data of [22]th bytes is 0x2c 
+20:29:01.754[Debug]/DiscoveryService:the data of [23]th bytes is 0x2a 
+20:29:01.754[Debug]/DiscoveryService:the data of [24]th bytes is 0x92 
+20:29:01.754[Debug]/DiscoveryService:the data of [25]th bytes is 0x60 
+20:29:01.754[Debug]/DiscoveryService:the data of [26]th bytes is 0xde 
+20:29:01.754[Debug]/DiscoveryService:the data of [27]th bytes is 0x6f 
+20:29:01.754[Debug]/DiscoveryService:the data of [28]th bytes is 0x10 
+20:29:01.754[Debug]/DiscoveryService:the data of [29]th bytes is 0x30 
+20:29:01.754[Debug]/DiscoveryService:the data of [30]th bytes is 0x12 
+20:29:01.754[Debug]/DiscoveryService:the data of [31]th bytes is 0xf4 
+20:29:01.754[Debug]/DiscoveryService:the data of [32]th bytes is 0xf9 
+20:29:01.754[Debug]/DiscoveryService:the data of [33]th bytes is 0xba 
+20:29:01.754[Debug]/DiscoveryService:the data of [34]th bytes is 0x8b 
+20:29:01.754[Debug]/DiscoveryService:the data of [35]th bytes is 0x4a 
+20:29:01.754[Debug]/DiscoveryService:the data of [36]th bytes is 0xdf 
+20:29:01.754[Debug]/DiscoveryService:the data of [37]th bytes is 0x76 
+20:29:01.754[Debug]/DiscoveryService:the data of [38]th bytes is 0x81 
+20:29:01.754[Debug]/DiscoveryService:the data of [39]th bytes is 0x40 
+20:29:01.754[Debug]/DiscoveryService:the data of [40]th bytes is 0x03 
+20:29:01.754[Debug]/DiscoveryService:the data of [41]th bytes is 0xbe 
+20:29:01.774[Debug]/Native Interface:received event 0x67f 
+20:29:01.774[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+20:29:01.774[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+20:29:01.774[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+20:29:01.774[Debug]/AdaperManager:the data of [1]th bytes is 0x30 
+20:29:01.774[Debug]/AdaperManager:the data of [2]th bytes is 0xfe 
+20:29:01.774[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+20:29:01.774[Debug]/Native Interface:received event 0x67f 
+20:29:01.774[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+20:29:01.774[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+20:29:01.774[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+20:29:01.774[Debug]/AdaperManager:the data of [1]th bytes is 0x30 
+20:29:01.774[Debug]/AdaperManager:the data of [2]th bytes is 0xfe 
+20:29:01.774[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+20:29:01.774[Debug]/Native Interface:received event 0x60d 
+20:29:01.774[Debug]/Native Interface:result = 0 
+20:29:01.774[Debug]/Native Interface:result = 2 
+20:29:01.774[Debug]/DiscoveryService:the length of event is 42 
+20:29:01.774[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+20:29:01.774[Debug]/DiscoveryService:the data of [1]th bytes is 0x03 
+20:29:01.774[Debug]/DiscoveryService:the data of [2]th bytes is 0x02 
+20:29:01.774[Debug]/DiscoveryService:the data of [3]th bytes is 0x3f 
+20:29:01.774[Debug]/DiscoveryService:the data of [4]th bytes is 0x76 
+20:29:01.774[Debug]/DiscoveryService:the data of [5]th bytes is 0x95 
+20:29:01.774[Debug]/DiscoveryService:the data of [6]th bytes is 0xb7 
+20:29:01.774[Debug]/DiscoveryService:the data of [7]th bytes is 0x4c 
+20:29:01.774[Debug]/DiscoveryService:the data of [8]th bytes is 0x19 
+20:29:01.774[Debug]/DiscoveryService:the data of [9]th bytes is 0xc2 
+20:29:01.774[Debug]/DiscoveryService:the data of [10]th bytes is 0x1f 
+20:29:01.774[Debug]/DiscoveryService:the data of [11]th bytes is 0x1e 
+20:29:01.774[Debug]/DiscoveryService:the data of [12]th bytes is 0xff 
+20:29:01.774[Debug]/DiscoveryService:the data of [13]th bytes is 0x06 
+20:29:01.774[Debug]/DiscoveryService:the data of [14]th bytes is 0x00 
+20:29:01.774[Debug]/DiscoveryService:the data of [15]th bytes is 0x01 
+20:29:01.774[Debug]/DiscoveryService:the data of [16]th bytes is 0x0f 
+20:29:01.774[Debug]/DiscoveryService:the data of [17]th bytes is 0x20 
+20:29:01.774[Debug]/DiscoveryService:the data of [18]th bytes is 0x02 
+20:29:01.774[Debug]/DiscoveryService:the data of [19]th bytes is 0xe0 
+20:29:01.774[Debug]/DiscoveryService:the data of [20]th bytes is 0x39 
+20:29:01.774[Debug]/DiscoveryService:the data of [21]th bytes is 0x37 
+20:29:01.774[Debug]/DiscoveryService:the data of [22]th bytes is 0xef 
+20:29:01.774[Debug]/DiscoveryService:the data of [23]th bytes is 0x1c 
+20:29:01.774[Debug]/DiscoveryService:the data of [24]th bytes is 0x9f 
+20:29:01.774[Debug]/DiscoveryService:the data of [25]th bytes is 0xcf 
+20:29:01.774[Debug]/DiscoveryService:the data of [26]th bytes is 0x66 
+20:29:01.774[Debug]/DiscoveryService:the data of [27]th bytes is 0x5f 
+20:29:01.774[Debug]/DiscoveryService:the data of [28]th bytes is 0x48 
+20:29:01.774[Debug]/DiscoveryService:the data of [29]th bytes is 0xe4 
+20:29:01.774[Debug]/DiscoveryService:the data of [30]th bytes is 0x87 
+20:29:01.774[Debug]/DiscoveryService:the data of [31]th bytes is 0x2c 
+20:29:01.774[Debug]/DiscoveryService:the data of [32]th bytes is 0xd5 
+20:29:01.774[Debug]/DiscoveryService:the data of [33]th bytes is 0xb1 
+20:29:01.774[Debug]/DiscoveryService:the data of [34]th bytes is 0x86 
+20:29:01.774[Debug]/DiscoveryService:the data of [35]th bytes is 0x69 
+20:29:01.774[Debug]/DiscoveryService:the data of [36]th bytes is 0x2b 
+20:29:01.774[Debug]/DiscoveryService:the data of [37]th bytes is 0xf7 
+20:29:01.774[Debug]/DiscoveryService:the data of [38]th bytes is 0xff 
+20:29:01.774[Debug]/DiscoveryService:the data of [39]th bytes is 0xb8 
+20:29:01.774[Debug]/DiscoveryService:the data of [40]th bytes is 0xbe 
+20:29:01.774[Debug]/DiscoveryService:the data of [41]th bytes is 0x14 
+20:29:01.824[Debug]/Native Interface:received event 0x60d 
+20:29:01.824[Debug]/Native Interface:result = 0 
+20:29:01.824[Debug]/Native Interface:result = 2 
+20:29:01.824[Debug]/DiscoveryService:the length of event is 18 
+20:29:01.824[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+20:29:01.824[Debug]/DiscoveryService:the data of [1]th bytes is 0x00 
+20:29:01.824[Debug]/DiscoveryService:the data of [2]th bytes is 0x00 
+20:29:01.824[Debug]/DiscoveryService:the data of [3]th bytes is 0x40 
+20:29:01.824[Debug]/DiscoveryService:the data of [4]th bytes is 0xb1 
+20:29:01.824[Debug]/DiscoveryService:the data of [5]th bytes is 0x43 
+20:29:01.824[Debug]/DiscoveryService:the data of [6]th bytes is 0x2d 
+20:29:01.824[Debug]/DiscoveryService:the data of [7]th bytes is 0x07 
+20:29:01.824[Debug]/DiscoveryService:the data of [8]th bytes is 0x98 
+20:29:01.824[Debug]/DiscoveryService:the data of [9]th bytes is 0xd9 
+20:29:01.824[Debug]/DiscoveryService:the data of [10]th bytes is 0x07 
+20:29:01.824[Debug]/DiscoveryService:the data of [11]th bytes is 0x02 
+20:29:01.824[Debug]/DiscoveryService:the data of [12]th bytes is 0x01 
+20:29:01.824[Debug]/DiscoveryService:the data of [13]th bytes is 0x06 
+20:29:01.824[Debug]/DiscoveryService:the data of [14]th bytes is 0x03 
+20:29:01.824[Debug]/DiscoveryService:the data of [15]th bytes is 0x02 
+20:29:01.824[Debug]/DiscoveryService:the data of [16]th bytes is 0xd0 
+20:29:01.824[Debug]/DiscoveryService:the data of [17]th bytes is 0xff 
+20:29:01.824[Debug]/DiscoveryService:the adv event type is Connectable Undirect Advertisement with RSSI 217
+20:29:01.824[Debug]/DiscoveryService:the address  is 0x98:07:2d:43:b1:40 
+20:29:01.824[Debug]/DiscoveryService:adv_type 1 length = 2
+20:29:01.824[Debug]/DiscoveryService:adv_type 2 length = 3
+20:29:01.824[Debug]/DiscoveryService:wait for scan response... 
+20:29:01.855[Debug]/Native Interface:received event 0x60d 
+20:29:01.855[Debug]/Native Interface:result = 0 
+20:29:01.855[Debug]/Native Interface:result = 2 
+20:29:01.855[Debug]/DiscoveryService:the length of event is 39 
+20:29:01.855[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+20:29:01.855[Debug]/DiscoveryService:the data of [1]th bytes is 0x04 
+20:29:01.855[Debug]/DiscoveryService:the data of [2]th bytes is 0x00 
+20:29:01.855[Debug]/DiscoveryService:the data of [3]th bytes is 0x40 
+20:29:01.855[Debug]/DiscoveryService:the data of [4]th bytes is 0xb1 
+20:29:01.855[Debug]/DiscoveryService:the data of [5]th bytes is 0x43 
+20:29:01.855[Debug]/DiscoveryService:the data of [6]th bytes is 0x2d 
+20:29:01.855[Debug]/DiscoveryService:the data of [7]th bytes is 0x07 
+20:29:01.855[Debug]/DiscoveryService:the data of [8]th bytes is 0x98 
+20:29:01.855[Debug]/DiscoveryService:the data of [9]th bytes is 0xda 
+20:29:01.855[Debug]/DiscoveryService:the data of [10]th bytes is 0x1c 
+20:29:01.855[Debug]/DiscoveryService:the data of [11]th bytes is 0x11 
+20:29:01.855[Debug]/DiscoveryService:the data of [12]th bytes is 0x09 
+20:29:01.855[Debug]/DiscoveryService:the data of [13]th bytes is 0x67 
+20:29:01.855[Debug]/DiscoveryService:the data of [14]th bytes is 0x46 
+20:29:01.855[Debug]/DiscoveryService:the data of [15]th bytes is 0x6f 
+20:29:01.855[Debug]/DiscoveryService:the data of [16]th bytes is 0x72 
+20:29:01.855[Debug]/DiscoveryService:the data of [17]th bytes is 0x63 
+20:29:01.855[Debug]/DiscoveryService:the data of [18]th bytes is 0x65 
+20:29:01.855[Debug]/DiscoveryService:the data of [19]th bytes is 0x50 
+20:29:01.855[Debug]/DiscoveryService:the data of [20]th bytes is 0x72 
+20:29:01.855[Debug]/DiscoveryService:the data of [21]th bytes is 0x6f 
+20:29:01.855[Debug]/DiscoveryService:the data of [22]th bytes is 0x2b 
+20:29:01.855[Debug]/DiscoveryService:the data of [23]th bytes is 0x28 
+20:29:01.855[Debug]/DiscoveryService:the data of [24]th bytes is 0x42 
+20:29:01.855[Debug]/DiscoveryService:the data of [25]th bytes is 0x31 
+20:29:01.855[Debug]/DiscoveryService:the data of [26]th bytes is 0x34 
+20:29:01.855[Debug]/DiscoveryService:the data of [27]th bytes is 0x30 
+20:29:01.855[Debug]/DiscoveryService:the data of [28]th bytes is 0x29 
+20:29:01.855[Debug]/DiscoveryService:the data of [29]th bytes is 0x09 
+20:29:01.855[Debug]/DiscoveryService:the data of [30]th bytes is 0x16 
+20:29:01.855[Debug]/DiscoveryService:the data of [31]th bytes is 0xd0 
+20:29:01.855[Debug]/DiscoveryService:the data of [32]th bytes is 0xff 
+20:29:01.855[Debug]/DiscoveryService:the data of [33]th bytes is 0x98 
+20:29:01.855[Debug]/DiscoveryService:the data of [34]th bytes is 0x07 
+20:29:01.855[Debug]/DiscoveryService:the data of [35]th bytes is 0x2d 
+20:29:01.855[Debug]/DiscoveryService:the data of [36]th bytes is 0x43 
+20:29:01.855[Debug]/DiscoveryService:the data of [37]th bytes is 0xb1 
+20:29:01.855[Debug]/DiscoveryService:the data of [38]th bytes is 0x40 
+20:29:01.855[Debug]/DiscoveryService:the adv event type is Scan Responsen with RSSI 218
+20:29:01.855[Debug]/DiscoveryService:the address  is 0x98:07:2d:43:b1:40 
+20:29:01.855[Debug]/DiscoveryService:adv_type 9 length = 17
+20:29:01.855[Debug]/DiscoveryService:adv_type 22 length = 9
+20:29:01.855[Debug]/DiscoveryService:CheckAdvData result is 0
+20:29:01.855[Debug]/DiscoveryService:all things are already, report to upper level... 
+20:29:01.855[Debug]/DiscoveryService:adv_type 9 length = 17
+20:29:01.855[Debug]/DiscoveryService:device name is:gForcePro+(B140) 
+20:29:01.855[Debug]/AdaperManager:OnNewDeviceFound... 
+20:29:01.855[Debug]/Native Interface:received event 0x60d 
+20:29:01.855[Debug]/Native Interface:result = 0 
+20:29:01.855[Debug]/Native Interface:result = 2 
+20:29:01.855[Debug]/DiscoveryService:the length of event is 29 
+20:29:01.855[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+20:29:01.855[Debug]/DiscoveryService:the data of [1]th bytes is 0x00 
+20:29:01.855[Debug]/DiscoveryService:the data of [2]th bytes is 0x03 
+20:29:01.855[Debug]/DiscoveryService:the data of [3]th bytes is 0xdc 
+20:29:01.855[Debug]/DiscoveryService:the data of [4]th bytes is 0xb3 
+20:29:01.855[Debug]/DiscoveryService:the data of [5]th bytes is 0x0e 
+20:29:01.855[Debug]/DiscoveryService:the data of [6]th bytes is 0x1e 
+20:29:01.855[Debug]/DiscoveryService:the data of [7]th bytes is 0x7a 
+20:29:01.855[Debug]/DiscoveryService:the data of [8]th bytes is 0x7c 
+20:29:01.855[Debug]/DiscoveryService:the data of [9]th bytes is 0xb6 
+20:29:01.855[Debug]/DiscoveryService:the data of [10]th bytes is 0x12 
+20:29:01.855[Debug]/DiscoveryService:the data of [11]th bytes is 0x02 
+20:29:01.855[Debug]/DiscoveryService:the data of [12]th bytes is 0x01 
+20:29:01.855[Debug]/DiscoveryService:the data of [13]th bytes is 0x1a 
+20:29:01.855[Debug]/DiscoveryService:the data of [14]th bytes is 0x02 
+20:29:01.855[Debug]/DiscoveryService:the data of [15]th bytes is 0x0a 
+20:29:01.855[Debug]/DiscoveryService:the data of [16]th bytes is 0x0c 
+20:29:01.855[Debug]/DiscoveryService:the data of [17]th bytes is 0x0b 
+20:29:01.855[Debug]/DiscoveryService:the data of [18]th bytes is 0xff 
+20:29:01.855[Debug]/DiscoveryService:the data of [19]th bytes is 0x4c 
+20:29:01.855[Debug]/DiscoveryService:the data of [20]th bytes is 0x00 
+20:29:01.855[Debug]/DiscoveryService:the data of [21]th bytes is 0x10 
+20:29:01.855[Debug]/DiscoveryService:the data of [22]th bytes is 0x06 
+20:29:01.855[Debug]/DiscoveryService:the data of [23]th bytes is 0x03 
+20:29:01.855[Debug]/DiscoveryService:the data of [24]th bytes is 0x1a 
+20:29:01.855[Debug]/DiscoveryService:the data of [25]th bytes is 0x95 
+20:29:01.855[Debug]/DiscoveryService:the data of [26]th bytes is 0x65 
+20:29:01.855[Debug]/DiscoveryService:the data of [27]th bytes is 0x80 
+20:29:01.855[Debug]/DiscoveryService:the data of [28]th bytes is 0x01 
+20:29:01.855[Debug]/DiscoveryService:the adv event type is Connectable Undirect Advertisement with RSSI 182
+20:29:01.855[Debug]/DiscoveryService:the address  is 0x7c:7a:1e:0e:b3:dc 
+20:29:01.855[Debug]/DiscoveryService:adv_type 1 length = 2
+20:29:01.855[Debug]/DiscoveryService:adv_type 10 length = 2
+20:29:01.855[Debug]/DiscoveryService:adv_type 255 length = 11
+20:29:01.855[Debug]/DiscoveryService:wait for scan response... 
+20:29:01.855[Debug]/Native Interface:received event 0x60d 
+20:29:01.855[Debug]/Native Interface:result = 0 
+20:29:01.855[Debug]/Native Interface:result = 2 
+20:29:01.855[Debug]/DiscoveryService:the length of event is 42 
+20:29:01.855[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+20:29:01.855[Debug]/DiscoveryService:the data of [1]th bytes is 0x03 
+20:29:01.855[Debug]/DiscoveryService:the data of [2]th bytes is 0x02 
+20:29:01.855[Debug]/DiscoveryService:the data of [3]th bytes is 0x72 
+20:29:01.855[Debug]/DiscoveryService:the data of [4]th bytes is 0x01 
+20:29:01.855[Debug]/DiscoveryService:the data of [5]th bytes is 0xb7 
+20:29:01.855[Debug]/DiscoveryService:the data of [6]th bytes is 0x10 
+20:29:01.855[Debug]/DiscoveryService:the data of [7]th bytes is 0xad 
+20:29:01.855[Debug]/DiscoveryService:the data of [8]th bytes is 0x02 
+20:29:01.855[Debug]/DiscoveryService:the data of [9]th bytes is 0xa4 
+20:29:01.855[Debug]/DiscoveryService:the data of [10]th bytes is 0x1f 
+20:29:01.855[Debug]/DiscoveryService:the data of [11]th bytes is 0x1e 
+20:29:01.855[Debug]/DiscoveryService:the data of [12]th bytes is 0xff 
+20:29:01.855[Debug]/DiscoveryService:the data of [13]th bytes is 0x06 
+20:29:01.855[Debug]/DiscoveryService:the data of [14]th bytes is 0x00 
+20:29:01.855[Debug]/DiscoveryService:the data of [15]th bytes is 0x01 
+20:29:01.855[Debug]/DiscoveryService:the data of [16]th bytes is 0x09 
+20:29:01.855[Debug]/DiscoveryService:the data of [17]th bytes is 0x20 
+20:29:01.855[Debug]/DiscoveryService:the data of [18]th bytes is 0x02 
+20:29:01.855[Debug]/DiscoveryService:the data of [19]th bytes is 0x8a 
+20:29:01.855[Debug]/DiscoveryService:the data of [20]th bytes is 0x1b 
+20:29:01.855[Debug]/DiscoveryService:the data of [21]th bytes is 0x04 
+20:29:01.855[Debug]/DiscoveryService:the data of [22]th bytes is 0xbe 
+20:29:01.855[Debug]/DiscoveryService:the data of [23]th bytes is 0x95 
+20:29:01.855[Debug]/DiscoveryService:the data of [24]th bytes is 0x66 
+20:29:01.855[Debug]/DiscoveryService:the data of [25]th bytes is 0x3d 
+20:29:01.855[Debug]/DiscoveryService:the data of [26]th bytes is 0x84 
+20:29:01.855[Debug]/DiscoveryService:the data of [27]th bytes is 0xf4 
+20:29:01.855[Debug]/DiscoveryService:the data of [28]th bytes is 0x32 
+20:29:01.855[Debug]/DiscoveryService:the data of [29]th bytes is 0x2d 
+20:29:01.855[Debug]/DiscoveryService:the data of [30]th bytes is 0x53 
+20:29:01.855[Debug]/DiscoveryService:the data of [31]th bytes is 0xee 
+20:29:01.855[Debug]/DiscoveryService:the data of [32]th bytes is 0xb0 
+20:29:01.855[Debug]/DiscoveryService:the data of [33]th bytes is 0x0b 
+20:29:01.855[Debug]/DiscoveryService:the data of [34]th bytes is 0x2e 
+20:29:01.855[Debug]/DiscoveryService:the data of [35]th bytes is 0x1e 
+20:29:01.855[Debug]/DiscoveryService:the data of [36]th bytes is 0xf4 
+20:29:01.855[Debug]/DiscoveryService:the data of [37]th bytes is 0xfa 
+20:29:01.855[Debug]/DiscoveryService:the data of [38]th bytes is 0x57 
+20:29:01.855[Debug]/DiscoveryService:the data of [39]th bytes is 0xc4 
+20:29:01.855[Debug]/DiscoveryService:the data of [40]th bytes is 0xc1 
+20:29:01.855[Debug]/DiscoveryService:the data of [41]th bytes is 0xf5 
+20:29:01.855[Debug]/DiscoveryService:StopScan... 
+20:29:01.855[Debug]/AdaperManager:start to Connect... 
+20:29:01.864[Debug]/DataBase:LoadFile success!!! 
+20:29:01.874[Debug]/Native Interface:received event 0x67f 
+20:29:01.874[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+20:29:01.874[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+20:29:01.874[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+20:29:01.874[Debug]/AdaperManager:the data of [1]th bytes is 0x05 
+20:29:01.874[Debug]/AdaperManager:the data of [2]th bytes is 0xfe 
+20:29:01.874[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+20:29:01.874[Debug]/Native Interface:received event 0x601 
+20:29:01.874[Debug]/Native Interface:result = 4 
+20:29:01.874[Debug]/Native Interface:result = 4 
+20:29:01.874[Debug]/DiscoveryService:Scan finished... 
+20:29:01.874[Debug]/Native Interface:received event 0x67f 
+20:29:01.874[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+20:29:01.874[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+20:29:01.874[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+20:29:01.874[Debug]/AdaperManager:the data of [1]th bytes is 0x09 
+20:29:01.874[Debug]/AdaperManager:the data of [2]th bytes is 0xfe 
+20:29:01.874[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+20:29:01.954[Debug]/Native Interface:received event 0x605 
+20:29:01.954[Debug]/Native Interface:HCI_EXT_GAP_LINK_ESTABLISHED_MSG 
+20:29:01.954[Debug]/AdaperManager:OnConnectEvent LOGDEBUG with length = 18 
+20:29:01.954[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+20:29:01.954[Debug]/AdaperManager:the data of [1]th bytes is 0x00 
+20:29:01.954[Debug]/AdaperManager:the data of [2]th bytes is 0x40 
+20:29:01.954[Debug]/AdaperManager:the data of [3]th bytes is 0xb1 
+20:29:01.954[Debug]/AdaperManager:the data of [4]th bytes is 0x43 
+20:29:01.954[Debug]/AdaperManager:the data of [5]th bytes is 0x2d 
+20:29:01.954[Debug]/AdaperManager:the data of [6]th bytes is 0x07 
+20:29:01.954[Debug]/AdaperManager:the data of [7]th bytes is 0x98 
+20:29:01.954[Debug]/AdaperManager:the data of [8]th bytes is 0x00 
+20:29:01.954[Debug]/AdaperManager:the data of [9]th bytes is 0x00 
+20:29:01.954[Debug]/AdaperManager:the data of [10]th bytes is 0x08 
+20:29:01.954[Debug]/AdaperManager:the data of [11]th bytes is 0x20 
+20:29:01.954[Debug]/AdaperManager:the data of [12]th bytes is 0x00 
+20:29:01.954[Debug]/AdaperManager:the data of [13]th bytes is 0x00 
+20:29:01.954[Debug]/AdaperManager:the data of [14]th bytes is 0x00 
+20:29:01.954[Debug]/AdaperManager:the data of [15]th bytes is 0xd0 
+20:29:01.954[Debug]/AdaperManager:the data of [16]th bytes is 0x07 
+20:29:01.954[Debug]/AdaperManager:the data of [17]th bytes is 0x00 
+20:29:01.954[Debug]/AdaperManager:mConnectingDevice.size() = 1 
+20:29:01.954[Debug]/AdaperManager:mConnectedDevice.size() = 0 
+20:29:01.954[Debug]/Remote Device:Init thread to process message... 
+20:29:02.054[Debug]/Remote Device:RemoteDevice Thread id = 22b8 
+20:29:02.054[Debug]/Remote Device:----->ProcessMessage event = 0x900 sizeof(MESSAGE) = 204 
+20:29:02.075[Debug]/Remote Device:Message.size() = 0x1 
+20:29:02.075[Debug]/Remote Device:received message 0x0900 
+20:29:02.075[Debug]/Remote Device:GF_DEVICE_STATE_IDLE state received message 
+20:29:02.075[Debug]/Remote Device:IdleStateProcessMessage process Message = 2304 
+20:29:02.075[Debug]/Remote Device:GF_DEVICE_EVENT_DEVICE_CONNECTED with length = 18
+20:29:02.075[Debug]/Remote Device:the data of [0]th bytes is 0x00 
+20:29:02.075[Debug]/Remote Device:the data of [1]th bytes is 0x00 
+20:29:02.075[Debug]/Remote Device:the data of [2]th bytes is 0x40 
+20:29:02.075[Debug]/Remote Device:the data of [3]th bytes is 0xb1 
+20:29:02.075[Debug]/Remote Device:the data of [4]th bytes is 0x43 
+20:29:02.075[Debug]/Remote Device:the data of [5]th bytes is 0x2d 
+20:29:02.075[Debug]/Remote Device:the data of [6]th bytes is 0x07 
+20:29:02.075[Debug]/Remote Device:the data of [7]th bytes is 0x98 
+20:29:02.075[Debug]/Remote Device:the data of [8]th bytes is 0x00 
+20:29:02.075[Debug]/Remote Device:the data of [9]th bytes is 0x00 
+20:29:02.075[Debug]/Remote Device:the data of [10]th bytes is 0x08 
+20:29:02.075[Debug]/Remote Device:the data of [11]th bytes is 0x20 
+20:29:02.075[Debug]/Remote Device:the data of [12]th bytes is 0x00 
+20:29:02.075[Debug]/Remote Device:the data of [13]th bytes is 0x00 
+20:29:02.075[Debug]/Remote Device:the data of [14]th bytes is 0x00 
+20:29:02.075[Debug]/Remote Device:the data of [15]th bytes is 0xd0 
+20:29:02.075[Debug]/Remote Device:the data of [16]th bytes is 0x07 
+20:29:02.075[Debug]/Remote Device:the data of [17]th bytes is 0x00 
+20:29:02.075[Debug]/Remote Device:mHandle = 0x00 
+20:29:02.075[Debug]/Remote Device:mConnRole = 0x08 
+20:29:02.075[Debug]/Remote Device:mConnInternal = 0x20 
+20:29:02.075[Debug]/Remote Device:mSlaveLatency = 0x00 
+20:29:02.075[Debug]/Remote Device:mConnTimeout = 0x7d0 
+20:29:02.075[Debug]/Remote Device:mClockAccuracy = 0x00 
+20:29:02.075[Debug]/DataBase:LoadFile success!!! 
+20:29:02.075[Debug]/Remote Device:Start to Authenticat device... 
+20:29:02.095[Debug]/Native Interface:received event 0x67f 
+20:29:02.095[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+20:29:02.095[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+20:29:02.095[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+20:29:02.095[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+20:29:02.095[Debug]/AdaperManager:the data of [1]th bytes is 0x0b 
+20:29:02.095[Debug]/AdaperManager:the data of [2]th bytes is 0xfe 
+20:29:02.095[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+20:29:02.134[Debug]/Remote Device:Message.size() = 0x1 
+20:29:02.134[Debug]/Remote Device:received message 0x0914 
+20:29:02.134[Debug]/Remote Device:GF_DEVICE_STATE_W4SECU state received message 
+20:29:02.134[Debug]/Remote Device:W4SecuStateProcessMessage process Message = 2324 
+20:29:02.154[Debug]/Native Interface:received event 0x60a 
+20:29:02.154[Debug]/Native Interface:HCI_EXT_GAP_AUTH_COMPLETE_MSG 
+20:29:02.154[Debug]/AdaperManager:OnEvent with length = 104 
+20:29:02.154[Debug]/AdaperManager:call ProcessMessage 
+20:29:02.154[Debug]/Remote Device:----->ProcessMessage event = 0x902 sizeof(MESSAGE) = 204 
+20:29:02.194[Debug]/Remote Device:Message.size() = 0x1 
+20:29:02.194[Debug]/Remote Device:received message 0x0902 
+20:29:02.194[Debug]/Remote Device:GF_DEVICE_STATE_W4SECU state received message 
+20:29:02.194[Debug]/Remote Device:W4SecuStateProcessMessage process Message = 2306 
+20:29:02.194[Debug]/Remote Device:GF_DEVICE_EVENT_AUTH_COMPLETE with length = 104
+20:29:02.194[Debug]/Remote Device:the data of [0]th bytes is 0x05 
+20:29:02.194[Debug]/Remote Device:the data of [1]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [2]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [3]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [4]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [5]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [6]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [7]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [8]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [9]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [10]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [11]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [12]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [13]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [14]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [15]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [16]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [17]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [18]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [19]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [20]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [21]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [22]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [23]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [24]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [25]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [26]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [27]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [28]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [29]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [30]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [31]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [32]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [33]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [34]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [35]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [36]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [37]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [38]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [39]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [40]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [41]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [42]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [43]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [44]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [45]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [46]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [47]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [48]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [49]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [50]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [51]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [52]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [53]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [54]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [55]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [56]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [57]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [58]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [59]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [60]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [61]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [62]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [63]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [64]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [65]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [66]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [67]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [68]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [69]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [70]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [71]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [72]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [73]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [74]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [75]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [76]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [77]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [78]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [79]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [80]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [81]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [82]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [83]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [84]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [85]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [86]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [87]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [88]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [89]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [90]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [91]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [92]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [93]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [94]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [95]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [96]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [97]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [98]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [99]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [100]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [101]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [102]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:the data of [103]th bytes is 0x00 
+20:29:02.194[Debug]/Remote Device:authentication is not supported 
+20:29:02.194[Debug]/Remote Device:Gatt start to exchange MTU size! 
+20:29:02.205[Debug]/Native Interface:received event 0x67f 
+20:29:02.205[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+20:29:02.205[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+20:29:02.205[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+20:29:02.205[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+20:29:02.205[Debug]/AdaperManager:the data of [1]th bytes is 0x82 
+20:29:02.205[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+20:29:02.205[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+20:29:02.254[Debug]/Remote Device:Message.size() = 0x1 
+20:29:02.254[Debug]/Remote Device:received message 0x0914 
+20:29:02.254[Debug]/Remote Device:GF_DEVICE_STATE_GATT_PRI_SVC state received message 
+20:29:02.254[Debug]/Remote Device:W4GattPriSvcStateProcessMessage process Message = 2324 
+20:29:02.265[Debug]/Native Interface:received event 0x503 
+20:29:02.265[Debug]/Native Interface:ATT_EXCHANGE_MTU_MSG 
+20:29:02.265[Debug]/AdaperManager:OnEvent with length = 6 
+20:29:02.265[Debug]/AdaperManager:call ProcessMessage 
+20:29:02.265[Debug]/Remote Device:----->ProcessMessage event = 0x911 sizeof(MESSAGE) = 204 
+20:29:02.315[Debug]/Remote Device:Message.size() = 0x1 
+20:29:02.315[Debug]/Remote Device:received message 0x0911 
+20:29:02.315[Debug]/Remote Device:GF_DEVICE_STATE_GATT_PRI_SVC state received message 
+20:29:02.315[Debug]/Remote Device:W4GattPriSvcStateProcessMessage process Message = 2321 
+20:29:02.315[Debug]/Remote Device:Server_MTU_Size = 0xf7 
+20:29:02.315[Debug]/Remote Device:start to Load GATT Service ... 
+20:29:02.315[Debug]/DataBase:name of Node is GATTService 
+20:29:02.315[Debug]/DataBase:Process the 0 th primaryservice 
+20:29:02.315[Debug]/DataBase:Process the 1 th primaryservice 
+20:29:02.315[Debug]/DataBase:descriptor handle = 11 
+20:29:02.315[Debug]/DataBase:Process the 2 th primaryservice 
+20:29:02.315[Debug]/DataBase:Process the 3 th primaryservice 
+20:29:02.315[Debug]/DataBase:descriptor handle = 34 
+20:29:02.315[Debug]/DataBase:descriptor handle = 35 
+20:29:02.315[Debug]/DataBase:descriptor handle = 38 
+20:29:02.315[Debug]/DataBase:descriptor handle = 39 
+20:29:02.315[Debug]/Remote Device:Load Service Successful!! 
+20:29:02.315[Debug]/Remote Device:current service = 0, current characteristic = 0 current chracteristic descriptor = 0. 
+20:29:02.315[Debug]/Remote Device:2 characteristic in 3 th primary service(uuid=0x00000000000000b000405104d0ff00f0). 
+20:29:02.315[Debug]/Remote Device:	0 th characteristic(uuid=0x00000000000000b000405104e1ff00f0) finding... with descriptor num=2
+20:29:02.315[Debug]/Remote Device:descriptor found!! handle=0x0022, uuid=0x2902
+20:29:02.325[Debug]/Native Interface:received event 0x67f 
+20:29:02.325[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+20:29:02.325[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+20:29:02.325[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+20:29:02.325[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+20:29:02.325[Debug]/AdaperManager:the data of [1]th bytes is 0x92 
+20:29:02.325[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+20:29:02.325[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+20:29:02.374[Debug]/Remote Device:Message.size() = 0x1 
+20:29:02.374[Debug]/Remote Device:received message 0x0914 
+20:29:02.374[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_DESCRIPTOR_VALUE state received message 
+20:29:02.374[Debug]/Remote Device:W4GattReadCharcDesValueStateProcessMessage process Message = 2324 
+20:29:02.374[Debug]/Native Interface:received event 0x513 
+20:29:02.374[Debug]/Native Interface:ATT_WRITE_MSG 
+20:29:02.374[Debug]/AdaperManager:OnEvent with length = 4 
+20:29:02.374[Debug]/AdaperManager:call ProcessMessage 
+20:29:02.374[Debug]/Remote Device:----->ProcessMessage event = 0x912 sizeof(MESSAGE) = 204 
+20:29:02.435[Debug]/Remote Device:Message.size() = 0x1 
+20:29:02.435[Debug]/Remote Device:received message 0x0912 
+20:29:02.435[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_DESCRIPTOR_VALUE state received message 
+20:29:02.435[Debug]/Remote Device:W4GattReadCharcDesValueStateProcessMessage process Message = 2322 
+20:29:02.435[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_WRITE_MSG! 
+20:29:02.435[Debug]/Remote Device:current service = 3, current characteristic = 0 current chracteristic descriptor = 1. 
+20:29:02.435[Debug]/Remote Device:2 characteristic in 3 th primary service(uuid=0x00000000000000b000405104d0ff00f0). 
+20:29:02.435[Debug]/Remote Device:	0 th characteristic(uuid=0x00000000000000b000405104e1ff00f0) finding... with descriptor num=2
+20:29:02.435[Debug]/Remote Device:descriptor found!! handle=0x0023, uuid=0x2901
+20:29:02.445[Debug]/Native Interface:received event 0x67f 
+20:29:02.445[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+20:29:02.445[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+20:29:02.445[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+20:29:02.445[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+20:29:02.445[Debug]/AdaperManager:the data of [1]th bytes is 0x8a 
+20:29:02.445[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+20:29:02.445[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+20:29:02.494[Debug]/Remote Device:Message.size() = 0x1 
+20:29:02.494[Debug]/Remote Device:received message 0x0914 
+20:29:02.494[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_DESCRIPTOR_VALUE state received message 
+20:29:02.494[Debug]/Remote Device:W4GattReadCharcDesValueStateProcessMessage process Message = 2324 
+20:29:02.505[Debug]/Native Interface:received event 0x50b 
+20:29:02.505[Debug]/Native Interface:ATT_READ_MSG 
+20:29:02.505[Debug]/AdaperManager:OnEvent with length = 11 
+20:29:02.505[Debug]/AdaperManager:call ProcessMessage 
+20:29:02.505[Debug]/Remote Device:----->ProcessMessage event = 0x907 sizeof(MESSAGE) = 204 
+20:29:02.555[Debug]/Remote Device:Message.size() = 0x1 
+20:29:02.555[Debug]/Remote Device:received message 0x0907 
+20:29:02.555[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_DESCRIPTOR_VALUE state received message 
+20:29:02.555[Debug]/Remote Device:W4GattReadCharcDesValueStateProcessMessage process Message = 2311 
+20:29:02.555[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG! 
+20:29:02.555[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG! with length = 7 
+20:29:02.555[Debug]/Remote Device:current service = 3, current characteristic = 0 current chracteristic descriptor = 2. 
+20:29:02.555[Debug]/Remote Device:2 characteristic in 3 th primary service(uuid=0x00000000000000b000405104d0ff00f0). 
+20:29:02.555[Debug]/Remote Device:	0 th characteristic(uuid=0x00000000000000b000405104e1ff00f0) finding... with descriptor num=2
+20:29:02.555[Debug]/Remote Device:	1 th characteristic(uuid=0x00000000000000b000405104e2ff00f0) finding... with descriptor num=2
+20:29:02.555[Debug]/Remote Device:descriptor found!! handle=0x0026, uuid=0x2902
+20:29:02.565[Debug]/Native Interface:received event 0x67f 
+20:29:02.565[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+20:29:02.565[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+20:29:02.565[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+20:29:02.565[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+20:29:02.565[Debug]/AdaperManager:the data of [1]th bytes is 0x92 
+20:29:02.565[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+20:29:02.565[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+20:29:02.614[Debug]/Remote Device:Message.size() = 0x1 
+20:29:02.614[Debug]/Remote Device:received message 0x0914 
+20:29:02.614[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_DESCRIPTOR_VALUE state received message 
+20:29:02.614[Debug]/Remote Device:W4GattReadCharcDesValueStateProcessMessage process Message = 2324 
+20:29:02.614[Debug]/Native Interface:received event 0x513 
+20:29:02.614[Debug]/Native Interface:ATT_WRITE_MSG 
+20:29:02.614[Debug]/AdaperManager:OnEvent with length = 4 
+20:29:02.614[Debug]/AdaperManager:call ProcessMessage 
+20:29:02.614[Debug]/Remote Device:----->ProcessMessage event = 0x912 sizeof(MESSAGE) = 204 
+20:29:02.664[Debug]/Remote Device:Message.size() = 0x1 
+20:29:02.664[Debug]/Remote Device:received message 0x0912 
+20:29:02.664[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_DESCRIPTOR_VALUE state received message 
+20:29:02.664[Debug]/Remote Device:W4GattReadCharcDesValueStateProcessMessage process Message = 2322 
+20:29:02.664[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_WRITE_MSG! 
+20:29:02.664[Debug]/Remote Device:current service = 3, current characteristic = 1 current chracteristic descriptor = 1. 
+20:29:02.664[Debug]/Remote Device:2 characteristic in 3 th primary service(uuid=0x00000000000000b000405104d0ff00f0). 
+20:29:02.664[Debug]/Remote Device:	1 th characteristic(uuid=0x00000000000000b000405104e2ff00f0) finding... with descriptor num=2
+20:29:02.664[Debug]/Remote Device:descriptor found!! handle=0x0027, uuid=0x2901
+20:29:02.684[Debug]/Native Interface:received event 0x67f 
+20:29:02.684[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+20:29:02.684[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+20:29:02.684[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+20:29:02.684[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+20:29:02.684[Debug]/AdaperManager:the data of [1]th bytes is 0x8a 
+20:29:02.684[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+20:29:02.684[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+20:29:02.725[Debug]/Remote Device:Message.size() = 0x1 
+20:29:02.725[Debug]/Remote Device:received message 0x0914 
+20:29:02.725[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_DESCRIPTOR_VALUE state received message 
+20:29:02.725[Debug]/Remote Device:W4GattReadCharcDesValueStateProcessMessage process Message = 2324 
+20:29:02.755[Debug]/Native Interface:received event 0x50b 
+20:29:02.755[Debug]/Native Interface:ATT_READ_MSG 
+20:29:02.755[Debug]/AdaperManager:OnEvent with length = 10 
+20:29:02.755[Debug]/AdaperManager:call ProcessMessage 
+20:29:02.755[Debug]/Remote Device:----->ProcessMessage event = 0x907 sizeof(MESSAGE) = 204 
+20:29:02.785[Debug]/Remote Device:Message.size() = 0x1 
+20:29:02.785[Debug]/Remote Device:received message 0x0907 
+20:29:02.785[Debug]/Remote Device:GF_DEVICE_STATE_GATT_READ_CHARC_DESCRIPTOR_VALUE state received message 
+20:29:02.785[Debug]/Remote Device:W4GattReadCharcDesValueStateProcessMessage process Message = 2311 
+20:29:02.785[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG! 
+20:29:02.785[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_READ_RESP_MSG! with length = 6 
+20:29:02.785[Debug]/Remote Device:current service = 3, current characteristic = 1 current chracteristic descriptor = 2. 
+20:29:02.785[Debug]/Remote Device:2 characteristic in 3 th primary service(uuid=0x00000000000000b000405104d0ff00f0). 
+20:29:02.785[Debug]/Remote Device:	1 th characteristic(uuid=0x00000000000000b000405104e2ff00f0) finding... with descriptor num=2
+20:29:02.785[Debug]/Remote Device:Service Discovery is done!
+20:29:02.785[Debug]/Remote Device:CheckProtocolType
+20:29:02.785[Debug]/Remote Device:GFORCE_DATA_PROTOCOL_SERVICE_UUID found with character num 2
+20:29:02.785[Debug]/Remote Device:mDeviceProtocolType found, mControlCommandHandle=0x0021, mNotificationHandle=0x0025
+20:29:02.785[Debug]/Remote Device:mDeviceProtocolType = 1
+20:29:02.785[Debug]/Remote Device:mControlCommandHandle = 33
+20:29:02.785[Debug]/Remote Device:mNotificationHandle = 37
+20:29:02.785[Debug]/AdaperManager:GetDeviceProtocolSupported 
+20:29:02.785[Debug]/AdaperManager:SendControlCommand 
+20:29:02.785[Debug]/Remote Device:SendControlCommand20:29:02.785[Debug]/Remote Device:SendControlCommandInternal20:29:02.785[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:02.785[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:02.804[Debug]/Native Interface:received event 0x67f 
+20:29:02.804[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+20:29:02.804[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+20:29:02.804[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+20:29:02.804[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+20:29:02.804[Debug]/AdaperManager:the data of [1]th bytes is 0x92 
+20:29:02.804[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+20:29:02.804[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+20:29:02.814[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:02.814[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:02.834[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:02.844[Debug]/Remote Device:Message.size() = 0x1 
+20:29:02.844[Debug]/Remote Device:received message 0x0914 
+20:29:02.844[Debug]/Remote Device:GF_DEVICE_STATE_CONNECTED state received message 
+20:29:02.844[Debug]/Remote Device:DeviceConnectedStateProcessMessage process Message = 2324 
+20:29:02.875[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0021! 
+20:29:02.875[Debug]/Remote Device:ExchangeMTUSize20:29:02.875[Debug]/AdaperManager:SendControlCommand 
+20:29:02.875[Debug]/Remote Device:SendControlCommand20:29:02.875[Debug]/Native Interface:received event 0x513 
+20:29:02.875[Debug]/Native Interface:ATT_WRITE_MSG 
+20:29:02.875[Debug]/AdaperManager:OnEvent with length = 4 
+20:29:02.875[Debug]/AdaperManager:call ProcessMessage 
+20:29:02.875[Debug]/Remote Device:----->ProcessMessage event = 0x912 sizeof(MESSAGE) = 204 
+20:29:02.875[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:02.875[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:02.905[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:02.935[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:02.935[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:02.954[Debug]/Remote Device:Message.size() = 0x1 
+20:29:02.954[Debug]/Remote Device:received message 0x0912 
+20:29:02.954[Debug]/Remote Device:GF_DEVICE_STATE_CONNECTED state received message 
+20:29:02.954[Debug]/Remote Device:DeviceConnectedStateProcessMessage process Message = 2322 
+20:29:02.954[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_WRITE_MSG! 
+20:29:02.954[Debug]/Native Interface:received event 0x67f 
+20:29:02.954[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+20:29:02.954[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+20:29:02.954[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+20:29:02.954[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+20:29:02.954[Debug]/AdaperManager:the data of [1]th bytes is 0x82 
+20:29:02.954[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+20:29:02.954[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+20:29:02.995[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:02.995[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:02.995[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:02.995[Debug]/Native Interface:received event 0x503 
+20:29:02.995[Debug]/Native Interface:ATT_EXCHANGE_MTU_MSG 
+20:29:02.995[Debug]/AdaperManager:OnEvent with length = 6 
+20:29:02.995[Debug]/AdaperManager:call ProcessMessage 
+20:29:02.995[Debug]/Remote Device:----->ProcessMessage event = 0x911 sizeof(MESSAGE) = 204 
+20:29:03.004[Debug]/Native Interface:received event 0x57f 
+20:29:03.004[Error]/Native Interface:GF_CNpiInterface: Err msg type= 57F !
+20:29:03.014[Debug]/Remote Device:Message.size() = 0x2 
+20:29:03.014[Debug]/Remote Device:received message 0x0914 
+20:29:03.014[Debug]/Remote Device:GF_DEVICE_STATE_CONNECTED state received message 
+20:29:03.014[Debug]/Remote Device:DeviceConnectedStateProcessMessage process Message = 2324 
+20:29:03.024[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.024[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.054[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.104[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.104[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.124[Debug]/Remote Device:SendControlCommandInternal20:29:03.124[Debug]/Remote Device:Message.size() = 0x1 
+20:29:03.124[Debug]/Remote Device:received message 0x0911 
+20:29:03.124[Debug]/Remote Device:GF_DEVICE_STATE_CONNECTED state received message 
+20:29:03.124[Debug]/Remote Device:DeviceConnectedStateProcessMessage process Message = 2321 
+20:29:03.124[Debug]/Remote Device:Server_MTU_Size = 0xf7 
+20:29:03.154[Debug]/Native Interface:received event 0x67f 
+20:29:03.154[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+20:29:03.154[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+20:29:03.154[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+20:29:03.154[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+20:29:03.154[Debug]/AdaperManager:the data of [1]th bytes is 0x92 
+20:29:03.154[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+20:29:03.154[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+20:29:03.154[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.154[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.184[Debug]/Remote Device:Message.size() = 0x1 
+20:29:03.184[Debug]/Remote Device:received message 0x0914 
+20:29:03.184[Debug]/Remote Device:GF_DEVICE_STATE_CONNECTED state received message 
+20:29:03.184[Debug]/Remote Device:DeviceConnectedStateProcessMessage process Message = 2324 
+20:29:03.194[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0021! 
+20:29:03.194[Debug]/AdaperManager:SendControlCommand 
+20:29:03.194[Debug]/Remote Device:SendControlCommand20:29:03.194[Debug]/Native Interface:received event 0x513 
+20:29:03.194[Debug]/Native Interface:ATT_WRITE_MSG 
+20:29:03.194[Debug]/AdaperManager:OnEvent with length = 4 
+20:29:03.194[Debug]/AdaperManager:call ProcessMessage 
+20:29:03.194[Debug]/Remote Device:----->ProcessMessage event = 0x912 sizeof(MESSAGE) = 204 
+20:29:03.194[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.194[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.194[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.224[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.224[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.254[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.294[Debug]/Remote Device:SendControlCommandInternal20:29:03.294[Debug]/Remote Device:Message.size() = 0x1 
+20:29:03.294[Debug]/Remote Device:received message 0x0912 
+20:29:03.294[Debug]/Remote Device:GF_DEVICE_STATE_CONNECTED state received message 
+20:29:03.294[Debug]/Remote Device:DeviceConnectedStateProcessMessage process Message = 2322 
+20:29:03.294[Debug]/Remote Device:GF_DEVICE_EVENT_ATT_WRITE_MSG! 
+20:29:03.314[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.314[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.314[Debug]/Native Interface:received event 0x67f 
+20:29:03.314[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+20:29:03.314[Debug]/Remote Device:----->ProcessMessage event = 0x914 sizeof(MESSAGE) = 204 
+20:29:03.314[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+20:29:03.314[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+20:29:03.314[Debug]/AdaperManager:the data of [1]th bytes is 0xb6 
+20:29:03.314[Debug]/AdaperManager:the data of [2]th bytes is 0xfd 
+20:29:03.314[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+20:29:03.354[Debug]/Remote Device:Message.size() = 0x1 
+20:29:03.354[Debug]/Remote Device:received message 0x0914 
+20:29:03.354[Debug]/Remote Device:GF_DEVICE_STATE_CONNECTED state received message 
+20:29:03.354[Debug]/Remote Device:DeviceConnectedStateProcessMessage process Message = 2324 
+20:29:03.354[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.354[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.354[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.404[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0021! 
+20:29:03.404[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.404[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.404[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.454[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.454[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.454[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.454[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.484[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.484[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.605[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.605[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.605[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.605[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.605[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.605[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.605[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.605[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.605[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.605[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.605[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.605[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.654[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.654[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.654[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.654[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.685[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.685[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.804[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.804[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.804[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.804[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.804[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.804[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.804[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.804[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.804[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.804[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.804[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.804[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.854[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.854[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.864[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.864[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.924[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.924[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.924[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.924[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.924[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.924[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.924[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.974[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.974[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.974[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:03.974[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.004[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.004[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.014[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.125[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.125[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.125[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.125[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.125[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.125[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.125[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.125[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.125[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.125[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.125[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.175[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.175[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.175[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.175[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.204[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.204[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.324[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.324[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.324[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.324[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.324[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.324[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.324[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.324[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.324[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.324[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.324[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.324[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.414[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.414[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.414[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.414[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.444[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.444[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.444[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.494[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.494[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.494[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.494[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.525[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.525[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.525[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.574[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.574[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.574[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.574[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.624[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.624[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.624[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.624[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.644[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.644[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.644[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.694[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.694[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.694[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.694[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.734[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.734[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.734[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.734[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.764[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.764[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.774[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.934[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.934[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.934[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.934[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.964[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:04.964[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.084[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.084[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.084[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.084[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.084[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.084[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.084[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.084[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.084[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.084[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.084[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.084[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.254[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.254[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.254[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.254[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.254[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.254[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.254[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.254[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.254[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.285[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.285[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.334[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.334[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.334[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.334[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.334[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.404[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.404[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.404[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.404[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.404[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.404[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.404[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.454[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.454[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.454[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.454[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.484[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.484[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.664[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.664[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.664[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.664[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.694[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.694[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.694[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.694[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.694[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.725[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.725[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.774[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.774[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.774[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.774[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.845[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.845[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.845[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.845[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.845[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.845[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.845[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.894[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.894[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.894[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.894[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.924[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.924[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.924[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.974[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.974[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.974[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:05.974[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.014[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.014[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.014[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.014[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.044[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.044[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.214[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.214[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.214[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.214[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.245[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.245[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.365[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.365[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.365[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.365[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.365[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.365[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.365[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.365[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.365[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.365[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.365[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.365[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.414[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.414[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.414[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.414[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.484[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.484[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.484[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.484[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.484[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.484[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.484[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.534[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.534[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.534[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.534[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.565[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.565[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.574[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.624[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.624[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.624[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.624[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.685[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.685[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.685[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.685[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.685[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.685[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.685[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.734[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.734[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.734[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.734[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.764[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.764[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.944[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.944[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.944[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.944[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.974[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.974[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.974[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:06.974[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.004[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.004[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.004[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.094[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.094[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.094[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.094[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.094[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.094[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.094[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.094[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.094[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.125[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.125[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.174[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.174[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.174[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.174[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.205[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.205[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.255[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.255[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.255[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.255[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.324[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.324[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.324[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.324[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.324[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.324[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.324[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.324[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.405[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.405[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.495[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.495[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.495[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.495[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.495[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.495[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.495[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.535[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.535[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.535[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.535[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.535[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.644[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.644[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.644[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.644[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.644[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.644[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.644[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.644[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.644[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.644[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.644[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.734[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.734[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.734[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.734[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.734[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.734[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.734[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.734[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.764[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.764[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.764[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.844[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.844[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.844[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.844[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.844[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.844[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.844[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.894[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.894[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.894[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.894[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.935[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.944[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.944[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.944[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.965[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.965[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:07.965[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.014[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.014[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.014[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.085[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.085[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.085[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.085[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.085[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.085[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.085[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.085[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.165[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.165[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.165[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.165[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.165[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.165[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.165[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.214[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.214[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.214[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.214[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.284[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.284[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.284[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.284[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.284[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.284[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.284[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.375[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.375[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.375[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:08.375[Debug]/Native Interface:received event 0x607 
+20:29:08.375[Debug]/Native Interface:HCI_EXT_GAP_LINK_PARAM_UPDATE_MSG 
+20:29:08.375[Debug]/AdaperManager:OnEvent with length = 9 
+20:29:08.375[Debug]/AdaperManager:call ProcessMessage 
+20:29:08.375[Debug]/Remote Device:----->ProcessMessage event = 0x904 sizeof(MESSAGE) = 204 
+20:29:08.434[Debug]/Remote Device:Message.size() = 0x1 
+20:29:08.434[Debug]/Remote Device:received message 0x0904 
+20:29:08.434[Debug]/Remote Device:GF_DEVICE_STATE_CONNECTED state received message 
+20:29:08.434[Debug]/Remote Device:DeviceConnectedStateProcessMessage process Message = 2308 
+20:29:08.434[Debug]/Remote Device:GF_DEVICE_EVENT_LINK_PARA_UPDATE with length = 9
+20:29:08.434[Debug]/Remote Device:ConnectionParameterUpdated with length = 9
+20:29:08.434[Debug]/Remote Device:mConnInternal = 0x14 
+20:29:08.434[Debug]/Remote Device:mSlaveLatency = 0x00 
+20:29:08.434[Debug]/Remote Device:mConnTimeout = 0x12c 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.214[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.214[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.264[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.264[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.264[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.264[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.264[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.284[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.284[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.334[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.334[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.334[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.414[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.414[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.455[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.455[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.455[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.455[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.455[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.505[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.505[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.505[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.505[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.555[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.555[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.555[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.555[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.555[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.655[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.655[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.655[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.655[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.655[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.735[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.735[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.735[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.735[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.735[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.735[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.735[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.735[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.865[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.865[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.865[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.865[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.865[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.865[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.865[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.865[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.865[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.865[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.865[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.865[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.914[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.914[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.914[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.914[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.934[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.934[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.984[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.984[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.984[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.984[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:11.984[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.015[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.015[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.054[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.054[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.054[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.135[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.135[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.135[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.135[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.135[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.135[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.135[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.135[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.264[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.264[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.264[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.264[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.264[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.264[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.284[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.284[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.314[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.314[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.414[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.414[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.414[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.414[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.414[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.414[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.414[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.414[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.414[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.414[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.434[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.434[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.464[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.464[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.484[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.484[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.565[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.565[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.565[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.565[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.565[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.565[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.565[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.585[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.585[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.634[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.634[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.634[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.634[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.634[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.664[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.664[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.684[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.684[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.734[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.734[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.734[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.734[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.734[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.764[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.764[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.785[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.785[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.814[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.814[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.865[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.865[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.865[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.935[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.935[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.935[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.935[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.935[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.935[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.935[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.935[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.935[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.964[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.964[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.984[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:12.984[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.025[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.025[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.025[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.025[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.065[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.065[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.104[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.104[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.104[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.104[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.155[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.155[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.155[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.155[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.155[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.155[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.205[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.205[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.205[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.205[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.254[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.254[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.254[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.254[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.254[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.414[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.414[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.534[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.534[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.544[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.544[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.544[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.544[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.544[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.544[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.544[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.544[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.544[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.564[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.564[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.664[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.664[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.664[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.664[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.664[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.664[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.664[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.664[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.664[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.664[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.714[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.714[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.714[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.714[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.734[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.734[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.764[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.764[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.814[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.814[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.814[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.814[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.814[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.914[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.914[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.934[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.934[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.964[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:13.964[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.034[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.034[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.034[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.034[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.034[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.034[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.034[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.064[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.064[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.084[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.094[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.115[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.115[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.214[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.214[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.214[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.214[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.214[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.234[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.234[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.264[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.264[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.284[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.284[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.314[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.314[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.384[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.435[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.435[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.435[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.435[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.435[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.464[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.464[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.484[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.484[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.514[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.514[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.604[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.655[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.655[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.655[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.655[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.705[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.705[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.705[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.705[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.755[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.755[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.755[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.755[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.755[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.804[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.804[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.804[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.804[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.854[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.854[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.854[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.854[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.905[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.905[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.905[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.905[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.905[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:14.905[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.014[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.014[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.014[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.014[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.014[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.014[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.014[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.014[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.014[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.014[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.034[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.034[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.114[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.114[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.114[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.114[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.114[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.114[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.114[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.134[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.134[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.164[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.215[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.215[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.215[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.215[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.285[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.285[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.285[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.285[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.285[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.285[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.285[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.365[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.365[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.365[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.365[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.365[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.365[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.515[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.515[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.515[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.515[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.515[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.515[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.515[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.515[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.515[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.515[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.515[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.515[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.515[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.515[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.534[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.534[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.565[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.565[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.664[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.664[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.664[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.664[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.664[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.664[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.664[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.664[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.664[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.685[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.685[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.765[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.765[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.765[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.765[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.765[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.765[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.765[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.864[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.864[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.864[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.864[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.864[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.864[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.864[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.864[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.864[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.885[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.965[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.965[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.965[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.965[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.965[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.965[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:15.965[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.034[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.034[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.034[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.034[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.034[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.034[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.034[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.064[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.064[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.084[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.084[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.115[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.115[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.134[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.134[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.184[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.224[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.224[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.234[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.234[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.234[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.275[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.275[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.275[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.275[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.324[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.324[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.324[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.324[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.374[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.374[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.374[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.374[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.374[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.495[Debug]/AdaperManager:--------->notification atttibute_handle = 0x0025! 
+20:29:16.495[Debug]/AdaperManager:--------->notification att

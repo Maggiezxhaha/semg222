@@ -1,0 +1,240 @@
+22:12:40.493[Debug]/AdaperManager:Init... 
+22:12:40.493[Debug]/Native Interface:Init... 
+22:12:41.563[Debug]/Native Interface:mEvtThread ID = 2360!! 
+22:12:41.563[Debug]/DiscoveryService:StartScan... 
+22:12:41.563[Debug]/DiscoveryService:StartScan... with result = 0
+22:12:41.582[Debug]/Native Interface:received event 0x67f 
+22:12:41.582[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+22:12:41.582[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+22:12:41.582[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+22:12:41.582[Debug]/AdaperManager:the data of [1]th bytes is 0x00 
+22:12:41.582[Debug]/AdaperManager:the data of [2]th bytes is 0xfe 
+22:12:41.582[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+22:12:41.582[Debug]/Native Interface:received event 0x600 
+22:12:41.582[Debug]/Native Interface:HCI_EXT_GAP_DEVICE_INIT_DONE_MSG 
+22:12:41.582[Debug]/Native Interface:received event 0x67f 
+22:12:41.582[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+22:12:41.582[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+22:12:41.582[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+22:12:41.582[Debug]/AdaperManager:the data of [1]th bytes is 0x04 
+22:12:41.582[Debug]/AdaperManager:the data of [2]th bytes is 0xfe 
+22:12:41.582[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+22:12:41.602[Debug]/Native Interface:received event 0x67f 
+22:12:41.602[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+22:12:41.602[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+22:12:41.602[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+22:12:41.602[Debug]/AdaperManager:the data of [1]th bytes is 0x30 
+22:12:41.602[Debug]/AdaperManager:the data of [2]th bytes is 0xfe 
+22:12:41.602[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+22:12:41.602[Debug]/Native Interface:received event 0x67f 
+22:12:41.602[Debug]/Native Interface:HCI_GAP_STATUS_MSG 
+22:12:41.602[Debug]/AdaperManager:EVENT_MASK_GAP_STATUS_MSG with length = 4 
+22:12:41.602[Debug]/AdaperManager:the data of [0]th bytes is 0x00 
+22:12:41.602[Debug]/AdaperManager:the data of [1]th bytes is 0x30 
+22:12:41.602[Debug]/AdaperManager:the data of [2]th bytes is 0xfe 
+22:12:41.602[Debug]/AdaperManager:the data of [3]th bytes is 0x00 
+22:12:41.652[Debug]/Native Interface:received event 0x60d 
+22:12:41.652[Debug]/Native Interface:result = 0 
+22:12:41.652[Debug]/Native Interface:result = 2 
+22:12:41.652[Debug]/DiscoveryService:the length of event is 42 
+22:12:41.652[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+22:12:41.652[Debug]/DiscoveryService:the data of [1]th bytes is 0x03 
+22:12:41.652[Debug]/DiscoveryService:the data of [2]th bytes is 0x02 
+22:12:41.652[Debug]/DiscoveryService:the data of [3]th bytes is 0xc2 
+22:12:41.652[Debug]/DiscoveryService:the data of [4]th bytes is 0xe4 
+22:12:41.652[Debug]/DiscoveryService:the data of [5]th bytes is 0x3d 
+22:12:41.652[Debug]/DiscoveryService:the data of [6]th bytes is 0xb0 
+22:12:41.652[Debug]/DiscoveryService:the data of [7]th bytes is 0x1d 
+22:12:41.652[Debug]/DiscoveryService:the data of [8]th bytes is 0x3b 
+22:12:41.652[Debug]/DiscoveryService:the data of [9]th bytes is 0xa5 
+22:12:41.652[Debug]/DiscoveryService:the data of [10]th bytes is 0x1f 
+22:12:41.652[Debug]/DiscoveryService:the data of [11]th bytes is 0x1e 
+22:12:41.652[Debug]/DiscoveryService:the data of [12]th bytes is 0xff 
+22:12:41.652[Debug]/DiscoveryService:the data of [13]th bytes is 0x06 
+22:12:41.652[Debug]/DiscoveryService:the data of [14]th bytes is 0x00 
+22:12:41.652[Debug]/DiscoveryService:the data of [15]th bytes is 0x01 
+22:12:41.652[Debug]/DiscoveryService:the data of [16]th bytes is 0x09 
+22:12:41.652[Debug]/DiscoveryService:the data of [17]th bytes is 0x20 
+22:12:41.652[Debug]/DiscoveryService:the data of [18]th bytes is 0x02 
+22:12:41.652[Debug]/DiscoveryService:the data of [19]th bytes is 0xbd 
+22:12:41.652[Debug]/DiscoveryService:the data of [20]th bytes is 0xe1 
+22:12:41.652[Debug]/DiscoveryService:the data of [21]th bytes is 0x61 
+22:12:41.652[Debug]/DiscoveryService:the data of [22]th bytes is 0x98 
+22:12:41.652[Debug]/DiscoveryService:the data of [23]th bytes is 0xdb 
+22:12:41.652[Debug]/DiscoveryService:the data of [24]th bytes is 0x25 
+22:12:41.652[Debug]/DiscoveryService:the data of [25]th bytes is 0x40 
+22:12:41.652[Debug]/DiscoveryService:the data of [26]th bytes is 0xd1 
+22:12:41.652[Debug]/DiscoveryService:the data of [27]th bytes is 0xa9 
+22:12:41.652[Debug]/DiscoveryService:the data of [28]th bytes is 0xc7 
+22:12:41.652[Debug]/DiscoveryService:the data of [29]th bytes is 0x48 
+22:12:41.652[Debug]/DiscoveryService:the data of [30]th bytes is 0x95 
+22:12:41.652[Debug]/DiscoveryService:the data of [31]th bytes is 0x2d 
+22:12:41.652[Debug]/DiscoveryService:the data of [32]th bytes is 0x48 
+22:12:41.652[Debug]/DiscoveryService:the data of [33]th bytes is 0x05 
+22:12:41.652[Debug]/DiscoveryService:the data of [34]th bytes is 0x5f 
+22:12:41.652[Debug]/DiscoveryService:the data of [35]th bytes is 0xbe 
+22:12:41.652[Debug]/DiscoveryService:the data of [36]th bytes is 0xee 
+22:12:41.652[Debug]/DiscoveryService:the data of [37]th bytes is 0x25 
+22:12:41.652[Debug]/DiscoveryService:the data of [38]th bytes is 0x22 
+22:12:41.652[Debug]/DiscoveryService:the data of [39]th bytes is 0xfb 
+22:12:41.652[Debug]/DiscoveryService:the data of [40]th bytes is 0xee 
+22:12:41.652[Debug]/DiscoveryService:the data of [41]th bytes is 0x73 
+22:12:41.652[Debug]/Native Interface:received event 0x60d 
+22:12:41.652[Debug]/Native Interface:result = 0 
+22:12:41.652[Debug]/Native Interface:result = 2 
+22:12:41.652[Debug]/DiscoveryService:the length of event is 42 
+22:12:41.652[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+22:12:41.652[Debug]/DiscoveryService:the data of [1]th bytes is 0x03 
+22:12:41.652[Debug]/DiscoveryService:the data of [2]th bytes is 0x02 
+22:12:41.652[Debug]/DiscoveryService:the data of [3]th bytes is 0x5b 
+22:12:41.652[Debug]/DiscoveryService:the data of [4]th bytes is 0x98 
+22:12:41.652[Debug]/DiscoveryService:the data of [5]th bytes is 0x8f 
+22:12:41.652[Debug]/DiscoveryService:the data of [6]th bytes is 0xfc 
+22:12:41.652[Debug]/DiscoveryService:the data of [7]th bytes is 0xf4 
+22:12:41.652[Debug]/DiscoveryService:the data of [8]th bytes is 0x36 
+22:12:41.652[Debug]/DiscoveryService:the data of [9]th bytes is 0xdd 
+22:12:41.652[Debug]/DiscoveryService:the data of [10]th bytes is 0x1f 
+22:12:41.652[Debug]/DiscoveryService:the data of [11]th bytes is 0x1e 
+22:12:41.652[Debug]/DiscoveryService:the data of [12]th bytes is 0xff 
+22:12:41.652[Debug]/DiscoveryService:the data of [13]th bytes is 0x06 
+22:12:41.652[Debug]/DiscoveryService:the data of [14]th bytes is 0x00 
+22:12:41.652[Debug]/DiscoveryService:the data of [15]th bytes is 0x01 
+22:12:41.652[Debug]/DiscoveryService:the data of [16]th bytes is 0x09 
+22:12:41.652[Debug]/DiscoveryService:the data of [17]th bytes is 0x20 
+22:12:41.652[Debug]/DiscoveryService:the data of [18]th bytes is 0x02 
+22:12:41.652[Debug]/DiscoveryService:the data of [19]th bytes is 0xfb 
+22:12:41.652[Debug]/DiscoveryService:the data of [20]th bytes is 0xe0 
+22:12:41.652[Debug]/DiscoveryService:the data of [21]th bytes is 0x61 
+22:12:41.652[Debug]/DiscoveryService:the data of [22]th bytes is 0x84 
+22:12:41.652[Debug]/DiscoveryService:the data of [23]th bytes is 0x54 
+22:12:41.652[Debug]/DiscoveryService:the data of [24]th bytes is 0x3e 
+22:12:41.652[Debug]/DiscoveryService:the data of [25]th bytes is 0x3d 
+22:12:41.652[Debug]/DiscoveryService:the data of [26]th bytes is 0x40 
+22:12:41.652[Debug]/DiscoveryService:the data of [27]th bytes is 0x27 
+22:12:41.652[Debug]/DiscoveryService:the data of [28]th bytes is 0x7b 
+22:12:41.652[Debug]/DiscoveryService:the data of [29]th bytes is 0x38 
+22:12:41.652[Debug]/DiscoveryService:the data of [30]th bytes is 0x50 
+22:12:41.652[Debug]/DiscoveryService:the data of [31]th bytes is 0x90 
+22:12:41.652[Debug]/DiscoveryService:the data of [32]th bytes is 0x9b 
+22:12:41.652[Debug]/DiscoveryService:the data of [33]th bytes is 0x17 
+22:12:41.652[Debug]/DiscoveryService:the data of [34]th bytes is 0xfa 
+22:12:41.652[Debug]/DiscoveryService:the data of [35]th bytes is 0xab 
+22:12:41.652[Debug]/DiscoveryService:the data of [36]th bytes is 0xbd 
+22:12:41.652[Debug]/DiscoveryService:the data of [37]th bytes is 0x42 
+22:12:41.652[Debug]/DiscoveryService:the data of [38]th bytes is 0x8e 
+22:12:41.652[Debug]/DiscoveryService:the data of [39]th bytes is 0xd5 
+22:12:41.652[Debug]/DiscoveryService:the data of [40]th bytes is 0xc7 
+22:12:41.652[Debug]/DiscoveryService:the data of [41]th bytes is 0xcb 
+22:12:41.692[Debug]/Native Interface:received event 0x60d 
+22:12:41.692[Debug]/Native Interface:result = 0 
+22:12:41.692[Debug]/Native Interface:result = 2 
+22:12:41.692[Debug]/DiscoveryService:the length of event is 37 
+22:12:41.692[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+22:12:41.692[Debug]/DiscoveryService:the data of [1]th bytes is 0x00 
+22:12:41.692[Debug]/DiscoveryService:the data of [2]th bytes is 0x03 
+22:12:41.692[Debug]/DiscoveryService:the data of [3]th bytes is 0xf3 
+22:12:41.692[Debug]/DiscoveryService:the data of [4]th bytes is 0xd3 
+22:12:41.692[Debug]/DiscoveryService:the data of [5]th bytes is 0x60 
+22:12:41.692[Debug]/DiscoveryService:the data of [6]th bytes is 0xf2 
+22:12:41.692[Debug]/DiscoveryService:the data of [7]th bytes is 0x69 
+22:12:41.692[Debug]/DiscoveryService:the data of [8]th bytes is 0x61 
+22:12:41.692[Debug]/DiscoveryService:the data of [9]th bytes is 0xc4 
+22:12:41.692[Debug]/DiscoveryService:the data of [10]th bytes is 0x1a 
+22:12:41.692[Debug]/DiscoveryService:the data of [11]th bytes is 0x02 
+22:12:41.692[Debug]/DiscoveryService:the data of [12]th bytes is 0x01 
+22:12:41.692[Debug]/DiscoveryService:the data of [13]th bytes is 0x1a 
+22:12:41.692[Debug]/DiscoveryService:the data of [14]th bytes is 0x02 
+22:12:41.692[Debug]/DiscoveryService:the data of [15]th bytes is 0x0a 
+22:12:41.692[Debug]/DiscoveryService:the data of [16]th bytes is 0x07 
+22:12:41.692[Debug]/DiscoveryService:the data of [17]th bytes is 0x13 
+22:12:41.692[Debug]/DiscoveryService:the data of [18]th bytes is 0xff 
+22:12:41.692[Debug]/DiscoveryService:the data of [19]th bytes is 0x4c 
+22:12:41.692[Debug]/DiscoveryService:the data of [20]th bytes is 0x00 
+22:12:41.692[Debug]/DiscoveryService:the data of [21]th bytes is 0x0c 
+22:12:41.692[Debug]/DiscoveryService:the data of [22]th bytes is 0x0e 
+22:12:41.692[Debug]/DiscoveryService:the data of [23]th bytes is 0x00 
+22:12:41.692[Debug]/DiscoveryService:the data of [24]th bytes is 0xfa 
+22:12:41.692[Debug]/DiscoveryService:the data of [25]th bytes is 0xa5 
+22:12:41.692[Debug]/DiscoveryService:the data of [26]th bytes is 0x20 
+22:12:41.692[Debug]/DiscoveryService:the data of [27]th bytes is 0xa3 
+22:12:41.692[Debug]/DiscoveryService:the data of [28]th bytes is 0x57 
+22:12:41.692[Debug]/DiscoveryService:the data of [29]th bytes is 0x98 
+22:12:41.692[Debug]/DiscoveryService:the data of [30]th bytes is 0x86 
+22:12:41.692[Debug]/DiscoveryService:the data of [31]th bytes is 0x13 
+22:12:41.692[Debug]/DiscoveryService:the data of [32]th bytes is 0x3e 
+22:12:41.692[Debug]/DiscoveryService:the data of [33]th bytes is 0x7c 
+22:12:41.692[Debug]/DiscoveryService:the data of [34]th bytes is 0x66 
+22:12:41.692[Debug]/DiscoveryService:the data of [35]th bytes is 0x79 
+22:12:41.692[Debug]/DiscoveryService:the data of [36]th bytes is 0x1c 
+22:12:41.692[Debug]/DiscoveryService:the adv event type is Connectable Undirect Advertisement with RSSI 196
+22:12:41.692[Debug]/DiscoveryService:the address  is 0x61:69:f2:60:d3:f3 
+22:12:41.692[Debug]/DiscoveryService:adv_type 1 length = 2
+22:12:41.692[Debug]/DiscoveryService:adv_type 10 length = 2
+22:12:41.692[Debug]/DiscoveryService:adv_type 255 length = 19
+22:12:41.692[Debug]/DiscoveryService:wait for scan response... 
+22:12:41.722[Debug]/Native Interface:received event 0x60d 
+22:12:41.722[Debug]/Native Interface:result = 0 
+22:12:41.722[Debug]/Native Interface:result = 2 
+22:12:41.722[Debug]/DiscoveryService:the length of event is 42 
+22:12:41.722[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+22:12:41.722[Debug]/DiscoveryService:the data of [1]th bytes is 0x03 
+22:12:41.722[Debug]/DiscoveryService:the data of [2]th bytes is 0x03 
+22:12:41.732[Debug]/DiscoveryService:the data of [3]th bytes is 0xf8 
+22:12:41.732[Debug]/DiscoveryService:the data of [4]th bytes is 0x50 
+22:12:41.732[Debug]/DiscoveryService:the data of [5]th bytes is 0x5d 
+22:12:41.732[Debug]/DiscoveryService:the data of [6]th bytes is 0x5d 
+22:12:41.732[Debug]/DiscoveryService:the data of [7]th bytes is 0xb9 
+22:12:41.732[Debug]/DiscoveryService:the data of [8]th bytes is 0x43 
+22:12:41.732[Debug]/DiscoveryService:the data of [9]th bytes is 0xaa 
+22:12:41.732[Debug]/DiscoveryService:the data of [10]th bytes is 0x1f 
+22:12:41.732[Debug]/DiscoveryService:the data of [11]th bytes is 0x1e 
+22:12:41.732[Debug]/DiscoveryService:the data of [12]th bytes is 0xff 
+22:12:41.732[Debug]/DiscoveryService:the data of [13]th bytes is 0x06 
+22:12:41.732[Debug]/DiscoveryService:the data of [14]th bytes is 0x00 
+22:12:41.732[Debug]/DiscoveryService:the data of [15]th bytes is 0x01 
+22:12:41.732[Debug]/DiscoveryService:the data of [16]th bytes is 0x09 
+22:12:41.732[Debug]/DiscoveryService:the data of [17]th bytes is 0x20 
+22:12:41.732[Debug]/DiscoveryService:the data of [18]th bytes is 0x02 
+22:12:41.732[Debug]/DiscoveryService:the data of [19]th bytes is 0x8d 
+22:12:41.732[Debug]/DiscoveryService:the data of [20]th bytes is 0xf2 
+22:12:41.732[Debug]/DiscoveryService:the data of [21]th bytes is 0x66 
+22:12:41.732[Debug]/DiscoveryService:the data of [22]th bytes is 0xc7 
+22:12:41.732[Debug]/DiscoveryService:the data of [23]th bytes is 0x39 
+22:12:41.732[Debug]/DiscoveryService:the data of [24]th bytes is 0x90 
+22:12:41.732[Debug]/DiscoveryService:the data of [25]th bytes is 0x67 
+22:12:41.732[Debug]/DiscoveryService:the data of [26]th bytes is 0x39 
+22:12:41.732[Debug]/DiscoveryService:the data of [27]th bytes is 0x48 
+22:12:41.732[Debug]/DiscoveryService:the data of [28]th bytes is 0x33 
+22:12:41.732[Debug]/DiscoveryService:the data of [29]th bytes is 0x0e 
+22:12:41.732[Debug]/DiscoveryService:the data of [30]th bytes is 0x18 
+22:12:41.732[Debug]/DiscoveryService:the data of [31]th bytes is 0x4c 
+22:12:41.732[Debug]/DiscoveryService:the data of [32]th bytes is 0x2f 
+22:12:41.732[Debug]/DiscoveryService:the data of [33]th bytes is 0x12 
+22:12:41.732[Debug]/DiscoveryService:the data of [34]th bytes is 0x80 
+22:12:41.732[Debug]/DiscoveryService:the data of [35]th bytes is 0xca 
+22:12:41.732[Debug]/DiscoveryService:the data of [36]th bytes is 0xb8 
+22:12:41.732[Debug]/DiscoveryService:the data of [37]th bytes is 0xb7 
+22:12:41.732[Debug]/DiscoveryService:the data of [38]th bytes is 0x49 
+22:12:41.732[Debug]/DiscoveryService:the data of [39]th bytes is 0xd9 
+22:12:41.732[Debug]/DiscoveryService:the data of [40]th bytes is 0xa7 
+22:12:41.732[Debug]/DiscoveryService:the data of [41]th bytes is 0x3b 
+22:12:41.742[Debug]/Native Interface:received event 0x60d 
+22:12:41.742[Debug]/Native Interface:result = 0 
+22:12:41.742[Debug]/Native Interface:result = 2 
+22:12:41.742[Debug]/DiscoveryService:the length of event is 42 
+22:12:41.742[Debug]/DiscoveryService:the data of [0]th bytes is 0x00 
+22:12:41.742[Debug]/DiscoveryService:the data of [1]th bytes is 0x03 
+22:12:41.742[Debug]/DiscoveryService:the data of [2]th bytes is 0x02 
+22:12:41.742[Debug]/DiscoveryService:the data of [3]th bytes is 0x6d 
+22:12:41.742[Debug]/DiscoveryService:the data of [4]th bytes is 0x1e 
+22:12:41.742[Debug]/DiscoveryService:the data of [5]th bytes is 0xcf 
+22:12:41.742[Debug]/DiscoveryService:the data of [6]th bytes is 0x07 
+22:12:41.742[Debug]/DiscoveryService:the data of [7]th bytes is 0x3b 
+22:12:41.742[Debug]/DiscoveryService:the data of [8]th bytes is 0x13 
+22:12:41.742[Debug]/DiscoveryService:the data of [9]th bytes is 0xad 
+22:12:41.742[Debug]/DiscoveryService:the data of [10]th bytes is 0x1f 
+22:12:41.742[Debug]/DiscoveryService:the data of [11]th bytes is 0x1e 
+22:12:41.742[Debug]/DiscoveryService:the data of [12]th bytes is 0xff 
+22:12:41.742[Debug]/DiscoveryService:the data of [13]th bytes is 0x06 
+22:12:41.742[Debug]/DiscoveryService:the data of [14]th bytes is 0x00 
+22:12:41.742[Debug]/Dis
