@@ -2,13 +2,12 @@ from PyQt5 import QtCore,QtWidgets,QtGui
 from PyQt5.QtWidgets import QMainWindow, QApplication, QGraphicsScene, QGraphicsPixmapItem,QPushButton
 from PyQt5.QtGui import QImage, QPixmap
 
-import os,sys
+import os, sys
 import pyqtgraph as pg
 import threading
 import array
 import numpy as np
-# import read_data  
-import threading
+# import read_data
 from socket import *
 import struct
 from picture import child
@@ -146,58 +145,61 @@ from Ui_Main_Window import Ui_MainWindow
     #     print('停止测试')
 
 
-    # 退出测试
-    # def close_window(self):
-    #     self.gv.cs_flag = 0
-    #     self.timer1.stop()
-        # self.close()  # 关闭测试页面
+# 退出测试
+# def close_window(self):
+#     self.gv.cs_flag = 0
+#     self.timer1.stop()
+# self.close()  # 关闭测试页面
 
-    def slection_gesture(self):
-        self.label_16 = self.ui.comboBox_Gesture.currentText()
-        print("选择手势"+self.ui.comboBox_Gesture.currentText())
+def slection_gesture(self):
+    self.label_16 = self.ui.comboBox_Gesture.currentText()
+    print("选择手势" + self.ui.comboBox_Gesture.currentText())
 
-    # 传输指令
-    def start_transfer(self):
-        my_thread4 = threading.Thread(target=self.start_tcpserver)  # 传输指令线程
-        my_thread4.setDaemon(True)
-        my_thread4.start()
 
-    def start_tcpserver(self):
-        global client_socket, client_address
-        HOST = self.ui.lineEdit_ip.text() 
-        # HOST = '192.168.2.175'
-        # HOST = '127.0.0.1'
-        # HOST = '192.168.0.000'
+# 传输指令
+def start_transfer(self):
+    my_thread4 = threading.Thread(target=self.start_tcpserver)  # 传输指令线程
+    my_thread4.setDaemon(True)
+    my_thread4.start()
 
-        PORT = 8888
-        ADDRESS = (HOST, PORT)
-        
-        # 创建监听socket
-        tcpServerSocket = socket(AF_INET, SOCK_STREAM)
-        
-        # 绑定IP地址和固定端口
-        tcpServerSocket.bind(ADDRESS)
-        print("服务器启动，监听端口{}...".format(ADDRESS[1]))
-        
-        tcpServerSocket.listen(1)
-        
-        try:
-            print('服务器正在运行，等待客户端连接...')
-            # client_socket是专为这个客户端服务的socket，client_address是包含客户端IP和端口的元组
-            client_socket, client_address = tcpServerSocket.accept()
-            print('客户端{}已连接！'.format(client_address))
-            self.gv.transfer_flag = 1
 
-        finally:
-            # 关闭监听socket，不再响应其它客户端连接
-            tcpServerSocket.close()
+def start_tcpserver(self):
+    global client_socket, client_address
+    HOST = self.ui.lineEdit_ip.text()
+    # HOST = '192.168.2.175'
+    # HOST = '127.0.0.1'
+    # HOST = '192.168.0.000'
 
-    # 传输指令
-    def control_command(self, msg):
-        id = 10001
-        client_socket.send(struct.pack('ii', id, msg))
-        print('发送消息{}.{} 至 {}'.format(id, msg, client_address))
-        #client_socket.close()
+    PORT = 8888
+    ADDRESS = (HOST, PORT)
+
+    # 创建监听socket
+    tcpServerSocket = socket(AF_INET, SOCK_STREAM)
+
+    # 绑定IP地址和固定端口
+    tcpServerSocket.bind(ADDRESS)
+    print("服务器启动，监听端口{}...".format(ADDRESS[1]))
+
+    tcpServerSocket.listen(1)
+
+    try:
+        print('服务器正在运行，等待客户端连接...')
+        # client_socket是专为这个客户端服务的socket，client_address是包含客户端IP和端口的元组
+        client_socket, client_address = tcpServerSocket.accept()
+        print('客户端{}已连接！'.format(client_address))
+        self.gv.transfer_flag = 1
+
+    finally:
+        # 关闭监听socket，不再响应其它客户端连接
+        tcpServerSocket.close()
+
+
+# 传输指令
+def control_command(self, msg):
+    id = 10001
+    client_socket.send(struct.pack('ii', id, msg))
+    print('发送消息{}.{} 至 {}'.format(id, msg, client_address))
+    # client_socket.close()
     #
     # # 手势测试
     # def testing(self):
@@ -317,53 +319,54 @@ from Ui_Main_Window import Ui_MainWindow
     #
     #
 
-    # 界面控制
-    def show_graph(self):
-        self.demo.show()
+# 界面控制
+def show_graph(self):
+    self.demo.show()
 
-        self.timer2 = QtCore.QTimer(self)
-        self.timer2.timeout.connect(self.control_demo)
-        self.timer2.start(10)
+    self.timer2 = QtCore.QTimer(self)
+    self.timer2.timeout.connect(self.control_demo)
+    self.timer2.start(10)
 
-    def control_demo(self):
-        control_list = ['静息','打开','关闭','下页','上页','放大','缩小','上','下','左','右']
-        # if control_list[self.gv.control_index] == '静息':
-        if control_list[self.gv.control_index] == '打开':
-            self.demo.move_1()
-            self.gv.control_index = 0
 
-        if control_list[self.gv.control_index] == '关闭':
-            self.demo.move_2()
-            self.gv.control_index = 0
+def control_demo(self):
+    control_list = ['静息', '打开', '关闭', '下页', '上页', '放大', '缩小', '上', '下', '左', '右']
+    # if control_list[self.gv.control_index] == '静息':
+    if control_list[self.gv.control_index] == '打开':
+        self.demo.move_1()
+        self.gv.control_index = 0
 
-        if control_list[self.gv.control_index] == '下页':
-            self.demo.move_3()
-            self.gv.control_index = 0
+    if control_list[self.gv.control_index] == '关闭':
+        self.demo.move_2()
+        self.gv.control_index = 0
 
-        if control_list[self.gv.control_index] == '上页':
-            self.demo.move_4()
-            self.gv.control_index = 0
+    if control_list[self.gv.control_index] == '下页':
+        self.demo.move_3()
+        self.gv.control_index = 0
 
-        if control_list[self.gv.control_index] == '放大':
-            self.demo.move_5()
-            self.gv.control_index = 0
+    if control_list[self.gv.control_index] == '上页':
+        self.demo.move_4()
+        self.gv.control_index = 0
 
-        if control_list[self.gv.control_index] == '缩小':
-            self.demo.move_6()
-            self.gv.control_index = 0
+    if control_list[self.gv.control_index] == '放大':
+        self.demo.move_5()
+        self.gv.control_index = 0
 
-        if control_list[self.gv.control_index] == '上':
-            self.demo.move_7()
-            self.gv.control_index = 0
+    if control_list[self.gv.control_index] == '缩小':
+        self.demo.move_6()
+        self.gv.control_index = 0
 
-        if control_list[self.gv.control_index] == '下':
-            self.demo.move_8()
-            self.gv.control_index = 0
+    if control_list[self.gv.control_index] == '上':
+        self.demo.move_7()
+        self.gv.control_index = 0
 
-        if control_list[self.gv.control_index] == '左':
-            self.demo.move_9()
-            self.gv.control_index = 0
+    if control_list[self.gv.control_index] == '下':
+        self.demo.move_8()
+        self.gv.control_index = 0
 
-        if control_list[self.gv.control_index] == '右':
-            self.demo.move_10()
-            self.gv.control_index = 0
+    if control_list[self.gv.control_index] == '左':
+        self.demo.move_9()
+        self.gv.control_index = 0
+
+    if control_list[self.gv.control_index] == '右':
+        self.demo.move_10()
+        self.gv.control_index = 0

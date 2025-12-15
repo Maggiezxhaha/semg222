@@ -578,13 +578,62 @@
      <property name="geometry">
       <rect>
        <x>30</x>
-       <y>220</y>
+       <y>310</y>
        <width>220</width>
        <height>30</height>
       </rect>
      </property>
      <property name="text">
       <string>退出子系统</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_saved_model">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>210</y>
+       <width>100</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>已训练模型</string>
+     </property>
+    </widget>
+    <widget class="QComboBox" name="comboBox_saved_models">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>230</y>
+       <width>160</width>
+       <height>30</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_load_saved">
+     <property name="geometry">
+      <rect>
+       <x>200</x>
+       <y>230</y>
+       <width>100</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>加载模型</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_refresh_models">
+     <property name="geometry">
+      <rect>
+       <x>200</x>
+       <y>270</y>
+       <width>100</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>刷新列表</string>
      </property>
     </widget>
     <widget class="QComboBox" name="comboBox_model">

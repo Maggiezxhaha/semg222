@@ -11,6 +11,7 @@ import numpy as np
 import threading
 from socket import *
 import ResNet
+import file_operation
 
 import struct
 from picture import child
@@ -30,6 +31,10 @@ class History_window(QtWidgets.QMainWindow, QPushButton, QtCore.QTimer):
         self.Read_Data_thread = read_data.Read_Data(self.gv)
         self.subject_name = self.ui.lineEdit_name.text()
 
+        self._apply_cute_style()
+
+        self.refresh_saved_models()
+
         self.set_button()
         self.show_waveform()
         self.timer = QtCore.QTimer()
@@ -45,6 +50,7 @@ class History_window(QtWidgets.QMainWindow, QPushButton, QtCore.QTimer):
         self.ui.pushButton_2.clicked.connect(self.connect)
 
         self.ui.pushButton_4.clicked.connect(self.load_model)
+        self.ui.pushButton_refresh_models.clicked.connect(self.refresh_saved_models)
         self.ui.pushButton_exit.clicked.connect(self.stop)
 
         
@@ -166,33 +172,43 @@ class History_window(QtWidgets.QMainWindow, QPushButton, QtCore.QTimer):
 
 
     def load_model(self):
-        self.gv.model_type = self.ui.comboBox_model_2.currentText()
-        if self.gv.model_type == '用户1模型':
-            print("加载用户1模型")
-            self.ui.textBrowser.append("加载用户1模型")
-            clf1 = ResNet.CNN(num_classes=len(self.gv.gesture_name), pretrained=True)
-        elif self.gv.model_type == '用户2模型':
-            clf1 = ResNet.CNN(num_classes=len(self.gv.gesture_name), pretrained=True)
-            print("加载用户2模型")
-            self.ui.textBrowser.append("加载用户2模型")
-        elif self.gv.model_type == '用户3模型':
-            clf1 = ResNet.CNN(num_classes=len(self.gv.gesture_name), pretrained=True)
-            print("加载用户3模型")
-            self.ui.textBrowser.append("加载用户3模型")
-        elif self.gv.model_type == '用户4模型':
-            clf1 = ResNet.CNN(num_classes=len(self.gv.gesture_name), pretrained=True)
-            print("加载用户4模型")
-            self.ui.textBrowser.append("加载用户4模型")
-        elif self.gv.model_type == '用户5模型':
-            clf1 = ResNet.CNN(num_classes=len(self.gv.gesture_name), pretrained=True)
-            print("加载用户5模型")
-            self.ui.textBrowser.append("加载用户5模型")
-        # 加载模型
-        is_exist_model = self.gv.model_list.count(self.gv.model_type)  # 判断模型是否为存在
-        if is_exist_model:
-            clf1.load_state_dict(torch.load('./pretrained_models/{}_model.pkl'.format(self.gv.model_type)))
-        self.gv.model = clf1
-        print("model:", self.gv.model)
+        selected = self.ui.comboBox_model_2.currentText()
+        if not selected or selected == '暂无可用模型':
+            self.ui.textBrowser.append('请先选择一个可用的模型文件')
+            return
+        model_path = os.path.join(file_operation.MODEL_ROOT, selected)
+        if not os.path.exists(model_path):
+            self.ui.textBrowser.append('未找到模型文件：' + selected)
+            return
+        self.gv.model = torch.load(model_path, map_location=torch.device('cpu'))
+        try:
+            self.gv.model_type = selected.split('_')[1]
+        except IndexError:
+            self.gv.model_type = 'LDA'
+        self.ui.textBrowser.append('已加载模型：' + selected)
+
+    def refresh_saved_models(self):
+        self.ui.comboBox_model_2.clear()
+        models = file_operation.list_models(self.ui.lineEdit_name.text())
+        if not models:
+            self.ui.comboBox_model_2.addItem('暂无可用模型')
+        else:
+            self.ui.comboBox_model_2.addItems(models)
+
+    def _apply_cute_style(self):
+        palette_color = "#f5fbff"
+        accent = "#98ddff"
+        button_style = (
+            "QPushButton {background-color: %s; border-radius: 8px; padding: 6px; font-size:14px;}" % accent +
+            "QPushButton:hover {background-color: #7cc9f5;}"
+        )
+        self.setStyleSheet(
+            "QMainWindow {background:%s;}" % palette_color +
+            "QGroupBox {border:1px solid #cce8ff; border-radius: 10px; margin-top:10px; background: #ffffff;}" +
+            "QGroupBox::title {subcontrol-origin: margin; left: 14px; padding: 2px 6px; color:#3b6fa5;}" +
+            button_style
+        )
+        self.ui.textBrowser.setStyleSheet("background:#f0faff; border-radius:8px; padding:6px;")
 
 
     #波形界面

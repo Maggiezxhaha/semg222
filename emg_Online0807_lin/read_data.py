@@ -11,9 +11,7 @@ import math
 import sys
 
 from emg_Online0807_lin.emg_algorithm import get_PSD
-from ResNet import interpolation
 import ResNet
-import multiprocessing
 device = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
 
 
@@ -132,7 +130,7 @@ class Read_Data():
 
     def testing(self):
         feature, qua_feature = get_PSD(self.gv.test_data, self.gv.test_qua)
-        if self.gv.model_type in ['CNN', 'DSAN', 'DSDAN']:
+        if self.gv.model_type == 'CNN':
             feature = ResNet.interpolation(feature, 112)  # interpolate the feature images
             feature = np.stack((feature,) * 3, 1)
             feature = torch.Tensor(feature).to(device)
@@ -157,19 +155,6 @@ class Read_Data():
 
         self.gv.correct_rate = ('%.2f' % (self.gv.correct_num/self.gv.total_num * 100))
 
-        if self.gv.model_type in ['DSAN', 'DSDAN'] and (self.gv.total_num % 32) == 0:
-            x_train = np.load(sys.path[0] + '/pretrained_models/all_source_data.npy')
-            y_train = np.load(sys.path[0] + '/pretrained_models/all_source_label.npy')
-            labeled_dataloader = ResNet.get_dataloader(x_train, y_train.reshape(-1), batch_size=32, interpshape=112, shuffle=True,
-                                                       drop_last=False)
-            print('source: ', len(labeled_dataloader.dataset))
-            print('target: ', self.gv.test_samples.shape)
-            adapt_thread = multiprocessing.Process(target=self.gv.model.adapt(labeled_dataloader, self.gv.test_samples))
-            adapt_thread.daemon = True # 设置子进程为守护进程
-            adapt_thread.start()
-            torch.save(self.gv.model, sys.path[0] + '/pretrained_models/{}_{}_model.pkl'.format(self.gv.subject_name, self.gv.model_type))
-
-               
             # # 拖拽or缩放状态执行👇
             # if self.fsm_model.state == 'scale_mode' or self.fsm_model.state == 'drag_mode' and len(self.gv.emg_rawdata[0]) % 40 == 0 and len(self.gv.quaternion[0]) == len(self.gv.emg_rawdata[0]) and a!=len(self.gv.emg_rawdata[0]):
             #     semg_1 = []
