@@ -61,9 +61,9 @@ class GlobalVariation:
         self.ex_IP = '192.168.0.001'
         #实时更新界面参数
         self.subject_name = None
-        self.subjects_list = ['cxLi', 'gaogu', 'liyao','lxj']  # 存放已有用户列表, 'zhangxuan'
-        self.model_type = 'DSAN'
-        self.model_list = ['DSAN']
+        self.subjects_list = []
+        self.model_type = 'LDA'
+        self.model_list = ['LDA', 'SVM', 'KNN', 'CNN']
         self.target_gesture = '静息'
 
         self.source_loader = None

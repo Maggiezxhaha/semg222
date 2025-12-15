@@ -68,7 +68,7 @@
      </font>
     </property>
     <property name="text">
-     <string>域适应模型测试</string>
+     <string>域适应功能已关闭</string>
     </property>
    </widget>
    <widget class="QLabel" name="label">
@@ -87,7 +87,7 @@
      </font>
     </property>
     <property name="text">
-     <string>多用户肌电手势识别在线测试</string>
+    <string>单用户肌电手势识别在线系统</string>
     </property>
    </widget>
    <widget class="QGroupBox" name="groupBox">

@@ -41,6 +41,8 @@ class Specific_window(QtWidgets.QMainWindow, QtCore.QTimer, QtCore.QThread):
         gv.subject_name = self.ui.lineEdit_name.text()
         # self.set_button()
         self.Read_Data_thread = read_data.Read_Data(self.gv)
+
+        self._apply_cute_style()
         
         # self.linEdit_name_thread = GlobalVariation()
         self.train_set_button()
@@ -50,6 +52,7 @@ class Specific_window(QtWidgets.QMainWindow, QtCore.QTimer, QtCore.QThread):
         self.test_set_button()
         # self.show_ceshitext()
         self.timer1 = QtCore.QTimer()
+        self._setup_model_shortcuts()
 
     #按键功能
     # def set_button(self):
@@ -111,6 +114,8 @@ class Specific_window(QtWidgets.QMainWindow, QtCore.QTimer, QtCore.QThread):
         self.ui.pushButton_1.clicked.connect(self.start)
         self.ui.pushButton_2.clicked.connect(self.connect)
         self.ui.pushButton_3.clicked.connect(self.create_model)
+        self.ui.pushButton_load_saved.clicked.connect(self.load_saved_model)
+        self.ui.pushButton_refresh_models.clicked.connect(self.refresh_saved_models)
         self.ui.pushButton_exit.clicked.connect(self.stop)
 
         gesture = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
@@ -371,6 +376,9 @@ class Specific_window(QtWidgets.QMainWindow, QtCore.QTimer, QtCore.QThread):
 
         lf = file_operation.load_file(subject_name)
         raw_data, qua_data = lf.load_rawdata_file()
+        if not raw_data or not qua_data:
+            self.ui.textBrowser.append('未找到可用于训练的数据，请先采集并保存。')
+            return None, None, None, None
         feature1, feature2, feature3, label = get_emg_imu_feature(raw_data, qua_data)
         print(np.array(feature1).shape, np.array(label).shape)
         # act_emg = []
@@ -385,9 +393,6 @@ class Specific_window(QtWidgets.QMainWindow, QtCore.QTimer, QtCore.QThread):
         return feature1, feature2, feature3, label
 
     def model(self, x_train, y_train, model_type):
-        # x = []
-        # for i in range(len(y_train)):
-        #     x.append(x_train[i].ravel())
         if model_type == 'KNN':
             clf1 = KNeighborsClassifier()
         elif model_type == 'LDA':
@@ -396,57 +401,76 @@ class Specific_window(QtWidgets.QMainWindow, QtCore.QTimer, QtCore.QThread):
             clf1 = svm.SVC(kernel='linear')
         elif model_type == 'CNN':
             clf1 = ResNet.CNN(num_classes=len(self.gv.gesture_name), pretrained=True).to(device)
-        elif model_type == 'DSAN':
-            clf1 = ResNet.DSAN(num_classes=len(self.gv.gesture_name), pretrained=True).to(device)
-        elif model_type == 'DSDAN':
-            clf1 = ResNet.DSDAN(num_classes=len(self.gv.gesture_name), pretrained=True).to(device)
         else:
-            clf1 = ResNet.DSAN(num_classes=len(self.gv.gesture_name), pretrained=True).to(device)
+            clf1 = LinearDiscriminantAnalysis()
 
-        if model_type not in ['CNN', 'DSAN', 'DSDAN']:
+        if model_type != 'CNN':
             x_train = x_train.reshape(x_train.shape[0], -1)
-        else:
-            np.save(sys.path[0] + '/pretrained_models/all_source_data.npy', x_train)
-            np.save(sys.path[0] + '/pretrained_models/all_source_label.npy', y_train)
 
         clf1.fit(x_train, y_train)
-        torch.save(clf1, sys.path[0] + '/pretrained_models/{}_{}_model.pkl'.format(self.gv.subject_name, model_type))
+        model_path = os.path.join(sys.path[0], 'pretrained_models', '{}_{}_{}.pkl'.format(self.gv.subject_name, model_type, file_operation.TIMESTAMP_TAG))
+        torch.save(clf1, model_path)
+        self.ui.textBrowser.append('模型已保存：' + os.path.basename(model_path))
         self.gv.model = clf1
         print("model:", self.gv.model)
+        self.refresh_saved_models()
+
+    def refresh_saved_models(self):
+        self.ui.comboBox_saved_models.clear()
+        models = file_operation.list_models(self.ui.lineEdit_name.text())
+        if not models:
+            self.ui.comboBox_saved_models.addItem('暂无可用模型')
+        else:
+            self.ui.comboBox_saved_models.addItems(models)
+
+    def load_saved_model(self):
+        selected = self.ui.comboBox_saved_models.currentText()
+        if not selected or selected == '暂无可用模型':
+            self.ui.textBrowser.append('请先选择一个可用的模型文件')
+            return
+        model_path = os.path.join(file_operation.MODEL_ROOT, selected)
+        if not os.path.exists(model_path):
+            self.ui.textBrowser.append('未找到模型文件：' + selected)
+            return
+        self.gv.model = torch.load(model_path, map_location=device)
+        try:
+            self.gv.model_type = selected.split('_')[1]
+        except IndexError:
+            self.gv.model_type = 'LDA'
+        self.ui.textBrowser.append('已加载模型：' + selected)
+
+    def _apply_cute_style(self):
+        palette_color = "#f8f5ff"
+        accent = "#ffb6c1"
+        button_style = (
+            "QPushButton {background-color: %s; border-radius: 8px; padding: 6px; font-size:14px;}" % accent +
+            "QPushButton:hover {background-color: #ff9eb3;}"
+        )
+        self.setStyleSheet(
+            "QMainWindow {background:%s;}" % palette_color +
+            "QGroupBox {border:1px solid #e8d5ff; border-radius: 10px; margin-top:10px; background: #ffffff;}" +
+            "QGroupBox::title {subcontrol-origin: margin; left: 14px; padding: 2px 6px; color:#7b5ba9;}" +
+            button_style
+        )
+        self.ui.textBrowser.setStyleSheet("background:#fff8fb; border-radius:8px; padding:6px;")
+
+    def _setup_model_shortcuts(self):
+        self.refresh_saved_models()
 
     # 训练模型
     def create_model(self):
         print('devcie: ', device)
         self.gv.subject_name = str(self.ui.lineEdit_name.text())
-        if self.gv.subject_name == 'ALL':
-            # x_train = np.empty((0, 10, 8, 3))
-            x_train = np.empty((0, 8, 3))
-            y_train = np.empty((0, 1))
-            for name in self.gv.subjects_list:
-                feature1, feature2, feature3, label = self.load_data(name)
-                x_train = np.concatenate((x_train, feature1), 0)
-                y_train = np.concatenate((y_train, np.array(label).reshape(-1, 1)), 0)
-        else:
-            x_train, feature2, feature3, y_train = self.load_data(self.gv.subject_name)
-            y_train = np.array(y_train).reshape(-1, 1)
+        x_train, feature2, feature3, y_train = self.load_data(self.gv.subject_name)
+        if x_train is None:
+            return
+        y_train = np.array(y_train).reshape(-1, 1)
         print(x_train.shape)
         print(y_train.shape)
         # lda
         self.gv.model_type = self.ui.comboBox_model.currentText()
         print("model_type:", self.gv.model_type)
         self.model(x_train, y_train, self.gv.model_type)
-        if self.gv.model_type in ['DSAN', 'DSDAN']:
-            x_test, feature2, feature3, y_test = self.load_data('zhangxuan')
-            self.gv.model.test_model(x_test, np.array(y_test))
-            x_train = np.load(sys.path[0] + '/pretrained_models/all_source_data.npy')
-            y_train = np.load(sys.path[0] + '/pretrained_models/all_source_label.npy')
-            labeled_dataloader = ResNet.get_dataloader(x_train, y_train.reshape(-1), batch_size=32, interpshape=112,
-                                                       shuffle=True, drop_last=False)
-            x_adapt = ResNet.interpolation(x_test, 112)  # interpolate the feature images
-            x_adapt = np.stack((x_adapt,) * 3, 1)
-
-            self.gv.model.adapt(labeled_dataloader, torch.tensor(x_adapt, dtype=torch.float))
-            self.gv.model.test_model(x_test, np.array(y_test))
 
     #退出训练
     # def close_training(self):
